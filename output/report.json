@@ -1,0 +1,282 @@
+{
+  "rows_in": 1248,
+  "rows_out": 1158,
+  "quarantined_count": 42,
+  "duplicates_removed": 48,
+  "exact_duplicates_removed": 24,
+  "near_duplicates_removed": 24,
+  "total_cells_changed": 6218,
+  "missing_before": {
+    "order_id": 0,
+    "customer_name": 0,
+    "phone": 0,
+    "email": 153,
+    "county": 67,
+    "product_category": 0,
+    "product": 0,
+    "quantity": 0,
+    "amount_kes": 31,
+    "order_date": 0,
+    "payment_method": 31,
+    "delivery_status": 32,
+    "customer_age": 108,
+    "notes": 362
+  },
+  "missing_after": {
+    "order_id": 0,
+    "customer_name": 0,
+    "phone": 29,
+    "email": 152,
+    "county": 0,
+    "product_category": 0,
+    "product": 0,
+    "quantity": 0,
+    "amount_kes": 0,
+    "order_date": 0,
+    "payment_method": 0,
+    "delivery_status": 0,
+    "customer_age": 0,
+    "notes": 0
+  },
+  "imputed_counts": {
+    "county": 64,
+    "product_category": 0,
+    "quantity": 0,
+    "amount_kes": 30,
+    "payment_method": 28,
+    "delivery_status": 29,
+    "customer_age": 99,
+    "notes": 317
+  },
+  "quarantine_reasons": {
+    "quantity_below_min(1)": 10,
+    "amount_kes_below_min(1)": 8,
+    "customer_age_below_min(15)": 7,
+    "order_date_unparseable": 6,
+    "order_date_after_max_date(today)": 6,
+    "customer_age_above_max(110)": 3,
+    "amount_kes_above_max(500000)": 2
+  },
+  "outlier_counts": {
+    "amount_kes": 74
+  },
+  "warnings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "standardise_column_names",
+      "rows_in": 1248,
+      "rows_out": 1248,
+      "cells_changed": 14,
+      "rows_quarantined": 0,
+      "duplicates_removed": 0,
+      "details": {
+        "headers_renamed": 14
+      }
+    },
+    {
+      "step_number": 2,
+      "step_name": "trim_and_disguised_missing_to_nan",
+      "rows_in": 1248,
+      "rows_out": 1248,
+      "cells_changed": 956,
+      "rows_quarantined": 0,
+      "duplicates_removed": 0,
+      "details": {
+        "tokens_converted": 175,
+        "per_column_converted": {
+          "email": 30,
+          "county": 31,
+          "payment_method": 27,
+          "delivery_status": 26,
+          "customer_age": 31,
+          "notes": 30
+        }
+      }
+    },
+    {
+      "step_number": 3,
+      "step_name": "type_specific_normalisation",
+      "rows_in": 1248,
+      "rows_out": 1248,
+      "cells_changed": 4681,
+      "rows_quarantined": 0,
+      "duplicates_removed": 0,
+      "details": {
+        "per_column": {
+          "order_id": {
+            "changed": 49,
+            "invalid": 0
+          },
+          "customer_name": {
+            "changed": 402,
+            "invalid": 0
+          },
+          "phone": {
+            "changed": 855,
+            "invalid": 33
+          },
+          "email": {
+            "changed": 273,
+            "invalid": 30
+          },
+          "county": {
+            "changed": 376,
+            "invalid": 0
+          },
+          "product_category": {
+            "changed": 310,
+            "invalid": 0
+          },
+          "product": {
+            "changed": 0,
+            "invalid": 0
+          },
+          "quantity": {
+            "changed": 175,
+            "invalid": 0
+          },
+          "amount_kes": {
+            "changed": 637,
+            "invalid": 0
+          },
+          "order_date": {
+            "changed": 754,
+            "invalid": 6,
+            "out_of_bounds": 0
+          },
+          "payment_method": {
+            "changed": 408,
+            "invalid": 0
+          },
+          "delivery_status": {
+            "changed": 250,
+            "invalid": 0
+          },
+          "customer_age": {
+            "changed": 192,
+            "invalid": 0
+          },
+          "notes": {
+            "changed": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    {
+      "step_number": 4,
+      "step_name": "validate_and_quarantine",
+      "rows_in": 1248,
+      "rows_out": 1206,
+      "cells_changed": 0,
+      "rows_quarantined": 42,
+      "duplicates_removed": 0,
+      "details": {
+        "reasons": {
+          "quantity_below_min(1)": 10,
+          "amount_kes_below_min(1)": 8,
+          "customer_age_below_min(15)": 7,
+          "order_date_unparseable": 6,
+          "order_date_after_max_date(today)": 6,
+          "customer_age_above_max(110)": 3,
+          "amount_kes_above_max(500000)": 2
+        }
+      }
+    },
+    {
+      "step_number": 5,
+      "step_name": "deduplicate",
+      "rows_in": 1206,
+      "rows_out": 1158,
+      "cells_changed": 0,
+      "rows_quarantined": 0,
+      "duplicates_removed": 48,
+      "details": {
+        "exact_duplicates_removed": 24,
+        "near_duplicates_removed": 24,
+        "duplicates_removed": 48
+      }
+    },
+    {
+      "step_number": 6,
+      "step_name": "handle_missing_values",
+      "rows_in": 1158,
+      "rows_out": 1158,
+      "cells_changed": 567,
+      "rows_quarantined": 0,
+      "duplicates_removed": 0,
+      "details": {
+        "imputed_counts": {
+          "county": 64,
+          "product_category": 0,
+          "quantity": 0,
+          "amount_kes": 30,
+          "payment_method": 28,
+          "delivery_status": 29,
+          "customer_age": 99,
+          "notes": 317
+        }
+      }
+    },
+    {
+      "step_number": 7,
+      "step_name": "flag_outliers_iqr",
+      "rows_in": 1158,
+      "rows_out": 1158,
+      "cells_changed": 0,
+      "rows_quarantined": 0,
+      "duplicates_removed": 0,
+      "details": {
+        "outlier_counts": {
+          "amount_kes": 74
+        },
+        "bounds": {
+          "amount_kes": {
+            "q1": 1800.0,
+            "q3": 7000.0,
+            "iqr": 5200.0,
+            "lower": -6000.0,
+            "upper": 14800.0
+          }
+        }
+      }
+    },
+    {
+      "step_number": 8,
+      "step_name": "enforce_dtypes_and_column_order",
+      "rows_in": 1158,
+      "rows_out": 1158,
+      "cells_changed": 0,
+      "rows_quarantined": 0,
+      "duplicates_removed": 0,
+      "details": {
+        "columns": [
+          "order_id",
+          "customer_name",
+          "phone",
+          "email",
+          "county",
+          "county_imputed",
+          "product_category",
+          "product_category_imputed",
+          "product",
+          "quantity",
+          "quantity_imputed",
+          "amount_kes",
+          "amount_kes_imputed",
+          "amount_kes_outlier",
+          "order_date",
+          "payment_method",
+          "payment_method_imputed",
+          "delivery_status",
+          "delivery_status_imputed",
+          "customer_age",
+          "customer_age_imputed",
+          "notes",
+          "notes_imputed"
+        ]
+      }
+    }
+  ]
+}

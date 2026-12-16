@@ -1,0 +1,58 @@
+admission_no,student_name,course,course_imputed,phone,date_of_birth,fee_paid,fee_paid_imputed,fee_paid_outlier
+ADM-2025-054,Catherine Muthoni,Business Analytics,False,+254741913423,2006-08-11,55121.0,False,False
+ADM-2025-039,Esther Barasa,Data Science,False,+254162470992,2004-07-23,66715.0,False,False
+ADM-2025-020,Mercy Chebet,Software Engineering,False,+254799693204,2005-09-15,59625.0,False,False
+ADM-2025-050,Joyce Wairimu,Business Analytics,False,+254776998665,2001-02-04,51485.0,False,False
+ADM-2025-035,Kevin Kiprop,Cloud Computing,False,+254781714673,1997-02-08,61256.0,False,False
+ADM-2025-060,Kelvin Wanjiku,Business Analytics,False,+254742841946,2003-03-20,58972.0,False,False
+ADM-2025-017,Grace Mwangi,Cybersecurity,False,+254770782507,1998-12-31,59921.0,False,False
+ADM-2025-022,Faith Muthoni,Data Science,False,+254735118885,1999-11-25,66719.0,False,False
+ADM-2025-019,Alice Muthoni,Cloud Computing,False,+254782599619,1998-11-20,60175.0,False,False
+ADM-2025-010,Grace Kiprop,Business Analytics,False,+254758375028,2005-04-20,59811.0,False,False
+ADM-2025-005,Kevin Wambui,Business Analytics,False,+254155432785,2005-09-09,59596.0,False,False
+ADM-2025-038,Ann Kamau,Data Science,False,+254781678267,2003-06-14,70253.0,False,False
+ADM-2025-014,David Mutua,Data Science,False,+254780623576,2002-09-02,60672.0,False,False
+ADM-2025-051,David Nyambura,Cybersecurity,False,+254718815494,2004-06-19,66995.0,False,False
+ADM-2025-012,Daniel Barasa,Data Science,True,+254752494406,1999-02-01,57005.0,False,False
+ADM-2025-031,Brian Kariuki,Data Science,False,+254769985250,1998-04-19,65979.0,False,False
+ADM-2025-002,Joseph Kiprop,Software Engineering,False,+254764078993,2005-03-05,64394.0,False,False
+ADM-2025-025,Peter Kamau,Business Analytics,False,+254746508970,2000-06-29,50491.0,False,False
+ADM-2025-028,Catherine Kamau,Software Engineering,False,+254773692399,2003-09-04,64788.0,False,False
+ADM-2025-001,John Kamau,Business Analytics,False,+254770223346,2002-06-26,51771.0,False,False
+ADM-2025-037,Faith Nyambura,Cloud Computing,False,+254794125414,1997-04-27,56407.0,False,False
+ADM-2025-032,Kelvin Nyambura,Business Analytics,False,+254733438728,2004-12-22,55498.0,False,False
+ADM-2025-034,Ann Wanjiku,Cloud Computing,False,+254789770096,2000-11-05,53476.0,False,False
+ADM-2025-004,Catherine Achieng,Data Science,False,+254776164661,2006-02-21,62669.0,False,False
+ADM-2025-047,Mary Kamau,Data Science,False,+254108245844,2003-12-21,60277.0,False,False
+ADM-2025-033,Joseph Kiplagat,Business Analytics,False,+254764344950,1999-12-12,57107.0,False,False
+ADM-2025-049,Victor Chebet,Data Science,False,+254709701469,2005-05-27,60380.0,False,False
+ADM-2025-036,Mercy Muthoni,Cloud Computing,False,+254749653499,2000-06-02,61442.0,False,False
+ADM-2025-043,John Chebet,Cloud Computing,False,+254706819160,2001-06-22,59949.0,False,False
+ADM-2025-058,Beatrice Wanjiku,Cloud Computing,False,+254119770271,2006-07-01,56767.0,False,False
+ADM-2025-008,Samuel Achieng,Cloud Computing,False,+254729242307,2000-07-06,60540.0,False,False
+ADM-2025-059,Beatrice Kamau,Data Science,False,+254731554780,2003-08-25,68618.0,False,False
+ADM-2025-041,Joyce Onyango,Cybersecurity,False,+254730619787,2003-02-23,59806.0,False,False
+ADM-2025-023,Faith Muthoni,Business Analytics,False,+254762280968,1998-10-30,51473.0,False,False
+ADM-2025-057,Lucy Onyango,Cybersecurity,False,+254710406264,2006-10-13,60797.0,False,False
+ADM-2025-016,Faith Wambui,Cybersecurity,False,+254706797379,2004-04-29,57921.0,False,False
+ADM-2025-011,Joseph Achieng,Software Engineering,False,+254133636159,2006-08-16,59378.0,False,False
+ADM-2025-045,Dennis Onyango,Software Engineering,False,+254120062115,2006-09-14,65649.0,False,False
+ADM-2025-015,Mary Ochieng,Software Engineering,False,+254759015238,2004-12-08,62447.5,True,False
+ADM-2025-048,Kevin Kamau,Cloud Computing,False,+254729342288,2005-11-27,56600.0,False,False
+ADM-2025-046,Esther Kiprop,Business Analytics,False,+254797115507,2001-07-18,56169.0,False,False
+ADM-2025-013,Lucy Mwangi,Cloud Computing,False,+254196725845,1998-06-16,58700.0,False,False
+ADM-2025-006,Kevin Njoroge,Data Science,False,,2001-03-23,62062.0,False,False
+ADM-2025-030,Daniel Mwangi,Business Analytics,False,+254721712771,2003-01-08,145000.0,False,True
+ADM-2025-018,Faith Achieng,Cloud Computing,False,+254752471586,2006-11-04,58700.0,True,False
+ADM-2025-026,Faith Kariuki,Data Science,False,+254197091060,2004-03-09,66700.0,False,False
+ADM-2025-053,Brian Naliaka,Data Science,False,+254739484520,2002-02-10,61572.0,False,False
+ADM-2025-007,Joyce Nyambura,Cybersecurity,False,+254725100641,2003-04-18,60215.0,False,False
+ADM-2025-044,Mercy Onyango,Cybersecurity,False,+254707911397,1997-01-15,64507.0,False,False
+ADM-2025-042,David Chebet,Cybersecurity,False,+254785178709,2000-07-09,58433.0,False,False
+ADM-2025-003,Daniel Mutua,Software Engineering,False,,2001-11-24,60750.0,False,False
+ADM-2025-029,Kelvin Wairimu,Data Science,False,+254782627040,2005-10-02,65567.0,False,False
+ADM-2025-052,Daniel Ochieng,Cybersecurity,False,+254178732205,1999-07-02,63002.0,False,False
+ADM-2025-009,George Nyambura,Data Science,True,+254759778427,2004-05-07,53906.0,False,False
+ADM-2025-055,Joyce Mwangi,Cloud Computing,False,+254757838542,2003-09-12,54967.0,False,False
+ADM-2025-056,George Wanjiku,Software Engineering,False,+254787301468,2004-06-19,56495.0,False,False
+ADM-2025-040,Grace Onyango,Software Engineering,False,+254766733729,1998-09-26,64145.0,False,False

@@ -1,0 +1,43 @@
+order_id,customer_name,phone,email,county,product_category,product,quantity,amount_kes,order_date,payment_method,delivery_status,customer_age,notes,reject_reason
+ORD-0697,Daniel Nyambura,+254740350957,daniel.nyambura18@gmail.com,Meru,Home & Kitchen,Flask 1.5L,0,2700.0,2026-10-25,M-Pesa,In Transit,64,Repeat buyer,quantity_below_min(1)
+ORD-1086,David Ochieng,+254752131689,david.ochieng19@shopmail.ke,Kisumu,Clothing,Cotton Polo Shirt,1,1400.0,2025-02-23,M-Pesa,In Transit,0,,customer_age_below_min(15)
+ORD-0421,Ann Kariuki,+254701772038,ann.kariuki33@gmail.com,Nairobi,Stationery,Scientific Calculator,4,-1200.0,2024-04-13,Cash,Delivered,48,Repeat buyer,amount_kes_below_min(1)
+ORD-1182,Grace Naliaka,+254774905396,grace.naliaka18@example.com,Machakos,Beauty & Personal Care,Herbal Shampoo,5,3500.0,,Bank Transfer,Pending,31,Repeat buyer,order_date_unparseable
+ORD-0043,George Wambui,+254787044491,george.wambui43@example.com,Nyeri,Stationery,A4 Exercise Book Pack,4,2400.0,2024-08-31,M-Pesa,Delivered,150,Customer prefers SMS,customer_age_above_max(110)
+ORD-1113,Joseph Njoroge,+254795338676,joseph.njoroge46@shopmail.ke,Nairobi,Electronics,Bluetooth Speaker,5,21000.0,2025-11-18,M-Pesa,Delivered,0,Leave at reception,customer_age_below_min(15)
+ORD-0331,David Wanjiku,+254710755844,david.wanjiku40@shopmail.ke,Nakuru,Stationery,Scientific Calculator,2,3500.0,2025-12-13,M-Pesa,Pending,-5,,customer_age_below_min(15)
+ORD-0032,Lucy Otieno,+254108627801,,Nakuru,Electronics,LED Desk Lamp,-3,7600.0,2024-04-07,Bank Transfer,Delivered,31,,quantity_below_min(1)
+ORD-0639,Daniel Kariuki,+254786029013,daniel.kariuki57@gmail.com,Mombasa,Stationery,A4 Exercise Book Pack,-3,1800.0,2025-04-26,Cash,Delivered,41,Fragile item,quantity_below_min(1)
+ORD-0832,Grace Wanjiku,+254755023252,grace.wanjiku56@gmail.com,Mombasa,Clothing,Denim Jacket,4,18000.0,,Cash,Delivered,49,Call on arrival,order_date_unparseable
+ORD-1167,Faith Omondi,+254771821713,faith.omondi3@shopmail.ke,Nairobi,Groceries,Cooking Oil 2L,0,650.0,2025-11-04,M-Pesa,Pending,32,Deliver before noon,quantity_below_min(1)
+ORD-0091,Daniel Wambui,+254752372557,daniel.wambui91@shopmail.ke,Mombasa,Clothing,Cotton Polo Shirt,-1,5600.0,2024-08-06,Cash,Delivered,56,Call on arrival,quantity_below_min(1)
+ORD-0729,Mercy Nyambura,+254792869552,mercy.nyambura50@shopmail.ke,Nairobi,Electronics,USB-C Power Bank,4,-1200.0,2024-03-29,,Returned,,Customer prefers SMS,amount_kes_below_min(1)
+ORD-0289,John Wanjiku,+254722887352,john.wanjiku95@example.com,Kisumu,Beauty & Personal Care,Herbal Shampoo,1,-1200.0,2026-02-16,M-Pesa,Delivered,42,Leave at reception,amount_kes_below_min(1)
+ORD-0716,Kevin Wambui,+254779165027,kevin.wambui37@shopmail.ke,Nairobi,Stationery,Scientific Calculator,3,5250.0,,M-Pesa,In Transit,46,Repeat buyer,order_date_unparseable
+ORD-0296,Mary Kiprop,+254790774236,mary.kiprop5@shopmail.ke,Nakuru,Electronics,LED Desk Lamp,1,1900.0,2029-01-20,M-Pesa,Pending,50,,order_date_after_max_date(today)
+ORD-0187,Grace Wanjiku,+254171017780,grace.wanjiku90@gmail.com,Kiambu,Electronics,USB-C Power Bank,1,0.0,2025-12-17,Cash,Pending,21,Fragile item,amount_kes_below_min(1)
+ORD-0314,Sarah Achieng,+254746649100,sarah.achieng23@shopmail.ke,,Clothing,Denim Jacket,1,-1200.0,2024-06-13,M-Pesa,Delivered,35,,amount_kes_below_min(1)
+ORD-0600,Kelvin Kiplagat,+254792370581,kelvin.kiplagat18@shopmail.ke,Nakuru,Electronics,LED Desk Lamp,1,1900.0,2028-05-14,Bank Transfer,Delivered,23,Leave at reception,order_date_after_max_date(today)
+ORD-0545,Joseph Ochieng,,joseph.ochieng60@example.com,Meru,Beauty & Personal Care,Beard Grooming Kit,2,-1200.0,2026-05-18,Bank Transfer,Delivered,64,,amount_kes_below_min(1)
+ORD-0966,Mercy Barasa,+254721406335,mercy.barasa93@shopmail.ke,Nakuru,Home & Kitchen,Flask 1.5L,3,4050.0,2026-08-26,M-Pesa,Delivered,150,,customer_age_above_max(110)
+ORD-1034,Mercy Nyambura,+254184935658,mercy.nyambura64@shopmail.ke,Mombasa,Stationery,Gel Pen Box,2,960.0,2028-05-14,M-Pesa,In Transit,29,,order_date_after_max_date(today)
+ORD-0447,Kevin Kariuki,+254784766775,kevin.kariuki59@shopmail.ke,Kiambu,Stationery,Scientific Calculator,4,7000.0,2029-01-20,M-Pesa,,58,,order_date_after_max_date(today)
+ORD-0302,Brian Wambui,+254713459536,brian.wambui11@shopmail.ke,Nairobi,Stationery,Hardcover Ledger,1,950.0,2024-12-26,Card,Delivered,-5,Customer prefers SMS,customer_age_below_min(15)
+ORD-0288,Faith Onyango,+254765917922,faith.onyango94@gmail.com,Uasin Gishu,Beauty & Personal Care,Herbal Shampoo,4,2800.0,2024-08-09,M-Pesa,In Transit,-5,Customer prefers SMS,customer_age_below_min(15)
+ORD-0861,David Mwangi,+254746285033,david.mwangi85@gmail.com,Kisumu,Home & Kitchen,Electric Kettle,0,7200.0,2025-01-03,M-Pesa,Delivered,57,Customer prefers SMS,quantity_below_min(1)
+ORD-0954,Kevin Barasa,+254735371040,kevin.barasa81@shopmail.ke,Nairobi,Home & Kitchen,Non-Stick Pan,5,9000.0,,Cash,Pending,21,Fragile item,order_date_unparseable
+ORD-0149,Catherine Mwangi,+254713473034,catherine.mwangi52@shopmail.ke,Nakuru,Home & Kitchen,Storage Container Set,3,-1200.0,2026-04-18,Cash,Delivered,61,,amount_kes_below_min(1)
+ORD-0355,Ann Nyambura,+254736739882,,Kilifi,Electronics,Bluetooth Speaker,3,-1200.0,2024-11-12,,Delivered,58,Leave at reception,amount_kes_below_min(1)
+ORD-0115,Catherine Muthoni,+254776605904,catherine.muthoni18@gmail.com,Kisumu,Beauty & Personal Care,Shea Body Lotion,5,4250.0,,Cash,In Transit,63,Deliver before noon,order_date_unparseable
+ORD-0814,Brian Onyango,+254755643468,brian.onyango38@shopmail.ke,Uasin Gishu,Clothing,Canvas Sneakers,-3,3200.0,2024-09-30,M-Pesa,In Transit,61,Deliver before noon,quantity_below_min(1)
+ORD-1173,Joseph Kariuki,+254737026688,joseph.kariuki9@example.com,Meru,Clothing,School Sweater,0,1200.0,2026-09-22,Bank Transfer,Delivered,33,Customer prefers SMS,quantity_below_min(1)
+ORD-0200,David Achieng,+254704876876,david.achieng6@example.com,Nairobi,Beauty & Personal Care,Beard Grooming Kit,3,99999999.0,2024-04-05,M-Pesa,Cancelled,,Repeat buyer,amount_kes_above_max(500000)
+ORD-0253,David Chebet,+254713916640,david.chebet59@example.com,Nairobi,Electronics,USB-C Power Bank,5,14000.0,2025-10-23,Cash,Delivered,-5,Call on arrival,customer_age_below_min(15)
+ORD-0009,Brian Barasa,+254774720049,brian.barasa9@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,5,99999999.0,2025-08-23,M-Pesa,In Transit,19,,amount_kes_above_max(500000)
+ORD-0737,Esther Wanjiku,+254761063427,,Kisumu,Home & Kitchen,Electric Kettle,1,2400.0,2025-12-07,M-Pesa,Delivered,150,Fragile item,customer_age_above_max(110)
+ORD-0540,Peter Wanjiku,+254755509950,peter.wanjiku55@gmail.com,,Beauty & Personal Care,Beard Grooming Kit,3,6300.0,2028-05-14,M-Pesa,Delivered,,,order_date_after_max_date(today)
+ORD-0509,Alice Naliaka,+254768125130,alice.naliaka24@gmail.com,Nairobi,Clothing,Denim Jacket,1,4500.0,2028-05-14,Card,Delivered,33,,order_date_after_max_date(today)
+ORD-0896,Catherine Mutua,+254737292937,catherine.mutua23@example.com,Mombasa,Groceries,Kenyan Tea Pack,0,450.0,2025-09-03,M-Pesa,Delivered,38,Deliver before noon,quantity_below_min(1)
+ORD-0781,Sarah Kamau,+254763816529,sarah.kamau5@example.com,Nairobi,Clothing,Canvas Sneakers,4,12800.0,2025-12-01,M-Pesa,In Transit,-5,Call on arrival,customer_age_below_min(15)
+ORD-1170,Peter Wanjiku,+254745209386,peter.wanjiku6@gmail.com,Nairobi,Stationery,Scientific Calculator,-3,3500.0,2025-10-31,Bank Transfer,Delivered,52,Fragile item,quantity_below_min(1)
+ORD-0721,Catherine Njoroge,+254706550702,,Uasin Gishu,Stationery,Hardcover Ledger,1,950.0,,Bank Transfer,Delivered,23,Fragile item,order_date_unparseable

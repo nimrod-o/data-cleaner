@@ -1,0 +1,98 @@
+{
+  "dataset_name": "kenyan_college_students",
+  "missing_tokens": [
+    "",
+    " ",
+    "N/A",
+    "n/a",
+    "NA",
+    "null",
+    "None",
+    "-",
+    "--",
+    "?",
+    "unknown",
+    "Not provided"
+  ],
+  "columns": {
+    "admission_no": {
+      "type": "id",
+      "missing_strategy": "drop_row"
+    },
+    "student_name": {
+      "type": "text",
+      "case": "title",
+      "strip_prefixes": ["Mr.", "Mrs.", "Ms.", "Dr."],
+      "missing_strategy": "keep"
+    },
+    "course": {
+      "type": "category",
+      "canonical": [
+        "Data Science",
+        "Software Engineering",
+        "Cybersecurity",
+        "Business Analytics",
+        "Cloud Computing"
+      ],
+      "aliases": {
+        "data sci": "Data Science",
+        "ds": "Data Science",
+        "software eng": "Software Engineering",
+        "softwre eng": "Software Engineering",
+        "swe": "Software Engineering",
+        "cyber sec": "Cybersecurity",
+        "cyber security": "Cybersecurity",
+        "bus analytics": "Business Analytics",
+        "ba": "Business Analytics",
+        "cloud": "Cloud Computing"
+      },
+      "cutoff": 0.70,
+      "missing_strategy": "fill_mode"
+    },
+    "phone": {
+      "type": "phone_ke",
+      "missing_strategy": "keep"
+    },
+    "date_of_birth": {
+      "type": "date",
+      "dayfirst": true,
+      "missing_strategy": "keep"
+    },
+    "fee_paid": {
+      "type": "currency",
+      "missing_strategy": "fill_median_by:course"
+    }
+  },
+  "validation": {
+    "admission_no": {
+      "required": true
+    },
+    "date_of_birth": {
+      "min_date": "1950-01-01",
+      "max_date": "2012-12-31",
+      "quarantine_unparseable": true
+    },
+    "fee_paid": {
+      "min": 0,
+      "max": 300000
+    }
+  },
+  "deduplication": {
+    "subset": ["admission_no"]
+  },
+  "outliers": {
+    "columns": ["fee_paid"],
+    "iqr_multiplier": 1.5
+  },
+  "column_order": [
+    "admission_no",
+    "student_name",
+    "course",
+    "course_imputed",
+    "phone",
+    "date_of_birth",
+    "fee_paid",
+    "fee_paid_imputed",
+    "fee_paid_outlier"
+  ]
+}

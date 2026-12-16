@@ -1,0 +1,1249 @@
+Order ID,Customer Name ,PHONE,Email,County,Product Category,Product,Quantity,Amount (KES),Order Date,Payment Method,Delivery Status,Customer Age,Notes
+ORD-0372,Mercy Naliaka,254724819487,mercy.naliaka81@gmail.com,Nakuru,Electronics,Wireless Earbuds,1,3500.0,2025-12-07,Cash,Delivered,fifty-two,Fragile item
+ORD-0120,Sarah Barasa,+254712310473,  SARAH.BARASA23@SHOPMAIL.KE ,Nairobi,Home & Kitchen,Storage Container Set,1,1600.0,2026-08-19,unknown,Delivered,twenty,Repeat buyer
+ORD-0755,  DAVID   kariuki ,254722185620,david.kariuki76@shopmail.ke,Kiambu,Beauty,Herbal Shampoo,3,2100/=,01/02/2025,Cash,Delivered,35,Repeat buyer
+ORD-0384,Esther Onyango,172637123,esther.onyango93@example.com,Nakuru,Home & Kitchen,Electric Kettle,2,4800.0,"August 08, 2026",Mpesa,Delivered,35,Repeat buyer
+ORD-1118,Esther Ochieng,0758-095-669,esther.ochieng51@gmail.com,Nairobi,Home & Kitchen,Electric Kettle,1,"KES 2,400",2024-08-09,M-Pesa,Delivered,28,Leave at reception
+ORD-0322,  BRIAN   njoroge ,715365996,brian.njoroge31@gmail.com,Kiambu,Beauty & Personal Care,Shea Body Lotion,5,4250.0,25-12-2025,m-pesa,Cancelled,66 yrs,
+ORD-0572,Dennis Chebet,741695135,dennis.chebet87@gmail.com,Machakos,Home/Kitchen,Flask 1.5L,4,5400.0,2026-01-10,M-Pesa,Delivered,39,Deliver before noon
+ORD-1197,  KELVIN   naliaka ,+254776634586,,Nakuru,home & kitchen,Storage Container Set,2,3200.0,17-09-2024,M-Pesa,Returned,49 yrs,Call on arrival
+ORD-1123,  ESTHER   naliaka ,+254736146949,esther.naliaka56@gmail.com,Nyeri,Groceries,Cooking Oil 2L,1,650.0,09 Nov 2025,M-Pesa,Delivered,48,Customer prefers SMS
+ORD-0544,Esther Kiprop,254780021033,esther.kiprop59@gmail.com,kiambu,Home & Kitchen,Storage Container Set,2,3200.0,"March 19, 2025",Cash,Pending,57,Leave at reception
+ORD-0837,David Kariuki,254154816852,david.kariuki61@gmail.com,kisumu,Electronics,USB-C Power Bank,4.0,11200.0,29/05/2025,M-Pesa,In Transit,,Call on arrival
+ORD-0671,Joseph Naliaka,0737 073 060,joseph.naliaka89@example.com,Nairobi,Electronics,LED Desk Lamp,5,9500.0,02/14/2024,EFT,Delivered,60,Fragile item
+ORD-0398,Beatrice Onyango,0784 663 753,beatrice.onyango10@gmail.com,Nairobi,Stationery,Gel Pen Box,4,KES 1920,2026-01-11,Cash,Transit,sixty-five,Call on arrival
+ORD-1062,Brian Omondi,+254756207361,,Nairobi,Beauty & Personal Care,Beard Grooming Kit,2,4200.0,2024-05-02,M-Pesa,Delivered,38,Call on arrival
+ ord-0087 ,Faith Njoroge,+254126417851,NA,Kisumu,Groceries,Kenyan Tea Pack,2,900.0,11 Dec 2025,Cash,Returned,20,Repeat buyer
+ORD-0245,David Naliaka,0146-301-873,david.naliaka51@example.com,Kisumu,Home & Kitchen,Storage Container Set,4,"KES 6,400",26-09-2024,M-Pesa,Delivered,twenty,Call on arrival
+ORD-1192,Joyce Otieno,254758310633,joyce.otieno28@gmail.com,Kiambu Cnty,Beauty & Personal Care,Shea Body Lotion,2,1700.0,15 Jul 2026,M PESA,Delivered,65 yrs,Fragile item
+ ord-0713 ,  SAMUEL MUTUA ,123644941,,Machakos,clothing,Cotton Polo Shirt,1,1400.0,09/01/2026,M-Pesa,In Transit,42 yrs,
+ORD-0953,David Wanjiku,0137 520 704,david.wanjiku80@gmail.com,mombasa,Groceries,Kenyan Tea Pack,3,1350/=,"February 01, 2025",M-Pesa,Delivered,54,Fragile item
+ORD-0604,Esther Ochieng,254142704561,esther.ochieng22@example.com,Kisumu,Stationery,Gel Pen Box,3,KES 1440,"August 13, 2024",cash,Delivered,52,Repeat buyer
+ORD-0632,Dennis Muthoni,0793-736-386,dennis.muthoni50@gmail.com,Mombasa County,Electronic,Bluetooth Speaker,four,16800.0,11/22/2025,Cash,Delivered,twenty-two,Call on arrival
+ORD-0827,Ms. John Naliaka,0769 975 058,,Kisumu,Electronics,Wireless Earbuds,2,7000.0,2026-05-14,M-Pesa,DELIVERED ,twenty-one,Leave at reception
+ORD-0714,Esther Wairimu,0777 991 676,  ESTHER.WAIRIMU35@EXAMPLE.COM ,Machakos,grocery,Cooking Oil 2L,3.0,1950.0,2024-11-22,Card,canceled,30,Repeat buyer
+ORD-0499,Lucy Otieno,0797244243,lucy.otieno14@gmail.com,Mombasa,Stationery,Hardcover Ledger,four,3800.0,"January 30, 2026",unknown,in transit,63 yrs,
+ORD-0697,Daniel Nyambura,0740350957,  DANIEL.NYAMBURA18@GMAIL.COM ,meru,Home & Kitchen,Flask 1.5L,0,2700.0,2026-10-25,M-Pesa,In Transit,64,Repeat buyer
+ORD-0301,Ms. Daniel Otieno,777251356,daniel.otieno10@gmail.com,Nyeri,Home & Kitchen,Flask 1.5L,4,5.4k,2026-04-28,M-Pesa,Delivered,58,Repeat buyer
+ORD-1084,Mercy Muthoni,0721636387,mercy.muthoni17@example.com,Nairobi,Electronics,USB-C Power Bank,2,5600.0,05/30/2025,M PESA,DELIVERED ,33,Customer prefers SMS
+ORD-1086,David Ochieng,+254752131689,david.ochieng19@shopmail.ke,kisumu,clothing,Cotton Polo Shirt,1,1400.0,2025-02-23,M-Pesa,In Transit,0,
+ORD-0425,Peter Chebet,0731296141,peter.chebet37@example.com,Nakuru,Home/Kitchen,Non-Stick Pan,2,3600.0,2024-09-18,Mpesa,pending,21,
+ORD-0666,Joyce Wambui,+254712440633,joyce.wambui84@gmail.com,Kilifi,Clothing,Cotton Polo Shirt,2,2800.0,24/12/2024,M-Pesa,Delivered,51,Deliver before noon
+ORD-0362,Alice Wairimu,0736441425,alice.wairimu71@gmail.com,Kilifi,stationery,Gel Pen Box,4,1920.0,22 Dec 2024,M-Pesa,Delivered,60,Leave at reception
+ORD-0917,  JOHN   kiprop ,738183912,NA,Uasin-Gishu,Home & Kitchen,Storage Container Set,4.0,6400.0,"November 22, 2025",Card,DELIVERED ,51,Fragile item
+ORD-0273,Joseph Mwangi,+254781233875,joseph.mwangi79@gmail.com,Nairobi,electronics,Wireless Earbuds,4,14000.0,2025-05-04,M-Pesa,Returned,26,
+ORD-0993,Daniel Njoroge,0717 430 207,daniel.njoroge23@gmail.com,MERU ,Beauty & Personal Care,Shea Body Lotion,1,KES 850,"July 08, 2026",Cash,pendng,32,Leave at reception
+ORD-0244,Beatrice Ochieng,+254119910706,beatrice.ochieng50@shopmail.ke,Nairobi,Electronics,USB-C Power Bank,3,8400.0,03/23/2024,CASH,Returned,51,Fragile item
+ORD-1060,Peter Wambui,763999336,peter.wambui90@shopmail.ke,Machakos,Beauty & Personal Care,Herbal Shampoo,2.0,1400.0,2025-03-27,Bank Transfer,Delivered,34,
+ORD-0601,Joyce Achieng,783641276,joyce.achieng19@gmail.com,,Groceries,Basmati Rice 5kg,5,"5,500.00",2024-02-05,M-Pesa,DELIVERED ,52,Fragile item
+ORD-0638,  MARY   muthoni ,0715 516 114,,Mombasa,Beauty & Personal Care,Shea Body Lotion,5,"4,250.00",08 Feb 2026,CARD,Delivered,55 yrs,Call on arrival
+ORD-0914,George Mwangi,0726-564-065,george.mwangi41@shopmail.ke,Uasin Gishu,Groceries,Cooking Oil 2L,1,650.0,2024-02-24,CASH,Delivered,58,Fragile item
+ORD-0475,Dr. Kelvin Ochieng,728866674,  KELVIN.OCHIENG87@EXAMPLE.COM ,Kiambu County,Home and Kitchen,Storage Container Set,2,3.2k,"March 17, 2025",M-Pesa,Delivered,57,
+ORD-0421,Ann Kariuki,0701772038,ann.kariuki33@gmail.com,Nairobi,Stationery,Scientific Calculator,4,-1200,13 Apr 2024,Cash,Delivered,48,Repeat buyer
+ORD-0110,Mercy Mutua,129477444,mercy.mutua13@shopmail.ke,Mombasa,Groceries,Maize Flour 2kg,1,KES 220,2024-04-06,m-pesa,In Transit,54,Deliver before noon
+ORD-0978,  BEATRICE   naliaka ,0746-432-802,  BEATRICE.NALIAKA8@EXAMPLE.COM ,Mombasa,Groceries,Maize Flour 2kg,1.0,220.0,11/18/2025,M-Pesa,Pending,38 yrs,
+ORD-0699,David Naliaka,738467093,  DAVID.NALIAKA20@SHOPMAIL.KE ,Mombasa,Stationary,A4 Exercise Book Pack,five,"KES 3,000",2024-08-05,Mpesa,DELIVERED ,45,Leave at reception
+ORD-1135,George Barasa,0769 887 334,  GEORGE.BARASA68@GMAIL.COM ,,Home & Kitchen,Electric Kettle,1,2400.0,2024-10-13,M-Pesa,In Transit,35,Repeat buyer
+ORD-0487,Sarah Chebet,254792237821,sarah.chebet2@shopmail.ke,Nairobi,Stationery,Hardcover Ledger,4,3800.0,08/23/2025,M-Pesa,Delivered,41,Deliver before noon
+ORD-0290,Brian Njoroge,254121194340,brian.njoroge96@example.com,NAIROBI ,Clothing,School Sweater,5,6000.0,06/15/2025,?,Pending,33,
+ORD-0712,Victor Njoroge,+254715449336,victor.njoroge33@gmail.com,nairobi,Electronics,Wireless Earbuds,3,"10,500.00",31-12-2025,Cash,in transit,Not provided,Leave at reception
+ORD-0142,  JOSEPH   achieng ,+254710506437,  JOSEPH.ACHIENG45@GMAIL.COM ,NAIROBI ,Groceries,Kenyan Tea Pack,5,Ksh2250,2024-06-11,Card,Delivered,,Customer prefers SMS
+ORD-0650,Ms. Mercy Barasa,+254111776303,mercy.barasa68@shopmail.ke,Machakos,Beauty,Shea Body Lotion,1,850.0,26-03-2025,Cash,NA,35,Not provided
+ORD-0703,Dennis Njoroge,0732-260-007,dennis.njoroge24shopmail.ke,Nakuru,Electronics,USB-C Power Bank,3.0,8400.0,21 Dec 2025,M-Pesa,Delivered,55,
+ORD-1015,John Achieng,254715026170,john.achieng45example.com,Kiambu,Beauty & Personal Care,Herbal Shampoo,2,1.4k,08-10-2026,M-Pesa,Delivered,51,Deliver before noon
+ORD-0790,Faith Kiprop,254779581910,  FAITH.KIPROP14@EXAMPLE.COM ,NAIROBI ,Beauty & Personal Care,Herbal Shampoo,1,700/=,2025-05-06,M-Pesa,In Transit,47 yrs,Leave at reception
+ORD-0625,  SARAH   onyango ,0791792573,  SARAH.ONYANGO43@SHOPMAIL.KE ,Kiambu,Clothing,Canvas Sneakers,5,16000/=,23/08/2025,CASH,Delivered,64,Repeat buyer
+ORD-0081,Alice Wanjiku,254716763083,,uasin gishu,Stationery,Hardcover Ledger,4,Ksh3800,15 Sep 2024,--,Delivered,61,Leave at reception
+ORD-0291,Ann Onyango,254146684734,ann.onyango0@gmail.com,Nairobi County,Beauty & Personal Care,Beard Grooming Kit,1,"KES 2,100","September 21, 2026",mpesa,In Transit,32,Repeat buyer
+ORD-0380,  ANN   chebet ,+254732578667,ann.chebet89@example.com,Nakuru County,Home & Kitchen,Electric Kettle,4.0,9600.0,2025-01-13,CASH,Delivered,forty-four,
+ORD-0391,  MS.   mercy njoroge ,0724955962,mercy.njoroge3@shopmail.ke,Nairobi County,Electronics,Wireless Earbuds,5,17.5k,12/01/2026,mpesa,Delivered,40,Deliver before noon
+ORD-0104,Lucy Wambui,0738 542 569,,Mombasa,Stationery,Gel Pen Box,1,KES 480,"March 10, 2025",M-Pesa,In Transit,29,Repeat buyer
+ORD-0831,Dr. John Onyango,254795991135,john.onyango55@example.com,NAIROBI ,Groceries,Basmati Rice 5kg,2.0,2200.0,06/17/2026,mpesa,Delivered,,Customer prefers SMS
+ ord-0858 ,Peter Njoroge,0700-714-651,peter.njoroge82@example.com,NAIROBI ,Home & Kitchen,Flask 1.5L,4,Ksh5400,2024-05-27,M-Pesa,Delivered,55,Fragile item
+ORD-0536,John Chebet,0795 132 923,john.chebet51@example.com,Nakuru,Clothing,Canvas Sneakers,4,12.8k,2024-04-12,M-Pesa,Delivered,,
+ORD-0879,Peter Onyango,+254767657839,peter.onyango6@gmail.com,Nbi,Home & Kitchen,Flask 1.5L,5,Ksh6750,08/05/2024,M PESA,pending,33,Repeat buyer
+ORD-0646,Samuel Wambui,135545506,samuel.wambui64@shopmail.ke,Mombasa,Electronics,LED Desk Lamp,3,5700.0,2024-03-07,n/a,Delivered,54,Fragile item
+ORD-0357,Beatrice Achieng,0732 146 352,beatrice.achieng66@shopmail.ke,Nairobi,STATIONERY,Gel Pen Box,1.0,480.0,15 Dec 2025,mpesa,Delivered,45,Leave at reception
+ORD-0852,Lucy Njoroge,0703-388-424,lucy.njoroge76@shopmail.ke,Killifi,Clothing,Cotton Polo Shirt,1,1400/=,2026-06-21,M-Pesa,Cancelled,39,Leave at reception
+ORD-1063,Faith Kamau,+254706394077,faith.kamau93@shopmail.ke,Nakuru County,beauty & personal care,Sunscreen Gel,4.0,6000.0,2026-09-26,M-Pesa,In Transit,61,Leave at reception
+ ord-0904 ,David Naliaka,0734 894 284,  DAVID.NALIAKA31@GMAIL.COM ,nairobi,Electronics,USB-C Power Bank,3,8400/=,19-11-2024,CASH,In Transit,20,Call on arrival
+ORD-0165,Joseph Nyambura,+254105759307,joseph.nyambura68@gmail.com,Machakos,Clothing,School Sweater,1,1200.0,27-03-2025,null,In Transit,56 yrs,
+ORD-0001,  PETER   barasa ,0748062059,peter.barasa1@gmail.com,Uasin Gishu,Home & Kitchen,Electric Kettle,5,12000.0,"April 12, 2025",M-Pesa,cancelled,57 yrs,Customer prefers SMS
+ORD-0248,  DAVID   naliaka ,+254795618723,david.naliaka54@example.com,Nairobi County,Electronics,Wireless Earbuds,5,17.5k,13 Oct 2024,Bank Transfer,Pending,33,Fragile item
+ORD-0429,Kelvin Onyango,0766 817 158,kelvin.onyango41@example.com,Nairobi,beauty & personal care,Sunscreen Gel,2,3000.0,11/06/2026,M-Pesa,Delivered,24,Repeat buyer
+ORD-0484,Daniel Wanjiku,+254762734098,,kisumu,grocery,Basmati Rice 5kg,2,"KES 2,200",2024-12-14,BANK TRANSFER,Pending,63,
+ORD-1049,Joyce Kamau,0787 530 854,joyce.kamau79@example.com,machakos,Groceries,Basmati Rice 5kg,5,5500/=,"April 16, 2024",Cash,Delivered,21,Call on arrival
+ORD-0563,  MRS.   john wanjiku ,771132352,john.wanjiku78@shopmail.ke,Nakuru,Groceries,Maize Flour 2kg,3,,30-06-2024,Bank Transfer,Returned,20,Deliver before noon
+ORD-0128,Joseph Njoroge,0721 095 492,joseph.njoroge31@gmail.com,Mombasa,Groceries,Cooking Oil 2L,1,650/=,19-06-2024,CASH,in transit,26 yrs,Leave at reception
+ORD-0883,Sarah Kiprop,0718373363,sarah.kiprop10@example.com,Nairobi County,Groceries,Cooking Oil 2L,2,1300.0,30/01/2024,M-Pesa,in transit,53,
+ORD-0129,  MERCY   onyango ,0128-025-088,"mercy.onyango32@example,com",Nakuru,Home & Kitchen,Storage Container Set,4,6.4k,2024-05-16,Bank transfer,Cancelled,24,
+ORD-0246,  MS.   joyce wanjiku ,0718-115-221,joyce.wanjiku52@example.com,Kisumu,Clothing,Denim Jacket,2,Ksh9000,"November 02, 2025",M-Pesa,Delivered,47,
+ORD-0321,Ann Mutua,0758331602,ann.mutua30@example.com,Mombasa,Clothing,Denim Jacket,4,18.0k,"April 22, 2025",Card,Pending,33,Repeat buyer
+ORD-1018,  SARAH   kariuki ,0722 850 396,  SARAH.KARIUKI48@SHOPMAIL.KE ,NAIROBI ,Electronics,LED Desk Lamp,4,,19/04/2025,m-pesa,Pending,forty-one,Customer prefers SMS
+ORD-0025,Joseph Mwangi,753734316,joseph.mwangi25@example.com,Meru,Personal Care,Beard Grooming Kit,five,10.5k,2025-05-14,M-Pesa,Delivered,66,Repeat buyer
+ORD-1073,  BEATRICE   wairimu ,+254756987743,beatrice.wairimu6@gmail.com,Nairobi,Electronics,USB-C Power Bank,three,8400.0,2026-03-30,bank transfer,delivered,62,Repeat buyer
+ORD-0558,  PETER   njoroge ,+254768047918,--,Uasin Gishu,Stationery,Scientific Calculator,four,,2025-07-08,mpesa,In Transit,36,Customer prefers SMS
+ORD-0007,  GRACE   muthoni ,0796 444 831,,Nairobi,Personal Care,Sunscreen Gel,4,"KES 6,000",2025-04-24,m-pesa,Delivered,N/A,Call on arrival
+ORD-0433,Grace Kiprop,0796 906 423,grace.kiprop45@shopmail.ke,Nakuru,Stationery,A4 Exercise Book Pack,5,3000.0,09/21/2025,Cash,Pending,22,Call on arrival
+ORD-0478,Daniel Chebet,0741-218-633,daniel.chebet90@example.com,Nairobi,Electronics,Bluetooth Speaker,3,12.6k,"February 07, 2024",Cash,Delivered,49,Customer prefers SMS
+ORD-0799,  ESTHER   naliaka ,0775-329-550,  ESTHER.NALIAKA23@SHOPMAIL.KE ,Nakuru,Personal Care,Shea Body Lotion,5,4250.0,25-04-2026,Cash,Delivered,24,Customer prefers SMS
+ORD-1001,Faith Wambui,+254797349485,  FAITH.WAMBUI31@SHOPMAIL.KE ,Mombasa,Groceries,Basmati Rice 5kg,four,4400.0,02/19/2025,,Delivered,62,Repeat buyer
+ORD-0378,  ANN   njoroge ,0788179538,  ANN.NJOROGE87@EXAMPLE.COM ,Kiambu,clothes,Cotton Polo Shirt,4,5.6k,2024-05-08,M-Pesa,Delivered,63,Repeat buyer
+ORD-0480,Grace Ochieng,0744499498,grace.ochieng92@example.com,Mombasa County,Electronics,USB-C Power Bank,4,"KES 11,200",13 Mar 2025,Cash,In Transit,43,Customer prefers SMS
+ORD-1082,Lucy Kiplagat,710953321,  LUCY.KIPLAGAT15@EXAMPLE.COM ,Nairobi,Stationary,A4 Exercise Book Pack,two,1.2k,02/19/2026,m-pesa,Delivered,33,Customer prefers SMS
+ORD-0420,  MERCY   wambui ,254764000557,  MERCY.WAMBUI32@EXAMPLE.COM ,,home & kitchen,Flask 1.5L,1,KES 1350,06/07/2024,CASH,Delivered,25 yrs,Call on arrival
+ORD-0076,Sarah Omondi,0794-556-189,sarah.omondi76@gmail.com,Kiambu,clothes,Canvas Sneakers,5,16000.0,10 Jun 2024,CARD,Delivered,46,
+ORD-0794,  DAVID   otieno ,+254744655927,david.otieno18@gmail.com,Mombasa County,Electronics,LED Desk Lamp,two,3800.0,04/10/2026,,In Transit,56,
+ORD-0146,Daniel Ochieng,+254741589402,daniel.ochieng49@gmail.com,Kisumu,Groceries,Cooking Oil 2L,5,KES 3250,25 Nov 2024,M PESA,?,62,
+ORD-0761,Kelvin Mwangi,0796 433 258,kelvin.mwangi82@gmail.com,Uasin Gishu,beauty & personal care,Shea Body Lotion,one,KES 850,2026-08-04,M-Pesa,Complete, ,Call on arrival
+ORD-0662,Samuel Chebet,0737968664,,Kisumu,Beauty,Shea Body Lotion,2.0,1700.0,07 Nov 2024,Card,Pending,50,Deliver before noon
+ORD-0583,  KELVIN   kamau ,719491619,  KELVIN.KAMAU1@EXAMPLE.COM ,Mombasa,Electronics,USB-C Power Bank,5,"KES 14,000",11 Oct 2026,Bank Transfer,Delivered,54,
+ORD-0171,Catherine Nyambura,+254738247990,  CATHERINE.NYAMBURA74@EXAMPLE.COM ,Meru,Home & Kitchen,Storage Container Set,2,"3,200.00",11/24/2024,m-pesa,Delivered,55,Deliver before noon
+ORD-1179,Esther Kiprop,0747207430,,Nakuru,Clothing,Canvas Sneakers,two,6400.0,"March 23, 2024",Card,Delivered,67,Leave at reception
+ORD-0911,Mary Otieno,0785044268,mary.otieno38@shopmail.ke,Meru,Electronics,LED Desk Lamp,4,"KES 7,600",21 Jan 2024,Bank Transfer,In Transit,64,Customer prefers SMS
+ORD-0767,Mary Kiprop,0724745119,--,Nairobi County,ELEC,Wireless Earbuds,4,"14,000.00",04 Oct 2025,M-Pesa,Delivered,61,
+ORD-0258,Catherine Kiplagat,0711654687,"catherine.kiplagat64@shopmail,ke",Eldoret,GROCERIES,Maize Flour 2kg,5,1100.0,2024-02-07,M-Pesa,DELIVERED ,20,Leave at reception
+ORD-0350,Daniel Wairimu,713901049,daniel.wairimu59@shopmail.ke,n/a,Home & Kitchen,Non-Stick Pan,4,Ksh7200,"October 10, 2026",M-Pesa,Pending,41,
+ORD-0744,  KEVIN   wambui ,0737 524 850,kevin.wambui65@gmail.com,Kilifi,STATIONERY,Hardcover Ledger,2,1900.0,13/08/2026,Bank Transfer,Complete,30,Repeat buyer
+ORD-1168,Catherine Kariuki,+254748808892,  CATHERINE.KARIUKI4@EXAMPLE.COM ,KISUMU ,Groceries,Cooking Oil 2L,2.0,1300.0,04/21/2025,Bank Transfer,In Transit,64,Customer prefers SMS
+ORD-0082,Victor Otieno,0726 997 295,victor.otieno82@gmail.com,Meru,Home/Kitchen,Flask 1.5L,4,5400.0,23 Sep 2024,CASH,Complete,54,Repeat buyer
+ORD-1182,Grace Naliaka,+254774905396,grace.naliaka18@example.com,Machakoss,Personal Care,Herbal Shampoo,5,"3,500.00",31/02/2025,Bank Transfer,pending,31,Repeat buyer
+ORD-0621,Peter Omondi,+254715674931,  PETER.OMONDI39@EXAMPLE.COM ,Mombasa,Stationery,A4 Exercise Book Pack,2,1200/=,10 Oct 2026,M-Pesa,Delivered,66,Leave at reception
+ORD-0515,Beatrice Muthoni,0752330988,beatrice.muthoni30@shopmail.ke,Kisumu,Home & Kitchen,Non-Stick Pan,4,"KES 7,200",2024-03-05,Bank transfer,In Transit,37,Deliver before noon
+ORD-0162,Brian Mwangi,+254143705451,  BRIAN.MWANGI65@EXAMPLE.COM ,kiambu,clothing,Cotton Polo Shirt,two,2800.0,15 Apr 2026,Card,Delivered,-,Fragile item
+ORD-0668,Mr. John Ochieng,0141 314 707,john.ochieng86@shopmail.ke,Uasin Gishu,Beauty & Personal Care,Sunscreen Gel,1.0,1500.0,23/05/2024,Cash ,In Transit,34,Repeat buyer
+ORD-0926,Kevin Omondi,254124539551,kevin.omondi53@shopmail.ke,Eldoret,Electronics,USB-C Power Bank,2,,2024-11-27,Bank Transfer,Delivered,,Customer prefers SMS
+ORD-0392,Samuel Wanjiku,104579479,samuel.wanjiku4@example.com,Mombasa,Electronics,Bluetooth Speaker,5,Ksh21000,2024-12-23,?,Returned,20,Customer prefers SMS
+ORD-0461,  SARAH   mutua ,0728 636 663,,Mombasa,Home/Kitchen,Storage Container Set,5,Ksh8000,16/05/2025,M-Pesa,Pending,fifty-two,Repeat buyer
+ORD-1164,Mr. Esther Kiprop,+254715212754,  ESTHER.KIPROP0@SHOPMAIL.KE ,Machakoss,Beauty & Personal Care,Shea Body Lotion,5,4250.0,2024-07-03,M-Pesa,In Transit,53,Call on arrival
+ORD-0728,Esther Njoroge,0746050152,esther.njoroge49@example.com,Nakuru County,clothing,School Sweater,2,2400.0,26-06-2026,M-Pesa,Delivered,28,
+ORD-0332,Mrs. Esther Wambui,0721-351-379,esther.wambui41@shopmail.ke,Kisumu,Stationery,Hardcover Ledger,2,1900.0,2024-09-27,Bank transfer,Delivered,40,
+ORD-0043,  DR.   george wambui ,787044491,george.wambui43@example.com,Nyeri,Stationery,A4 Exercise Book Pack,4,2400.0,31/08/2024,M-Pesa,Delivered,150,Customer prefers SMS
+ORD-0005,  MR.   alice barasa ,0747275455,,Nairobi,clothes,Denim Jacket,4,18.0k,2025-05-04,mpesa,Pending,47,
+ORD-0122,  ANN   kiplagat ,0772 170 879,ann.kiplagat25@gmail.com,Nyeri,Electronics,Wireless Earbuds,one,"KES 3,500","February 21, 2025",m-pesa,Delivered,49,Repeat buyer
+ORD-0074,  CATHERINE   ochieng ,772322109,catherine.ochieng74@gmail.com,Uasin Gishu,GROCERIES,Kenyan Tea Pack,2,0.9k,05/24/2025,m-pesa,Delivered,59,Deliver before noon
+ORD-0816,Mary Chebet,734002827,mary.chebet40@gmail.com,Machakos,Clothng,School Sweater,5,6000/=,24 Mar 2025,Mpesa,Delivered,65,Repeat buyer
+ORD-1087,George Kariuki,0784-122-435,,Meru,Beauty & Personal Care,Herbal Shampoo,1,700.0,2025-08-29,Bank Transfer,Delivered,35,Repeat buyer
+ORD-0736,Mary Kamau,726154666,mary.kamau57@example.com,Nairobi,Clothing,Denim Jacket,5,"KES 22,500",2025-11-07,M-Pesa,Delivered,51,
+ORD-0789,David Ochieng,0790 838 069,  DAVID.OCHIENG13@GMAIL.COM ,Kilifi,Beauty & Personal Care,Beard Grooming Kit,5,10.5k,25-11-2024,Cash,Delivered,23,
+ORD-1159,Mary Wairimu,0118389891,,Kilifi,Beauty & Personal Care,Sunscreen Gel,5,"7,500.00",04-07-2024,M-Pesa,Delivered,60,
+ORD-1139,  DANIEL   kiprop ,774411896,,Kiambu,Home and Kitchen,Non-Stick Pan,1,1800.0,16-03-2024,Cash,Pending,60,Customer prefers SMS
+ORD-1188,Kelvin Kariuki,0178 621 343,kelvin.kariuki24@shopmail.ke,Meru,Stationery,Scientific Calculator,5,8750.0,2024-11-22,card,pending,41,Leave at reception
+ORD-0257,Sarah Mutua,+254709426002,  SARAH.MUTUA63@SHOPMAIL.KE ,Mombasa,clothing,Denim Jacket,3,13500.0,02-07-2026,M-Pesa,Complete,,
+ORD-0960,Brian Otieno,+254772175272,brian.otieno87@example.com,Nakuru,clothes,Denim Jacket,2,9000.0,08/11/2025,M-Pesa,returned,,?
+ORD-0956,  KELVIN   nyambura ,180865192,  KELVIN.NYAMBURA83@EXAMPLE.COM ,Kisumu,Electronic,USB-C Power Bank,5,14000.0,03-09-2024,m-pesa,pendng,30,Repeat buyer
+ORD-0469,Kelvin Wanjiku,+254754128307,,Nairobi,Electronics,LED Desk Lamp,1,1900.0,21/09/2025,Card,Delivered,40,
+ORD-1129,  GRACE   kamau ,720989102,grace.kamau62@shopmail.ke,Nairobi County,Clothing,Denim Jacket,2.0,9000.0,23 Apr 2025,Card,Delivered,?,Customer prefers SMS
+ORD-0610,Kevin Wanjiku,0134-566-388,kevin.wanjiku28@shopmail.ke,Machakos,Electronics,USB-C Power Bank,2,"KES 5,600",07/13/2024,M-Pesa,Delivered,29,
+ORD-0164,Victor Mwangi,+254780322193,victor.mwangi67@shopmail.ke,Mombasa,Clothng,Canvas Sneakers,2,6400.0,2024-04-06,M-Pesa,Delivered,33,Fragile item
+ORD-0900,  SAMUEL   njoroge ,0746620711,samuel.njoroge27@example.com,Nairobi,Home & Kitchen,Storage Container Set,5,Ksh8000,2026-01-28,Mpesa,In Transit,33,Fragile item
+ORD-0145,Faith Nyambura,0199-579-203,faith.nyambura48@shopmail.ke,Kisumu,Groceries,Kenyan Tea Pack,3,"KES 1,350",2025-10-21,Mpesa,PENDING,58,Deliver before noon
+ORD-1181,Mary Mwangi,+254175619559,mary.mwangi17@shopmail.ke,Mombasa,GROCERIES,Maize Flour 2kg,4,880.0,"October 19, 2024",m-pesa,Delivered,66,Repeat buyer
+ORD-1070,Beatrice Ochieng,0745-630-656,beatrice.ochieng3@shopmail.ke,,Electronic,Bluetooth Speaker,5,21000.0,04-03-2025,mpesa,Delivered,fifty-six,Deliver before noon
+ORD-0116,  DANIEL   omondi ,254176334676,daniel.omondi19@gmail.com,Mombassa,Home & Kitchen,Non-Stick Pan,4,7.2k,20/04/2026,M-Pesa,Pending,43,Deliver before noon
+ORD-1113,Joseph Njoroge,0795-338-676,  JOSEPH.NJOROGE46@SHOPMAIL.KE ,Nairobi,electronics,Bluetooth Speaker,5,"21,000.00",2025-11-18,M-Pesa,delivered,0,Leave at reception
+ORD-0229,Peter Njoroge,+254733821591,  PETER.NJOROGE35@SHOPMAIL.KE ,Nakuru,Groceries,Cooking Oil 2L,2,1300/=,2026-08-20,M-Pesa,Transit,28,Customer prefers SMS
+ORD-0067,  ANN   wambui ,707675795,ann.wambui67@example.com,Nyeri,Beauty,Beard Grooming Kit,5,"10,500.00",2026-04-06,M-Pesa,Delivered,40,
+ORD-1081,  PETER   muthoni ,254777589832,  PETER.MUTHONI14@GMAIL.COM ,meru,Beauty & Personal Care,Herbal Shampoo,1,KES 700,2024-02-22,NA,In Transit,,Repeat buyer
+ORD-0870,Dennis Wairimu,0726 254 959,dennis.wairimu94@gmail.com,Uasin Gishu,grocery,Kenyan Tea Pack,3,"KES 1,350",28-09-2024,Bank Transfer,Delivered,27 yrs,Leave at reception
+ORD-0537,Kevin Muthoni,0777837289,kevin.muthoni52@shopmail.ke,Nairobi,Beauty & Personal Care,Beard Grooming Kit,5,Ksh10500,25-07-2024,Bank Transfer,Pending,,Repeat buyer
+ORD-0747,Mary Achieng,254730612902,mary.achieng68@example.com,Nairobi,ELEC,Commercial Printer Bundle,3,61050.0,13/08/2026,Bank Transfer,DELIVERED ,47,
+ ord-0169 ,  KELVIN MUTUA ,0728 353 219,,kisumu,Clothng,Denim Jacket,2,"9,000.00",05/03/2024,Cash,In Transit,19,
+ORD-1044,Brian Naliaka,+254760274326,  BRIAN.NALIAKA74@GMAIL.COM ,Mombasa,Electronic,USB-C Power Bank,2,"KES 5,600","February 06, 2025",Bank Transfer,Complete,21,Call on arrival
+ORD-1037,  KEVIN   otieno ,0766-877-091,kevin.otieno67@shopmail.ke,Nakuru,electronics,Wireless Earbuds,2,7.0k,01/11/2025,Cash,canceled,38,Deliver before noon
+ORD-0002,Mercy Kiplagat,+254742058088,mercy.kiplagat2@shopmail.ke,Kiambu Cnty,Beauty & Personal Care,Herbal Shampoo,1,700.0,30-09-2026,Bank transfer,In Transit,56 yrs,Leave at reception
+ORD-0893,Kelvin Wambui,0777-701-891,kelvin.wambui20@example.com,Kilifi,Home & Kitchen,Electric Kettle,4,9600.0,04/18/2024,CASH,Delivered,58,Call on arrival
+ORD-0872,Kevin Wairimu,+254713064048,kevin.wairimu96@gmail.com,Nakuru,Stationery,Hardcover Ledger,4,3800.0,2025-03-05,M-Pesa,Complete,46,Call on arrival
+ORD-0213,Sarah Wairimu,0756554679,sarah.wairimu19@example.com,Nairobi,Electronics,USB-C Power Bank,3,8400.0,04-09-2026,m-pesa,Pending,21,Repeat buyer
+ORD-0351,  FAITH   wanjiku ,720463217,faith.wanjiku60@gmail.com,Kiambu,Clothing,Cotton Polo Shirt,2.0,"2,800.00",2025-12-29,Credit Card,Delivered,19,Leave at reception
+ORD-0683,Mercy Wanjiku,254744467518,mercy.wanjiku4@example.com,Uasin Gishu,Clothing,Cotton Polo Shirt,5,7.0k,"November 13, 2024",Bank Transfer,Pending,48,Leave at reception
+ORD-0974,Ms. Joyce Kiprop,0767 313 612,joyce.kiprop4@shopmail.ke, ,Electronics,LED Desk Lamp,3,"5,700.00","September 07, 2026",m-pesa,Cancelled,47,
+ORD-1165,Beatrice Barasa,+254765256062,beatrice.barasa1@gmail.com,MSA,Home & Kitchen,Flask 1.5L,4,Ksh5400,2026-09-04,M-Pesa,DELIVERED ,42,Deliver before noon
+ORD-0287,Mrs. Alice Onyango,0716-556-814,alice.onyango93@gmail.com,Uasin Gishu,Stationery,Hardcover Ledger,4,3800.0,2024-09-17,Cash ,PENDING,45,Repeat buyer
+ORD-0337,  DANIEL   otieno ,0702814501,  DANIEL.OTIENO46@SHOPMAIL.KE ,Nairobi,clothing,Denim Jacket,4,18000.0,2024-07-24,Bank Transfer,Delivered,65,Customer prefers SMS
+ORD-0472,David Ochieng,723529095,david.ochieng84@example.com,Nairobi,Groceries,Kenyan Tea Pack,2.0,900.00,2026-01-20,M-Pesa,Delivered,sixty,
+ORD-0780,Peter Nyambura,+254723987144,  PETER.NYAMBURA4@GMAIL.COM ,Kisumu,Groceries,Cooking Oil 2L,2,1300.0,01/31/2026,Cash,Delivered,65,
+ORD-0126,  SAMUEL   naliaka ,721115444,samuel.naliaka29@gmail.com,nakuru,Beauty & Personal Care,Sunscreen Gel,1,1500.0,2026-10-13,M-Pesa,Delivered,30,Repeat buyer
+ORD-0099,  BEATRICE   otieno ,0721 917 805,beatrice.otieno2@shopmail.ke,Mombasa,Clothng,Canvas Sneakers,5,16.0k,18/10/2025,Credit Card,Cancelled,54 yrs,
+ ord-0407 ,  CATHERINE ACHIENG ,779339913,,nairobi,Groceries,Basmati Rice 5kg,4,Ksh4400,29/07/2025,m-pesa,Delivered,55,
+ORD-0435,Ann Barasa,+254726827580,ann.barasa47@shopmail.ke,Nairobi,stationery,Hardcover Ledger,1,950.0,2025-04-07,Cash,Delivered,37,
+ORD-0040,Kevin Kiplagat,0701008880,kevin.kiplagat40@example.com,Mombasa,clothes,Cotton Polo Shirt,4,Ksh5600,"November 23, 2024",Cash,Delivered,40,Fragile item
+ORD-0242,Dennis Kamau,757585007,dennis.kamau48@shopmail.ke,Nairobi,Home & Kitchen,Electric Kettle,3,7200/=,2026-10-26,M-Pesa,In Transit,38,Customer prefers SMS
+ORD-0836,  FAITH   njoroge ,0716 861 453,faith.njoroge60@gmail.com,Nairobi,Groceries,Cooking Oil 2L,three,1950/=,20-07-2025,M PESA,Delivered,23 yrs,Call on arrival
+ORD-0626,John Wambui,+254776269496,  JOHN.WAMBUI44@GMAIL.COM ,Uasin Gishu,Groceries,Basmati Rice 5kg,5,5500.0,27-09-2024,M-Pesa,Delivered,23,Call on arrival
+ORD-0046,Ann Omondi,0703312069,ann.omondi46@shopmail.ke,Nairobi County,Electronics,LED Desk Lamp,3,5700/=,2024-01-12,M-Pesa,PENDING,44,Customer prefers SMS
+ORD-0238,Ms. Faith Otieno,0737875392,,Kisumu,Personal Care,Beard Grooming Kit,2,4.2k,"June 24, 2026",EFT,in transit,38,Repeat buyer
+ORD-0293,Lucy Omondi,764021022,lucy.omondi2@example.com,Nairobi,Groceries,Cooking Oil 2L,1,650.00,06/15/2024,Cash ,Delivered,49,Repeat buyer
+ORD-0506,Kelvin Kariuki,+254775667826,kelvin.kariuki21@shopmail.ke,Nakuru Cnty,GROCERIES,Kenyan Tea Pack,2,900.0,"March 26, 2025",Cash,Delivered,65,Fragile item
+ORD-0919,George Wairimu,254718894377,george.wairimu46@shopmail.ke,Mombasa County,Clothing,Cotton Polo Shirt,3,"4,200.00","September 14, 2024",Mpesa,Delivered,37,Call on arrival
+ORD-1053,Dennis Chebet,+254725801121,dennis.chebet83@example.com,Kiambu,Electronics,Wireless Earbuds,5,"17,500.00",26-06-2024,Mpesa,Delivered,34,Deliver before noon
+ORD-0395,  PETER   kiprop ,0712,peter.kiprop7@gmail.com,Kilifi,Groceries,Maize Flour 2kg,5,1.1k,03 Jul 2024,mpesa,Delivered,36,Repeat buyer
+ORD-0664,  GEORGE   naliaka ,0116-116-663,george.naliaka82@example.com,Nairobi,Home & Kitchen,Storage Container Set,2,3200.0,2025-03-03,Bank Transfer,Delivered,35 yrs,Customer prefers SMS
+ORD-0830,Mr. Peter Chebet,07123456789,  PETER.CHEBET54@EXAMPLE.COM ,Kilifi,Home & Kitchen,Storage Container Set,4,6400.0,2026-02-02,m-pesa,Delivered,,
+ORD-0320,Peter Kariuki,+254704924534,  PETER.KARIUKI29@SHOPMAIL.KE ,Nakuru,Electronics,USB-C Power Bank,3,8400.0,"July 27, 2026",M-Pesa,Delivered,30,Leave at reception
+ORD-0559,Dennis Mutua,734398730,  DENNIS.MUTUA74@GMAIL.COM ,Uasin Gishu,Stationary,Scientific Calculator,2,"3,500.00",01/28/2024,M-Pesa,Delivered,66,Leave at reception
+ORD-1176,George Wairimu,+254717685988,  GEORGE.WAIRIMU12@EXAMPLE.COM ,meru,grocery,Basmati Rice 5kg,2.0,"KES 2,200","August 10, 2024",M-Pesa,Cancelled,26,Call on arrival
+ORD-0860,John Wairimu,0747 603 798,,Nakuru,Clothing,Denim Jacket,4,18000.0,2025-03-18,Cash,Cancelled,60,Customer prefers SMS
+ORD-0915,Daniel Muthoni,0173-837-981,daniel.muthoni42@gmail.com,Nairobi,Groceries,Maize Flour 2kg,1,220.00,2024-06-11,Cash,In Transit,67,Call on arrival
+ ord-0810 ,  SAMUEL KARIUKI ,0749296710,,nyeri,Groceries,Maize Flour 2kg,4.0,880.00,2026-09-22,Cash,Delivered,52,
+ORD-0371,David Mutua,+254785396400,david.mutua80@example.com,KISUMU ,Stationery,Scientific Calculator,5,8750.0,26 Jul 2025,cash,Delivered,42,Customer prefers SMS
+ORD-1125,Ann Ochieng,748303367,  ANN.OCHIENG58@SHOPMAIL.KE ,Nairobi,Groceries,Kenyan Tea Pack,5.0,,2025-06-26,Card,Pending,62,
+ORD-0383,John Wambui,0750665680,john.wambui92@example.com,Machakos,Stationery,Scientific Calculator,3,"5,250.00","March 04, 2025",M PESA,Delivered,56,Fragile item
+ORD-0387,Beatrice Omondi,+254759385846,beatrice.omondi96@shopmail.ke,Nakuru,Beauty & Personal Care,Herbal Shampoo,3,2100/=,01-12-2024,cash,Delivered,24,Call on arrival
+ORD-1134,Mary Chebet,254772917716,mary.chebet67@example.com,kiambu,Beauty & Personal Care,Sunscreen Gel,4,6000.0,2024-12-29,Bank Transfer,Delivered,twenty-six,Customer prefers SMS
+ORD-0331,  DAVID   wanjiku ,+254710755844,david.wanjiku40@shopmail.ke,Nakuru County,Stationery,Scientific Calculator,2,3500.0,2025-12-13,M-Pesa,Pending,-5,
+ORD-0517,Joseph Omondi,+254711688306,,Machakoss,Home/Kitchen,Flask 1.5L,3,4050.0,2026-05-19,Cash ,delivered,60,
+ORD-0521,  JOYCE   kamau ,+254759966386,joyce.kamau36@gmail.com,Kisumu,Clothing,School Sweater,2,2400.0,11-02-2025,M-Pesa,Delivered,62,
+ORD-0382,Sarah Nyambura,+254792485203,,Nairobi,Beauty & Personal Care,Shea Body Lotion,1,850.0,19/05/2025,M PESA,Delivered,35,Call on arrival
+ORD-0464,Dennis Onyango,+254158716818,dennis.onyango76@gmail.com,,Beauty,Shea Body Lotion,3,2550.0,08/13/2026,M-Pesa,Complete,,
+ORD-0674,Alice Mutua,0744-872-831,alice.mutua92@example.com,nairobi,Clothing,Cotton Polo Shirt,1,1400.0,2025-02-12,M-Pesa,Complete,19,Call on arrival
+ORD-0754,Dennis Onyango,+254781208051,  DENNIS.ONYANGO75@SHOPMAIL.KE ,,Electronics,Wireless Earbuds,5,17.5k,"March 04, 2024",M-Pesa,Delivered,45,Customer prefers SMS
+ORD-0217,  ALICE   achieng ,+254700282640,  ALICE.ACHIENG23@EXAMPLE.COM ,kisumu,Home/Kitchen,Non-Stick Pan,4.0,7200.0,2025-09-10,Mpesa,Cancelled,55,Leave at reception
+ORD-1009,Grace Wambui,0748 433 861,grace.wambui39@shopmail.ke,Nairobi,stationery,A4 Exercise Book Pack,5,"3,000.00",2024-03-11,m-pesa,In Transit,47,
+ORD-0272,Joseph Wambui,794619138,  JOSEPH.WAMBUI78@SHOPMAIL.KE ,null,Stationary,A4 Exercise Book Pack,1,600/=,2025-05-06,m-pesa,Pending,33,Fragile item
+ORD-0032,Lucy Otieno,0108627801,,Nakuru,Electronics,LED Desk Lamp,-3,7600.0,2024-04-07,bank transfer,Delivered,31,
+ ord-1030 ,Joyce Naliaka,0748-123-462,joyce.naliaka60@example.com,Nakuru,Groceries,Maize Flour 2kg,4,880.0,2024-09-16,Bank Transfer,Delivered,35,Repeat buyer
+ORD-0694,Ann Kamau,+254786080229,ann.kamau15@gmail.com,Nakuru,Electronics,Wireless Earbuds,4,14000.0,2026-01-06,Bank Transfer,Delivered,31,
+ORD-0224,Lucy Kiprop,0749-314-943,lucy.kiprop30@shopmail.ke,Killifi,Home & Kitchen,Electric Kettle,3,7200.0,12-08-2026,mpesa,Pending,61,Call on arrival
+ORD-0063,Dennis Kariuki,254775192090,dennis.kariuki63@gmail.com,Nakuru,Clothing,Cotton Polo Shirt,3,4200.0,17-07-2026,BANK TRANSFER,Delivered,27,Customer prefers SMS
+ORD-0909,  LUCY   kariuki ,254776157178,  LUCY.KARIUKI36@GMAIL.COM ,MSA,Stationary,Hardcover Ledger,1,950.00,28/10/2026,M-Pesa,Pending,32,Customer prefers SMS
+ORD-0185,George Wambui,0735199231,george.wambui88@example.com,Kisumu County,Home & Kitchen,Flask 1.5L,2,2700/=,2026-03-31,Cash,In-Transit,thirty-eight,
+ORD-0812,Kelvin Barasa,0788-250-315,n/a,Meru,groceries ,Cooking Oil 2L,2,"1,300.00","August 18, 2026",M-Pesa,Pending,47,NA
+ORD-0958,Esther Omondi,0772-148-136,esther.omondi85@shopmail.ke,Uasin Gishu,Stationery,Gel Pen Box,3,1440.0,18-10-2024,Bank Transfer,Pending,39,Fragile item
+ORD-0308,Lucy Kiprop,+254783022060,,Mombasa,Electronics,USB-C Power Bank,4,11200.0,2026-01-11,M-Pesa,In Transit,thirty-nine,
+ORD-0427,  BEATRICE   wambui ,0709650545,beatrice.wambui39@shopmail.ke,Nairobi,Electronics,Bluetooth Speaker,4,16800.0,06/10/2025,Cash,Delivered,62,
+ORD-0772,Mary Nyambura,254701191188,  MARY.NYAMBURA93@SHOPMAIL.KE ,Nakuru,Groceries,Basmati Rice 5kg,5,5500.0,2026-01-21,M-Pesa,Returned,45,Repeat buyer
+ORD-0354,  DAVID   wairimu ,0784 970 242,david.wairimu63@gmail.com,Mombasa,groceries ,Cooking Oil 2L,5.0,3250.0,11/12/2024,M-Pesa,Delivered,35,
+ORD-1064,John Kiplagat,109630810,john.kiplagat94@shopmail.ke,Mombassa,Home & Kitchen,Flask 1.5L,2.0,2.7k,04 Mar 2025,M-Pesa,delivered,64,Call on arrival
+ORD-0807,Catherine Achieng,254119203786,catherine.achieng31@example.com, ,Electronics,USB-C Power Bank,2,5600.0,16-03-2024,card,Complete,66,Leave at reception
+ORD-1162,  ANN   barasa ,254719979668,ann.barasa95@example.com,Nakuru,Groceries,Maize Flour 2kg,3,KES 660,09/02/2026,M-Pesa,Delivered,24,Customer prefers SMS
+ORD-0720,  ESTHER   kiplagat ,0770 074 563,esther.kiplagat41@gmail.com,Kiambu,Groceries,Maize Flour 2kg,4,Ksh880,13 Oct 2026,Cash ,Delivered,57,Call on arrival
+ORD-1137,Catherine Achieng,+254772974402,catherine.achieng70@gmail.com,Nairobi,grocery,Basmati Rice 5kg,2,2200.0,"September 16, 2024",Bank Transfer,Delivered,60,Customer prefers SMS
+ORD-0182,  MR.   beatrice mutua ,0727-840-589,beatrice.mutua85@example.com,Machakoss,Stationery,A4 Exercise Book Pack,2,"1,200.00",2025-05-10,Bank Transfer,pendng,64,
+ORD-0552,Daniel Barasa,+254104376145,daniel.barasa67@example.com,Kisumu,Groceries,Kenyan Tea Pack,1,450.00,2026-01-31,Cash,Delivered,25,Call on arrival
+ORD-0143,David Ochieng,+254734271229,--,Kiambu County,Clothng,School Sweater,2,2400.0,2026-10-29,M-Pesa,Complete,36,
+ORD-1083,Samuel Nyambura,726574706,samuel.nyambura16@shopmail.ke,KISUMU ,Beauty & Personal Care,Herbal Shampoo,1,700.0,14 Feb 2025,null,Delivered,53 yrs,Deliver before noon
+ ord-0448 ,Victor Wanjiku,+254757456723,victor.wanjiku60@example.com,Mombasa,Groceries,Maize Flour 2kg,3,660.0,21/12/2025,Bank Transfer,pending,24,
+ORD-1003,  KEVIN   wambui ,0722 834 033,kevin.wambui33@example.com,Nairobi,Home & Kitchen,Electric Kettle,5,"12,000.00","December 22, 2025",card,Delivered,60,Call on arrival
+ORD-0775,  KELVIN   kiplagat ,725690329,kelvin.kiplagat96@example.com,Nairobi,Home & Kitchen,Flask 1.5L,3,4050.0,2026-07-27,Mpesa,In-Transit,44 yrs,Leave at reception
+ORD-1088,  PETER   nyambura ,0755276445,  PETER.NYAMBURA21@GMAIL.COM ,Nairobi County,stationery,Hardcover Ledger,2,"1,900.00",09/06/2025,m-pesa,DELIVERED ,20,Fragile item
+ORD-0962,  SARAH   kiplagat ,0719-043-392,sarah.kiplagat89@example.com,Kiambu,Clothing,Cotton Polo Shirt,1,"1,400.00",10/09/2024,Bank Transfer,Delivered,36,Call on arrival
+ORD-0733,Alice Wairimu,733918986,alice.wairimu54@example.com,KISUMU ,Stationery,A4 Exercise Book Pack,5,"KES 3,000",08/17/2025,M-Pesa,delivered,45,Fragile item
+ORD-0406,Brian Kamau,0788-191-449,brian.kamau18@gmail.com,Uasin Gishu,Stationary,Hardcover Ledger,3,2850.0,01 Feb 2025,Cash,DELIVERED ,64,Fragile item
+ORD-0972,  ESTHER   muthoni ,0175457282,esther.muthoni2@gmail.com,mombasa,Home & Kitchen,Flask 1.5L,4,5400.0,2026-09-12,Mpesa,,47,Customer prefers SMS
+ORD-1155,Peter Ochieng,754819329,  PETER.OCHIENG88@SHOPMAIL.KE ,Mombasa County,Beauty & Personal Care,Shea Body Lotion,1.0,850.0,13-11-2024,Bank transfer,In Transit,63,
+ORD-0973,  DENNIS   kamau ,+254775046555,dennis.kamau3@example.com,nairobi,Electronics,Commercial Printer Bundle,3,65416.0,07/14/2026,M-Pesa,Delivered,twenty-one,Leave at reception
+ ord-0550 ,  BEATRICE MWANGI ,781643727,,Machakos,Home & Kitchen,Flask 1.5L,1,1350.0,12/19/2024,Cash ,unknown,34,
+ORD-1038,  LUCY   achieng ,+254791836813,lucy.achieng68@example.com,Kisumu County,Electronic,Bluetooth Speaker,5,21000.0,"July 16, 2024",Cash,In Transit,66,
+ORD-0693,Peter Kiplagat,+254719767812,peter.kiplagat14@shopmail.ke,Nairobi,Home & Kitchen,Electric Kettle,4,9600.0,31/12/2025,M-Pesa,Delivered,,Fragile item
+ORD-0912,  ANN   mutua ,254754873521,ann.mutua39@example.com,Nairobi,Groceries,Maize Flour 2kg,2,440.0,17-01-2025,Bank Transfer,Delivered,42,Leave at reception
+ORD-0048,Joyce Kariuki,0119128797,joyce.kariuki48@example.com,nairobi,Groceries,Cooking Oil 2L,3,"1,950.00",03/15/2026,M-Pesa,Returned,61 yrs,Deliver before noon
+ORD-0628,  FAITH   mutua ,758263928,  FAITH.MUTUA46@EXAMPLE.COM ,Nbi,groceries ,Maize Flour 2kg,4,880.0,2025-02-11,M-Pesa,Complete,34,Leave at reception
+ORD-0576,Daniel Mutua,742343955,daniel.mutua91@gmail.com,Kisumu,Groceries,Basmati Rice 5kg,2,2.2k,"November 02, 2024",Bank Transfer,Delivered,60,unknown
+ORD-0307,  DENNIS   chebet ,0730-540-522,  DENNIS.CHEBET16@SHOPMAIL.KE ,,Clothing,Cotton Polo Shirt,1,1400/=,29-04-2025,Card,Returned,62,Repeat buyer
+ORD-0498,Grace Naliaka,+254772054832,grace.naliaka13@gmail.com,MERU ,Beauty & Personal Care,Beard Grooming Kit,4,Ksh8400,2025-02-21,Cash,Returned,52,Customer prefers SMS
+ORD-0706,Ms. Faith Wambui,254741917321,faith.wambui27@shopmail.ke,Nairobi,Groceries,Cooking Oil 2L,3,1950.0,22 Jul 2026,Card,Delivered,21,
+ORD-0168,Mr. Beatrice Njoroge,0701-736-554,beatrice.njoroge71@gmail.com,Nairobi,Personal Care,Beard Grooming Kit,1,2100.0,2026-03-23,card,In Transit,27,Call on arrival
+ORD-0326,Lucy Wairimu,0781-954-279,  LUCY.WAIRIMU35@EXAMPLE.COM ,Kiambu,Clothing,School Sweater,four,"KES 4,800","March 14, 2024",Mpesa,Delivered,58,Repeat buyer
+ORD-0386,Ann Kiprop,0766-878-422,ann.kiprop95@shopmail.ke,Nairobi,Stationery,Scientific Calculator,4,7000.0,25-07-2024,M-Pesa,delivered,57,
+ORD-0374,Catherine Barasa,737083180,  CATHERINE.BARASA83@GMAIL.COM ,mombasa,Beauty & Personal Care,Sunscreen Gel,4,6000.0,28-01-2024,M-Pesa,Delivered,n/a,Repeat buyer
+ORD-0571,  ALICE   barasa ,770156638,alice.barasa86@example.com,Machakoss,Beauty,Herbal Shampoo,2,1400.0,04/13/2024,M-Pesa,Delivered,25,
+ ord-0137 ,  JOHN OTIENO ,775070648,,Kisumu,Stationery,Scientific Calculator,3,5250.0,"April 09, 2025",M-Pesa,Delivered,22 yrs,
+ORD-0933,Peter Wambui,0770 536 357,  PETER.WAMBUI60@EXAMPLE.COM ,Meru,Clothing,School Sweater,1,1.2k,"April 27, 2026",M-Pesa,pending,61,Call on arrival
+ORD-0153,Mrs. Catherine Chebet,0157 029 863,catherine.chebet56@gmail.com,nairobi,Home & Kitchen,Flask 1.5L,3,4050.0,2026-08-16,M-Pesa,PENDING,50,
+ORD-0324,Sarah Otieno,+254708810607,sarah.otieno33@gmail.com,Nairobi,Beauty & Personal Care,Shea Body Lotion,3,2550.0,11-04-2025,M PESA,Pending,30,Deliver before noon
+ORD-1095,Brian Wairimu,+254104697073,brian.wairimu28@gmail.com,Mombasa,Beauty & Personal Care,Beard Grooming Kit,4,8400.0,17 Aug 2024,BANK TRANSFER,Delivered,32,
+ORD-1180,Alice Otieno,792484640,alice.otieno16@shopmail.ke,Nairobi,Stationery,A4 Exercise Book Pack,2,1200.0,2025-10-03,Mpesa,In Transit,45,?
+ORD-0443,  JOHN   achieng ,254149092073,john.achieng55@gmail.com, ,Groceries,Cooking Oil 2L,2,"1,300.00",2025-09-23,mpesa,Delivered,40,
+ORD-0902,Joseph Wambui,+254788834715,joseph.wambui29@gmail.com,Nairobi,Electronics,LED Desk Lamp,3,5.7k,06/09/2025,M-Pesa,Delivered,55,Call on arrival
+ORD-0939,Mercy Mwangi,0751 625 567,mercy.mwangi66@gmail.com,Kiambu,Clothing,Denim Jacket,3,13500/=,2026-07-27,M-Pesa,delivered,20,Deliver before noon
+ORD-0639,Daniel Kariuki,0786-029-013,  DANIEL.KARIUKI57@GMAIL.COM ,Mombasa,Stationery,A4 Exercise Book Pack,-3,1800/=,2025-04-26,Cash,Delivered,41,Fragile item
+ORD-0566,Catherine Mutua,254774523100,  CATHERINE.MUTUA81@EXAMPLE.COM ,,Beauty & Personal Care,Sunscreen Gel,1,1500.0,2025-05-22,M-Pesa,Pending,32,Call on arrival
+ORD-1150,George Wanjiku,0702 051 906,george.wanjiku83@example.com,Uasin Gishu,Electronics,Wireless Earbuds,2,7000/=,2024-01-18,M-Pesa,In-Transit,23,Deliver before noon
+ORD-0717,Lucy Ochieng,772651295,,Meru,Clothing,School Sweater,5,6000.0,2024-12-17,cash,Delivered,25 yrs,
+ ord-0803 ,  BEATRICE   otieno ,+254744962086,  BEATRICE.OTIENO27@EXAMPLE.COM ,Kisumu County,Beauty & Personal Care,Herbal Shampoo,3,Ksh2100,2026-10-27,M-Pesa,Cancelled,44,
+ORD-0500,John Kariuki,729326638,john.kariuki15@example.com,Machakos,Electronics,USB-C Power Bank,4,11200.0,"April 04, 2025",M-Pesa,Delivered,30,Customer prefers SMS
+ORD-0102,Joyce Kamau,0796950037,joyce.kamau5@gmail.com,Kisumu,GROCERIES,Maize Flour 2kg,3,660.0,2024-01-10,Bank Transfer,Delivered,62,Repeat buyer
+ORD-0188,Sarah Naliaka,254743961905,sarah.naliaka91@shopmail.ke,MSA,Beauty & Personal Care,Beard Grooming Kit,2,"KES 4,200",2026-10-28,m-pesa,Complete,52,Customer prefers SMS
+ORD-0319,  GRACE   mutua ,0715087717,,Kisumu,Beauty & Personal Care,Shea Body Lotion,1,850.0,"February 02, 2025",M-Pesa,Delivered,,Call on arrival
+ORD-0730,Sarah Barasa,254797995399,sarah.barasa51shopmail.ke,Kiambu,Stationery,Gel Pen Box,5,2400.0,2025-10-28,M-Pesa,Cancelled,56,Repeat buyer
+ORD-1100,Samuel Otieno,0723 484 435,  SAMUEL.OTIENO33@GMAIL.COM ,Mombasa,Electronics,Bluetooth Speaker,3,"12,600.00",05/24/2024,M-Pesa,Delivered,24 yrs,Customer prefers SMS
+ORD-1199,Kevin Mutua,254759200524,kevin.mutua35@example.com, ,electronics,Commercial Printer Bundle,two,81055.0,04/25/2024,Bank Transfer,Complete,47,
+ORD-0795,George Mwangi,732507231,george.mwangi19@shopmail.ke,Nyeri,Beauty & Personal Care,Herbal Shampoo,1,KES 700,2026-05-24,M-Pesa,delivered,42,Leave at reception
+ORD-0151,Kevin Nyambura,0787791929,,Nairobi,electronics,Bluetooth Speaker,1,4.2k,09/28/2025,CASH,Delivered,50,Customer prefers SMS
+ORD-0832,Grace Wanjiku,254755023252,grace.wanjiku56@gmail.com,Mombasa County,Clothing,Denim Jacket,4,"KES 18,000",30/02/2025,CASH,Delivered,49,Call on arrival
+ORD-1057,  VICTOR   kamau ,0176-343-467,  VICTOR.KAMAU87@GMAIL.COM ,Uasin Gishu,Beauty,Sunscreen Gel,2,Ksh3000,01/21/2025,Card,Delivered,67,
+ORD-0221,Joyce Kiprop,254723514481,  JOYCE.KIPROP27@SHOPMAIL.KE ,Kisumu,Groceries,Basmati Rice 5kg,2,2200.0,"February 11, 2024",cash,Delivered,19,Call on arrival
+ORD-0828,Faith Njoroge,0751865458,faith.njoroge52@shopmail.ke,MERU ,Groceries,Basmati Rice 5kg,4,"KES 4,400",2024-07-13,Cash,Delivered,63,Fragile item
+ORD-1151,David Barasa,0714-039-703,david.barasa84@example.com,Mombasa,Clothng,School Sweater,4,4800/=,22-10-2024,M-Pesa,Delivered,62,Call on arrival
+ORD-0494,Grace Mwangi,737544955,  GRACE.MWANGI9@EXAMPLE.COM ,Mombasa,GROCERIES,Cooking Oil 2L,1,KES 650,27 Jun 2026,CASH,Delivered,49,
+ORD-1109,Faith Onyango,+254173866326,faith.onyango42@example.com,nairobi,Electronics,USB-C Power Bank,5,14000.0,09 Mar 2026,M-Pesa,Delivered,,Repeat buyer
+ORD-0932,Mercy Omondi,0796 060 123,mercy.omondi59@example.com,Mombasa County,Groceries,Maize Flour 2kg,4,880.0,"January 30, 2026",M-Pesa,delivered,67,
+ORD-0432,Daniel Onyango,254745004554,daniel.onyango44@gmail.com,nairobi,Clothing,Denim Jacket,4,18000.0,10/26/2024,CASH,Delivered,61,Leave at reception
+ORD-1102,  DAVID   chebet ,0140-263-796,david.chebet35@shopmail.ke,Nakuru,stationery,Scientific Calculator,4,7000.0,2026-06-12,M-Pesa,Delivered,54,
+ORD-0285,Joseph Wanjiku,0727-942-250,  JOSEPH.WANJIKU91@EXAMPLE.COM ,Mombasa,Beauty & Personal Care,Beard Grooming Kit,1,2.1k,2024-09-12,M-Pesa,Pending,45,Call on arrival
+ORD-0615,Daniel Onyango,254167728969,daniel.onyango33@shopmail.ke,Machakos,Groceries,Kenyan Tea Pack,5,"KES 2,250",03/09/2026,M-Pesa,In-Transit,44 yrs,Call on arrival
+ORD-1026,  GRACE   muthoni ,142907562,grace.muthoni56@shopmail.ke,Mombasa,Groceries,Maize Flour 2kg,1,220.0,05/19/2025,M-Pesa,Delivered,63,Repeat buyer
+ORD-1023,  DAVID   onyango ,254195895755,david.onyango53@shopmail.ke,Nairobi,Groceries,Cooking Oil 2L,5.0,"KES 3,250",09/25/2024,M-Pesa,DELIVERED ,fifty-nine,Customer prefers SMS
+ ord-1076 ,  GEORGE KIPLAGAT ,254749793995,,Uasin Gishu,Groceries,Kenyan Tea Pack,two,Ksh900,2026-10-07,Mpesa,Delivered,25,
+ORD-0492,Daniel Barasa,+254718521199,  DANIEL.BARASA7@EXAMPLE.COM ,Nairobi,Home & Kitchen,Flask 1.5L,5,6750/=,28 Nov 2024,m-pesa,Delivered,22,Fragile item
+ORD-0026,Beatrice Kariuki,+254755760217,beatrice.kariuki26@example.com,Kiambu,Home & Kitchen,Storage Container Set,5,Ksh8000,"May 20, 2024",Cash ,Complete,49 yrs,Fragile item
+ORD-0359,Ann Kiprop,254148119541,  ANN.KIPROP68@SHOPMAIL.KE ,Nyeri,clothing,Canvas Sneakers,1,Ksh3200,30/03/2024,M-Pesa,delivered,50,
+ORD-0346,Joseph Njoroge,0711-727-595,joseph.njoroge55@gmail.com,Kilifi,beauty & personal care,Shea Body Lotion,1.0,KES 850,2024-10-10,M-Pesa,Delivered,twenty,unknown
+ORD-0643,  ESTHER   omondi ,710007948,esther.omondi61@gmail.com,Nairobi,Home & Kitchen,Flask 1.5L,4,5.4k,2026-04-04,Cash,DELIVERED ,39,Repeat buyer
+ORD-0757,George Chebet,0727 126 797,george.chebet78@gmail.com,Nairobi,Home & Kitchen,Electric Kettle,3,7200.0,2025-05-04,Bank Transfer,Returned,41,Customer prefers SMS
+ORD-1047,  DANIEL   ochieng ,0796 109 422,,Nakuru,Home & Kitchen,Electric Kettle,4,"9,600.00",2026-09-29,M-Pesa,Delivered,62,Repeat buyer
+ORD-0753,Mercy Otieno,786384175,mercy.otieno74@shopmail.ke,Nairobi,electronics,LED Desk Lamp,1,1900/=,2025-10-23,m-pesa,Delivered,thirty-eight,Leave at reception
+ORD-0247,Lucy Achieng,0157-398-976,  LUCY.ACHIENG53@GMAIL.COM ,Mombasa,Electronics,USB-C Power Bank,2,5600/=,"March 09, 2024",Mpesa,Delivered,49,Deliver before noon
+ORD-0763,John Mutua,254753883156,john.mutua84@gmail.com,unknown,Stationery,Gel Pen Box,3.0,Ksh1440,2024-11-14,Mpesa,DELIVERED ,,Call on arrival
+ORD-0467,  FAITH   kiplagat ,254176842194,  FAITH.KIPLAGAT79@EXAMPLE.COM ,Machakos,Groceries,Maize Flour 2kg,4,KES 880,24/08/2024,None,Complete,35,Repeat buyer
+ORD-0589,Catherine Kariuki,+254740339397,catherine.kariuki7@gmail.com,Nairobi,Clothing,Denim Jacket,5,22500.0,15/02/2024,M-Pesa,Pending,28,Fragile item
+ORD-0936,Ann Otieno,0707511900,  ANN.OTIENO63@SHOPMAIL.KE ,Nairobi,beauty & personal care,Sunscreen Gel,2,Ksh3000,17 Mar 2024,m-pesa,Delivered,,Repeat buyer
+ORD-0133,  DAVID   ochieng ,0726 989 042,david.ochieng36@gmail.com,Kisumu,Home and Kitchen,Non-Stick Pan,3,"5,400.00",2024-03-01,M-Pesa,In Transit,55 yrs,Call on arrival
+ORD-1117,Ann Omondi,+254139091666,ann.omondi50@shopmail.ke,Nakuru,Groceries,Kenyan Tea Pack,2,900/=,02/17/2024,M-Pesa,Delivered,62,Leave at reception
+ORD-0417,Victor Mwangi,782176351,victor.mwangi29@gmail.com,Mombassa,clothing,Cotton Polo Shirt,1,Ksh1400,19 Sep 2026,mpesa,Complete,67,Deliver before noon
+ORD-0055,  DAVID   achieng ,+254102052757,david.achieng55@shopmail.ke,Kisumu,Stationery,Hardcover Ledger,3,2850.0,2025-11-29,Bank Transfer,canceled,32,Fragile item
+ORD-0485,George Onyango,161173896,george.onyango0@example.com,Kilifi,beauty & personal care,Shea Body Lotion,5,"4,250.00",02-06-2025,M-Pesa,delivered,,Fragile item
+ORD-0426,  GEORGE   onyango ,0711198873,george.onyango38@gmail.com,kisumu,Stationery,Gel Pen Box,3,1440.0,2026-05-18,Cash,,29,Customer prefers SMS
+ORD-0493,Beatrice Barasa,+254705588132,  BEATRICE.BARASA8@EXAMPLE.COM ,Kisumu,Electronics,USB-C Power Bank,1,2.8k,2026-01-19,CARD,Delivered,41,
+ORD-0342,Peter Wambui,0705883232,peter.wambui51@example.com,Nairobi,groceries ,Maize Flour 2kg,1,220.0,27 Jun 2026,BANK TRANSFER,DELIVERED ,sixty-three,Deliver before noon
+ORD-1039,Brian Omondi,0722-544-087,brian.omondi69@gmail.com,Nairobi,home & kitchen,Flask 1.5L,5,6750.0,"August 31, 2024",M-Pesa,Pending,26,Call on arrival
+ORD-0742,  CATHERINE   ochieng ,730956866,catherine.ochieng63@example.com,kiambu,Groceries,Cooking Oil 2L,5,3250.0,14 Jul 2026,M PESA,In Transit,56,Deliver before noon
+ORD-0502,David Barasa,254704679672,david.barasa17@example.com,kilifi,grocery,Maize Flour 2kg,2,KES 440,"February 19, 2024",M-Pesa,DELIVERED ,26,
+ORD-0024,Ann Omondi,+254771853598,ann.omondi24@shopmail.ke,Mombasa,Beauty & Personal Care,Sunscreen Gel,2,3000.0,2024-10-05,M-Pesa,Delivered,27,
+ ord-0406 ,  BRIAN KAMAU ,788191449,,Uasin Gishu,Stationary,Hardcover Ledger,3,2850.0,01 Feb 2025,Cash,DELIVERED ,64,
+ORD-0223,Mercy Kamau,+254131711189,  MERCY.KAMAU29@SHOPMAIL.KE ,NA,Home & Kitchen,Storage Container Set,4,Ksh6400,2024-04-05,card,Delivered,,
+ORD-0340,  DR.   beatrice wambui ,254171436077,beatrice.wambui49@example.com,Nairobi,Stationery,Hardcover Ledger,5,,08-07-2025,M-Pesa,Delivered,52,Customer prefers SMS
+ORD-0575,  CATHERINE   kamau ,0159-306-201,  CATHERINE.KAMAU90@GMAIL.COM ,Nakuru,Clothing,Cotton Polo Shirt,5.0,7000.0,"April 22, 2026",M-Pesa,delivered,37,
+ ord-0362 ,  ALICE WAIRIMU ,0736 441 425,,Kilifi,stationery,Gel Pen Box,4,1920.0,22 Dec 2024,M-Pesa,Delivered,60,
+ORD-0057,Joyce Chebet,0773008163,joyce.chebet57@example.com,Kiambu,Clothing,Cotton Polo Shirt,5,7.0k,11 Nov 2024,m-pesa,Delivered,26,Call on arrival
+ORD-0103,  JOYCE   wambui ,0702614714,joyce.wambui6@shopmail.ke,Kilifi,Electronics,Bluetooth Speaker,4.0,16.8k,2026-06-04,M-Pesa,Delivered,,Repeat buyer
+ORD-0635,Mrs. David Nyambura,0709314170,  DAVID.NYAMBURA53@SHOPMAIL.KE ,Nairobi,Home & Kitchen,Non-Stick Pan,1,"KES 1,800",26/05/2024,cash,In Transit,22,Fragile item
+ ord-0158 ,Victor Barasa,254729997034,victor.barasa61@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,1,,18-10-2026,M PESA,Delivered,24,Repeat buyer
+ORD-0316,David Ochieng,0716-365-942,  DAVID.OCHIENG25@SHOPMAIL.KE ,Kisumu,Clothing,Canvas Sneakers,2,"6,400.00",27-07-2026,M-Pesa,PENDING,21,Fragile item
+ORD-0955,Esther Kariuki,779875592,  ESTHER.KARIUKI82@SHOPMAIL.KE ,Nakuru,Beauty & Personal Care,Sunscreen Gel,1,1500.0,19/03/2026,Bank Transfer,Cancelled,21,
+ORD-1167,  FAITH   omondi ,+254771821713,faith.omondi3@shopmail.ke,Nbi,Groceries,Cooking Oil 2L,0,650.0,04 Nov 2025,M-Pesa,Pending,32,Deliver before noon
+ORD-0704,Kelvin Otieno,+254709720650,  KELVIN.OTIENO25@GMAIL.COM ,Nairobi,Groceries,Maize Flour 2kg,1,Ksh220,01/17/2025,M-Pesa,Delivered,37 yrs,
+ORD-0935,Kelvin Wairimu,0793 501 477,kelvin.wairimu62@example.com,Kisumu,Home & Kitchen,Electric Kettle,3,7200/=,2026-07-17,Bank Transfer,Delivered,50,
+ORD-1074,  GEORGE   kiprop ,0117 995 889,,nairobi,Groceries,Maize Flour 2kg,2,440.0,17 Feb 2026,M-Pesa,Cancelled,48,Leave at reception
+ORD-0409,Mr. Grace Kamau,0709-529-192,,Nairobi,Stationery,Gel Pen Box,2,960.0,"October 23, 2025",M PESA,Complete,45,Call on arrival
+ORD-0488,  DR.   mary nyambura ,+254744878324,mary.nyambura3@example.com,Nairobi County,Home/Kitchen,Flask 1.5L,3,4050.0,22/06/2026,Bank Transfer,In Transit,35,Deliver before noon
+ORD-0361,Catherine Onyango,254737377933,--,Mombasa,Clothing,School Sweater,4,4800/=,01/24/2026,mpesa,Delivered,thirty-nine,Fragile item
+ORD-0130,Joyce Kiprop,0115970817,joyce.kiprop33@example.com,Nairobi,Stationery,A4 Exercise Book Pack,2,"1,200.00",2025-06-05,M-Pesa,DELIVERED ,61 yrs,Deliver before noon
+ORD-0644,John Achieng,0779444335,john.achieng62@gmail.com,nairobi,Groceries,Basmati Rice 5kg,3,3300.0,2024-12-14,M-Pesa,Delivered,39,Customer prefers SMS
+ORD-0806,Kevin Wairimu,254791346272,kevin.wairimu30@shopmail.ke,Kiambu County,Beauty & Personal Care,Beard Grooming Kit,2,Ksh4200,2025-02-17,M-Pesa,delivered,40,Deliver before noon
+ORD-0299,Lucy Nyambura,0720-191-084,,Nyeri,clothes,Denim Jacket,5,22500/=,2025-04-26,Card,Delivered,47,Repeat buyer
+ ord-0702 ,  ALICE   chebet ,07123456789,alice.chebet23@gmail.com,nakuru,Groceries,Basmati Rice 5kg,4,4.4k,21/06/2026,M-Pesa,In-Transit,42,
+ORD-1024,  DANIEL   kariuki ,254748890816,  DANIEL.KARIUKI54@EXAMPLE.COM ,Meru,Stationery,A4 Exercise Book Pack,4,2.4k,08-06-2024,M-Pesa,Complete,43,
+ORD-0059,George Kariuki,0773 294 044,george.kariuki59@gmail.com,Nairobi,Home & Kitchen,Electric Kettle,2,"4,800.00",2024-05-26,Bank Transfer,Delivered,64,Leave at reception
+ORD-0154,Lucy Achieng,+254766833044,lucy.achieng57@gmail.com,nairobi,Home & Kitchen,Non-Stick Pan,1,1800.0,25 May 2026,M-Pesa,In-Transit,20 yrs,Deliver before noon
+ORD-0266,  GRACE   ochieng ,+254767239806,grace.ochieng72@shopmail.ke,Nairobi,Electronics,USB-C Power Bank,one,"KES 2,800",2026-10-21,Bank Transfer,Cancelled,28,Repeat buyer
+ORD-1163,Brian Chebet,0784 988 273,brian.chebet96@gmail.com,Nyeri,Home & Kitchen,Electric Kettle,5.0,Ksh12000,2025-07-04,M-Pesa,Cancelled,53,Deliver before noon
+ORD-0611,Alice Njoroge,0770 712 603,  ALICE.NJOROGE29@EXAMPLE.COM ,Nbi,Electronics,USB-C Power Bank,1,2800.0,07/10/2025,M-Pesa,Delivered,22,
+ORD-0186,David Mwangi,+254772835956,,Mombasa,grocery,Kenyan Tea Pack,five,KES 2250,05/20/2025,m-pesa,Delivered,66 yrs,
+ORD-0091,  DANIEL   wambui ,0752-372-557,daniel.wambui91@shopmail.ke,Mombasa,Clothing,Cotton Polo Shirt,-1,5600.0,2024-08-06,Cash,Delivered,56,Call on arrival
+ORD-1160,George Kiplagat,0794 608 891,  GEORGE.KIPLAGAT93@SHOPMAIL.KE ,Nakuru,Clothng,Denim Jacket,1,4500.0,2025-08-07,Cash ,Delivered,53,Call on arrival
+ORD-1069,Kevin Mutua,254759583691,kevin.mutua2@gmail.com,Nyeri,Clothing,School Sweater,4,"KES 4,800",12/05/2025,M PESA,Pending,41,Deliver before noon
+ORD-0402,  VICTOR   onyango ,+254754236032,victor.onyango14@example.com,Nairobi,Clothng,Denim Jacket,5,22500.0,"April 15, 2024",M-Pesa,Delivered,58,Deliver before noon
+ORD-1096,Beatrice Kiprop,+254165369030,"beatrice.kiprop29@example,com",Eldoret,Stationery,A4 Exercise Book Pack,4,Ksh2400,2024-12-08,Cash,Delivered,23,Deliver before noon
+ORD-0407,Catherine Achieng,+254779339913,catherine.achieng19@example.com,nairobi,Groceries,Basmati Rice 5kg,4,Ksh4400,29/07/2025,m-pesa,Delivered,55,Leave at reception
+ORD-1099,David Kiprop,0786619664,david.kiprop32@shopmail.ke,NAIROBI ,Beauty & Personal Care,Sunscreen Gel,2,"KES 3,000",23/12/2025,M-Pesa,Delivered,thirty-eight,
+ORD-0241,Ann Achieng,783740161,ann.achieng47@shopmail.ke,NAIROBI ,Home/Kitchen,Flask 1.5L,4,5400.0,2026-09-03,M-Pesa,Cancelled,45,
+ORD-0364,Samuel Otieno,0715-729-670,samuel.otieno73@example.com,Uasin Gishu,Groceries,Maize Flour 2kg,1,KES 220,19-09-2025,M PESA,Delivered,38,Repeat buyer
+ORD-0981,  ALICE   wairimu ,0712658880,alice.wairimu11@gmail.com,Mombasa,Beauty & Personal Care,Herbal Shampoo,1,700/=,"December 20, 2024",EFT,Delivered,47,Customer prefers SMS
+ORD-0399,  CATHERINE   achieng ,254721600595,catherine.achieng11@shopmail.ke,Mombasa County,Home & Kitchen,Electric Kettle,2,4800.0,11/29/2025,m-pesa,In Transit,35,Call on arrival
+ORD-1092,  ALICE   ochieng ,+254151232487,alice.ochieng25@gmail.com,Nairobi County,Electronics,Bluetooth Speaker,two,8400.0,16-01-2026,Bank Transfer,--,31,Fragile item
+ORD-0085,Ann Njoroge,0745342268,ann.njoroge85@gmail.com,Nbi,Clothing,Cotton Polo Shirt,1,1400/=,2024-12-16,bank transfer,In Transit,30,
+ORD-0899,Beatrice Kamau,0800123456,beatrice.kamau26@shopmail.ke,Mombasa,ELEC,Bluetooth Speaker,5,"21,000.00",2026-09-22,EFT,In Transit,66,
+ORD-0058,  BRIAN   otieno ,110152403,  BRIAN.OTIENO58@SHOPMAIL.KE ,Uasin Gishu,Clothing,School Sweater,3.0,"KES 3,600",2024-09-29,M-Pesa,Complete,63 yrs,Deliver before noon
+ORD-1133,Ann Mutua,+254790735882,ann.mutua66@gmail.com,Nakuru,Electronics,USB-C Power Bank,4,11200/=,2026-02-06,Mpesa,Delivered,57,
+ORD-0729,Mercy Nyambura,0792-869-552,mercy.nyambura50@shopmail.ke,NAIROBI ,Electronics,USB-C Power Bank,4,-1200,2024-03-29,-,RETURNED,Not provided,Customer prefers SMS
+ORD-0172,Esther Achieng,0182-476-050,esther.achieng75@shopmail.ke,,Home & Kitchen,Flask 1.5L,3,4050.0,2024-04-10,CARD,Pending,38,Repeat buyer
+ORD-0459,  KEVIN   kiprop ,0785004633,  KEVIN.KIPROP71@EXAMPLE.COM ,Nairobi,Stationery,Gel Pen Box,1,480.0,"November 19, 2024",CASH,Delivered,22,Fragile item
+ORD-0830,Mr. Peter Chebet,07123456789,  PETER.CHEBET54@EXAMPLE.COM ,Kilifi,Home & Kitchen,Storage Container Set,4,6400.0,2026-02-02,m-pesa,Delivered,,
+ORD-0305,Ann Onyango,710052919,ann.onyango14@example.com,Mombasa,Clothing,Canvas Sneakers,3,"9,600.00",2024-05-17,N/A,Delivered,sixty-four,Deliver before noon
+ ord-0876 ,Ms. Alice Wanjiku,0113-150-236,alice.wanjiku3@example.com,Mombasa,Clothing,Denim Jacket,2,9000.0,"December 13, 2024",M-Pesa,delivered,53,
+ORD-0270,  CATHERINE   barasa ,+254748949530,  CATHERINE.BARASA76@SHOPMAIL.KE ,Kiambu,Electronics,LED Desk Lamp,4,7600.0,2025-05-30,EFT,Pending,41,Leave at reception
+ORD-0132,Samuel Omondi,+254709205468,samuel.omondi35@example.com,Uasin Gishu,Home/Kitchen,Non-Stick Pan,4,7200/=,2026-10-10,Bank transfer,Delivered,--,Fragile item
+ORD-1014,Dennis Mwangi,0101 281 451,dennis.mwangi44@example.com,Kisumu,stationery,Gel Pen Box,2,KES 960,2024-09-02,Card,Delivered,26,Repeat buyer
+ORD-1019,  ESTHER   naliaka ,254761362231,,Nairobi,Stationary,Hardcover Ledger,1,KES 950,14/06/2024,Mpesa,Cancelled,26,
+ORD-0511,Ann Kariuki,0768652742,ann.kariuki26@example.com,,GROCERIES,Basmati Rice 5kg,1,"1,100.00",2025-02-05,M-Pesa,In Transit,48,Leave at reception
+ORD-0254,  GRACE   kiprop ,0767-755-424,,Kiambu,STATIONERY,Gel Pen Box,5,2400/=,12/05/2025,mpesa,Cancelled,42,Leave at reception
+ORD-0093,Joseph Mwangi,0792270575,joseph.mwangi93@gmail.com,Kiambu,Clothing,Cotton Polo Shirt,3,4200/=,24/02/2024,Cash,Delivered,,Leave at reception
+ORD-1194,Kevin Ochieng,0776 898 361,kevin.ochieng30@example.com,Nakuru,Electronics,LED Desk Lamp,3,5700.0,28 Aug 2024,Cash,DELIVERED ,46,Customer prefers SMS
+ORD-0466,Beatrice Wambui,+254750324574,  BEATRICE.WAMBUI78@SHOPMAIL.KE ,Machakos,Beauty & Personal Care,Shea Body Lotion,2,1700.0,"February 02, 2024",Mpesa,delivered,51,Customer prefers SMS
+ORD-1045,Samuel Nyambura,254735888409,  SAMUEL.NYAMBURA75@GMAIL.COM ,Nbi,groceries ,Maize Flour 2kg,2,440.0,15-10-2024,Cash ,Delivered,53,
+ORD-0874,Esther Nyambura,254754804104,esther.nyambura1example.com,Kisumu,Clothing,School Sweater,2.0,2400.0,2024-07-29,M-Pesa,In Transit,66,Deliver before noon
+ORD-0044,  CATHERINE   chebet ,0722 888 656,  CATHERINE.CHEBET44@SHOPMAIL.KE ,Kiambu,Home & Kitchen,Electric Kettle,4,9600.0,16 Jan 2025,M-Pesa,delivered,64,Repeat buyer
+ORD-0696,Peter Njoroge,+254135832091,peter.njoroge17@example.com,,Beauty & Personal Care,Sunscreen Gel,1.0,Ksh1500,11/16/2024,m-pesa,n/a,23,Deliver before noon
+ORD-0367,Mercy Wanjiku,0135 854 985,"mercy.wanjiku76@shopmail,ke",Nairobi,Home/Kitchen,Flask 1.5L,1,1350.0,2025-08-13,M-Pesa,Pending,21,
+ORD-0390,Dennis Mutua,+254750517193,dennis.mutua2@example.com,meru,Groceries,Kenyan Tea Pack,5.0,2250.0,2025-10-08,M-Pesa,delivered,30,Customer prefers SMS
+ORD-1052,  DAVID   kiprop ,0753-755-936,david.kiprop82@gmail.com,Machakos,Groceries,Basmati Rice 5kg,3,3300/=,2024-08-06,M-Pesa,delivered,61,Repeat buyer
+ ord-0410 ,Mary Onyango,0773-407-688,mary.onyango22@example.com,Nairobi,Home & Kitchen,Electric Kettle,5,12000.0,2025-09-16,card,Delivered,26 yrs,Deliver before noon
+ORD-0679,Joseph Onyango,0758-572-778,  JOSEPH.ONYANGO0@SHOPMAIL.KE ,Mombasa,Beauty & Personal Care,Sunscreen Gel,4,6.0k,"February 02, 2026",bank transfer,In Transit,21,Fragile item
+ORD-0708,  MR.   peter njoroge ,0762-742-135,peter.njoroge29@example.com,Nairobi,Beauty & Personal Care,Herbal Shampoo,3.0,2.1k,20 Jun 2024,card,delivered,34,
+ORD-0707,  LUCY   barasa ,+254744606479,  LUCY.BARASA28@GMAIL.COM ,Kilifi,Clothing,Denim Jacket,4,18000.0,"September 22, 2025",Cash,Pending,forty-nine,Deliver before noon
+ ord-0807 ,  CATHERINE ACHIENG ,119203786,, ,Electronics,USB-C Power Bank,2,5600.0,16-03-2024,card,Complete,66,
+ORD-0336,Faith Kariuki,0800123456,  FAITH.KARIUKI45@SHOPMAIL.KE ,Nakuru,Stationery,Hardcover Ledger,5,4750.0,2026-02-10,M-Pesa,Delivered,57,Customer prefers SMS
+ORD-0349,Mercy Naliaka,0707 968 295,mercy.naliaka58@gmail.com,Nairobi,Home & Kitchen,Flask 1.5L,5,"6,750.00",14 May 2025,null,Delivered,20,Customer prefers SMS
+ORD-1025,  BEATRICE   kamau ,254741027393,beatrice.kamau55@gmail.com,,electronics,USB-C Power Bank,5,"KES 14,000",27 Jan 2024,Cash ,Returned,29,
+ORD-0985,David Chebet,+254781267800,  DAVID.CHEBET15@SHOPMAIL.KE ,Nakuru,Groceries,Basmati Rice 5kg,one,"KES 1,100",2025-11-09,mpesa,Delivered,45,Customer prefers SMS
+ORD-0083,Kevin Wambui,0750 547 896,  KEVIN.WAMBUI83@SHOPMAIL.KE ,MERU ,Stationery,Hardcover Ledger,2,1.9k,2024-12-01,Mpesa,Delivered,40,Customer prefers SMS
+ORD-0652,Dr. Samuel Kiplagat,254755030565,samuel.kiplagat70@shopmail.ke,Mombasa,Groceries,Basmati Rice 5kg,5,"5,500.00",2025-03-09,M-Pesa,Complete,38,
+ORD-0503,David Ochieng,0705202249,david.ochieng18@gmail.com,Nairobi County,Home & Kitchen,Non-Stick Pan,3,,"June 29, 2024",M-Pesa,Delivered,20,Customer prefers SMS
+ORD-0445,George Mwangi,0732306765,george.mwangi57@gmail.com,Nairobi,Clothing,School Sweater,5,6000.0,2026-10-25,mpesa,In Transit,44,Leave at reception
+ORD-0987,Victor Njoroge,020-2345678,victor.njoroge17@shopmail.ke,Machakos,Clothing,School Sweater,5.0,6.0k,06/17/2024,Cash,Delivered,42,
+ORD-0578,Lucy Naliaka,254734956739,lucy.naliaka93@gmail.com,Nakuru County,Electronic,LED Desk Lamp,1,"KES 1,900",2025-09-17,M-Pesa,Delivered,51 yrs,
+ORD-0490,  DANIEL   onyango ,0784-531-695,daniel.onyango5@example.com,Machakos,Stationery,Gel Pen Box,four,1920.0,2025-03-25,Mpesa,Delivered,24 yrs,Fragile item
+ORD-0533,Kelvin Ochieng,0712,-,KISUMU ,Home & Kitchen,Non-Stick Pan,2,3600.0,2024-06-27,M-Pesa,Cancelled,24,Leave at reception
+ORD-0107,  SARAH   omondi ,0714302539,sarah.omondi10@gmail.com,nairobi,Groceries,Kenyan Tea Pack,3,1350.0,2024-11-10,Bank Transfer,Delivered,34,Repeat buyer
+ORD-0669,  DANIEL   mwangi ,0712,  DANIEL.MWANGI87@SHOPMAIL.KE ,Mombasa,Groceries,Cooking Oil 2L,4,,2024-02-10,Bank Transfer,Delivered,29,Call on arrival
+ORD-0012,Grace Muthoni,0782 935 584,,uasin gishu,Electronics,Bluetooth Speaker,3.0,12600.0,2024-05-28,M-Pesa,Delivered,51,Fragile item
+ORD-0202,Esther Barasa,0714213858,esther.barasa8@gmail.com,machakos,Stationery,Hardcover Ledger,2,1900.0,"August 27, 2024",Card,Delivered,,Deliver before noon
+ORD-0859,  ALICE   mwangi ,020-2345678,alice.mwangi83@example.com,kiambu,Groceries,Maize Flour 2kg,5,1.1k,08/21/2026,Bank Transfer,Delivered,null,Call on arrival
+ORD-0127,Mary Mwangi,254707904412,mary.mwangi30@example.com,Mombasa,Groceries,Maize Flour 2kg,1,,2026-04-03,Bank Transfer,In Transit,,Leave at reception
+ORD-0094,Brian Kiprop,718351372,brian.kiprop94@shopmail.ke,NAIROBI ,Clothing,Denim Jacket,4,18000.0,2025-12-01,M-Pesa,Delivered,19,Leave at reception
+ORD-0373,  SARAH   wanjiku ,254781810844,,MSA,Groceries,Maize Flour 2kg,1.0,Ksh220,2024-11-10,mpesa,Pending,thirty-nine,Call on arrival
+ORD-0634,  DANIEL   kariuki ,0752 693 698,  DANIEL.KARIUKI52@EXAMPLE.COM ,Meru,GROCERIES,Kenyan Tea Pack,3,1350.0,2025-11-23,NA,Delivered,20,
+ORD-0109,Victor Achieng,+254719106817,victor.achieng12@gmail.com,kilifi,Home/Kitchen,Storage Container Set,2,"3,200.00",02-09-2026,mpesa,,,Customer prefers SMS
+ORD-0675,Alice Njoroge,+254783741799,  ALICE.NJOROGE93@SHOPMAIL.KE ,Nairobi,Stationery,A4 Exercise Book Pack,2,1200.0,2026-09-28,null,Pending,22,Fragile item
+ORD-0834,Kelvin Kiprop,0740-131-663,kelvin.kiprop58@example.com,Mombasa,Electronics,LED Desk Lamp,5,"9,500.00",09 May 2024,Cash,In Transit,39,
+ORD-0053,  BEATRICE   onyango ,0731130032,beatrice.onyango53@example.com,Mombasa,Stationery,Scientific Calculator,5,8750.0,2024-12-23,M-Pesa,Cancelled,66,
+ORD-0084,Alice Ochieng,749993899,alice.ochieng84@gmail.com,Kiambu County,Groceries,Basmati Rice 5kg,1,1100.0,2025-05-14,mpesa,Delivered,48,Customer prefers SMS
+ORD-0284,Sarah Wanjiku,0701-947-401,sarah.wanjiku90@example.com,Mombasa,Clothing,School Sweater,4,"KES 4,800",09/29/2025,M-Pesa,delivered,30,
+ ord-0155 ,  ALICE NYAMBURA ,711386421,,Kiambu,Electronics,USB-C Power Bank,3,8400/=,2024-10-26,m-pesa,Delivered,52,
+ORD-1121,Kevin Mutua,0169-074-705,"kevin.mutua54@shopmail,ke",Nairobi,Electronic,Wireless Earbuds,5,"17,500.00","October 15, 2026",Card,Delivered,,Leave at reception
+ORD-1031,Catherine Barasa,+254157810069,catherine.barasa61@example.com,mombasa,Electronics,LED Desk Lamp,5,"KES 9,500","August 10, 2024",M-Pesa,Delivered,24,
+ORD-0531,Brian Omondi,+254790722111,brian.omondi46@gmail.com,Nairobi County,Stationery,Scientific Calculator,3,Ksh5250,2026-09-06,M-Pesa,Delivered,54,Fragile item
+ORD-0524,Kelvin Achieng,0736 248 308,  KELVIN.ACHIENG39@GMAIL.COM ,Kisumu,Electronics,Bluetooth Speaker,4,16800.0,17 Mar 2025,BANK TRANSFER,Delivered,50,Leave at reception
+ORD-1072,  DENNIS   nyambura ,0705-935-317,dennis.nyambura5@shopmail.ke,Machakos,Stationery,Scientific Calculator,1,1750.0,08/26/2025,M-Pesa,Pending,40 yrs,
+ORD-0363,Alice Wanjiku,+254741034742,  ALICE.WANJIKU72@SHOPMAIL.KE ,Nyeri,Clothing,Denim Jacket,1,4.5k,22/07/2024,M PESA,Delivered,,Customer prefers SMS
+ORD-0419,Samuel Naliaka,0758-420-971,samuel.naliaka31@example.com,Uasin Gishu,Electronics,Bluetooth Speaker,1,"4,200.00",2026-02-03,CARD,Delivered,30,Fragile item
+ORD-0996,  PETER   njoroge ,254733478326,peter.njoroge26@shopmail.ke,Nakuru,ELEC,Bluetooth Speaker,2,8400.0,"June 17, 2025",m-pesa,Not provided,56,
+ORD-0725,  MARY   mwangi ,148758447,mary.mwangi46@shopmail.ke,Kilifi,Electronics,USB-C Power Bank,3,8400.0,2024-02-09,M-Pesa,Delivered,thirty-two,Customer prefers SMS
+ORD-0551,Faith Muthoni,0709859817,  FAITH.MUTHONI66@GMAIL.COM ,meru,Clothing,Cotton Polo Shirt,1,1400.0,2024-06-23,Cash,Delivered,27,NA
+ORD-0833,  ANN   naliaka ,+254712739991,ann.naliaka57@example.com,MSA,Beauty & Personal Care,Herbal Shampoo,1,700.0,"November 03, 2025",Cash,Delivered,64,
+ORD-1011,Kevin Kariuki,0713951159,kevin.kariuki41@example.com,Nairobi,electronics,Wireless Earbuds,4,Ksh14000,04 May 2026,Cash,Delivered,60,Leave at reception
+ORD-0097,Alice Wairimu,0160710146,alice.wairimu0@example.com,Machakos,stationery,Hardcover Ledger,1,950.0,"April 28, 2026",Mpesa,Returned,40,Call on arrival
+ ord-0874 ,  ESTHER NYAMBURA ,254754804104,,Kisumu,Clothing,School Sweater,2.0,2400.0,2024-07-29,M-Pesa,In Transit,66,
+ORD-0194,Victor Omondi,+254764812072,victor.omondi0@gmail.com,Nairobi County,Electronics,USB-C Power Bank,5,14000.0,2025-07-23,M-Pesa,Delivered,38,N/A
+ORD-0678,Kelvin Njoroge,254792372570,kelvin.njoroge96@gmail.com,NYERI ,Stationery,Hardcover Ledger,5,4750.0,01 May 2026,Card,Delivered,19,Repeat buyer
+ORD-0239,Grace Chebet,+254720336211,grace.chebet45@gmail.com,Nairobi,ELEC,Bluetooth Speaker,4,16800/=,26-02-2026,CASH,Pending,47,
+ORD-0230,Dennis Naliaka,254768168270,,Nairobi,Personal Care,Shea Body Lotion,3,Ksh2550,"March 07, 2024",M-Pesa,Delivered,29,Customer prefers SMS
+ORD-0868,Victor Ochieng,+254102308371,victor.ochieng92@example.com,Mombasa,Stationery,Gel Pen Box,four,KES 1920,"April 08, 2024",cash,Delivered,52,Call on arrival
+ORD-0561,Grace Naliaka,0771-711-919,grace.naliaka76@gmail.com,nairobi,Groceries,Kenyan Tea Pack,5,"KES 2,250","July 15, 2024",Mpesa,Delivered,25,Fragile item
+ORD-0036,Victor Achieng,0154-572-685,victor.achieng36@example.com,Meru,Home and Kitchen,Non-Stick Pan,3,5400/=,2025-08-22,Cash,delivered,40 yrs,Repeat buyer
+ORD-0534,Mary Nyambura,+254747952666,mary.nyambura49@gmail.com,NYERI ,Stationary,Scientific Calculator,4,"KES 7,000",03/14/2024,Mpesa,Pending,65,Deliver before noon
+ORD-0095,  JOSEPH   wairimu ,0771 880 484,joseph.wairimu95@gmail.com,Nairobi,clothing,Cotton Polo Shirt,three,4200.0,2025-08-30,M-Pesa,Pending,20,Leave at reception
+ORD-0841,Faith Mutua,0717437261,  FAITH.MUTUA65@SHOPMAIL.KE ,Nyeri,Groceries,Basmati Rice 5kg,5,,2025-01-09,m-pesa,In Transit,49,
+ORD-0117,Kevin Mwangi,254731313617,  KEVIN.MWANGI20@GMAIL.COM ,NAIROBI ,Home & Kitchen,Electric Kettle,1,2400.0,15 Sep 2026,M-Pesa,Delivered,38,Leave at reception
+ORD-0479,Sarah Mwangi,+254765363154,sarah.mwangi91@shopmail.ke,Nairobi,GROCERIES,Kenyan Tea Pack,1,,03/06/2024,M-Pesa,delivered,60,Deliver before noon
+ORD-0777,Catherine Achieng,+254766711156,catherine.achieng1@gmail.com,,beauty & personal care,Shea Body Lotion,5,4250.0,2026-09-30,m-pesa,Delivered,41,Repeat buyer
+ORD-0640,Daniel Kariuki,+254719882330,daniel.kariuki58@example.com,NAIROBI ,Home & Kitchen,Flask 1.5L,2,2700.0,"August 08, 2026",Bank Transfer,Delivered,fifty-six,null
+ORD-0715,Daniel Chebet,+254714116805,daniel.chebet36@shopmail.ke,Nairobi,Stationery,Gel Pen Box,1,480.0,15/06/2026,Cash,Complete,29,
+ORD-0758,Alice Mwangi,0796525598,alice.mwangi79@shopmail.ke,Mombasa,ELEC,USB-C Power Bank,4,Ksh11200,2024-09-22,Cash,Delivered,,Call on arrival
+ORD-0437,Samuel Kariuki,020 445566,samuel.kariuki49@shopmail.ke,Nyeri,Home & Kitchen,Electric Kettle,5,12000/=,"August 22, 2025",--,Delivered,60,Repeat buyer
+ORD-1066,Mercy Otieno,+254792383284,mercy.otieno96@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,3,2100.0,14/07/2024,NA,Cancelled,66,Leave at reception
+ORD-0462,  BEATRICE   onyango ,+254703759808,beatrice.onyango74@gmail.com,Mombasa,ELEC,USB-C Power Bank,3,8.4k,2025-08-13,M-Pesa,delivered,26,
+ORD-0215,  PETER   omondi ,+254732762675,peter.omondi21@gmail.com,Mombassa,Home & Kitchen,Storage Container Set,four,6400.0,22/03/2024,Cash,Returned,58,Repeat buyer
+ORD-0069,Mary Achieng,733713136,mary.achieng69@example.com,MERU ,Beauty & Personal Care,Shea Body Lotion,1.0,850.00,15-04-2024,CASH,In Transit,35 yrs,Leave at reception
+ORD-0943,Esther Mutua,254745645081,esther.mutua70@gmail.com,Nairobi,Groceries,Cooking Oil 2L,3,"KES 1,950",24 Jul 2026,Cash ,Delivered,57,Leave at reception
+ORD-1027,  JOHN   naliaka ,+254781201080,"john.naliaka57@example,com",Machakos,Home & Kitchen,Storage Container Set,2,"3,200.00",2026-03-21,Cash,PENDING,32,Fragile item
+ORD-0513,Grace Muthoni,+254157244378,grace.muthoni28@example.com,Machakos,Stationary,Gel Pen Box,4,1920/=,11/01/2026,bank transfer,Complete,22,Leave at reception
+ORD-0963,Joseph Naliaka,+254738269092,  JOSEPH.NALIAKA90@EXAMPLE.COM ,kiambu,Clothing,Denim Jacket,3,13500.0,12/02/2026,M PESA,Delivered,,
+ORD-0163,  DR.   mercy naliaka ,+254143511585,mercy.naliaka66@example.com,Nakuru,Clothing,Cotton Polo Shirt,1,"1,400.00",2026-08-17,M-Pesa,Delivered,65,Call on arrival
+ORD-1047,  DANIEL   ochieng ,0796 109 422,,Nakuru,Home & Kitchen,Electric Kettle,4,"9,600.00",2026-09-29,M-Pesa,Delivered,62,Repeat buyer
+ORD-0289,John Wanjiku,0722 887 352,  JOHN.WANJIKU95@EXAMPLE.COM ,Kisumu,Beauty & Personal Care,Herbal Shampoo,1,-1200,16-02-2026,m-pesa,Delivered,42,Leave at reception
+ORD-0673,Victor Mutua,0707764076,  VICTOR.MUTUA91@EXAMPLE.COM ,Kiambu,Stationery,Scientific Calculator,4,7000.0,2025-02-21,Cash,In Transit,nineteen,Fragile item
+ORD-0984,Ann Barasa,254737655595,  ANN.BARASA14@EXAMPLE.COM ,Kiambu,STATIONERY,Hardcover Ledger,4,3800/=,16 Mar 2026,m-pesa,Pending,55,Call on arrival
+ORD-0400,Catherine Mutua,0135762671,catherine.mutua12@shopmail.ke,nyeri,Electronics,Bluetooth Speaker,4,16.8k,05/04/2025,M-Pesa,PENDING,29,
+ORD-0233,Victor Onyango,+254753423337,victor.onyango39@shopmail.ke,,Groceries,Maize Flour 2kg,3,660/=,29-05-2024,M-Pesa,In Transit,,Customer prefers SMS
+ORD-0873,Peter Mwangi,0755 924 621,peter.mwangi0@example.com,Nairobi,Groceries,Kenyan Tea Pack,5,Ksh2250,20 Jun 2025,Cash,Delivered,46,Deliver before noon
+ORD-1075,Joseph Wairimu,+254768597446,  JOSEPH.WAIRIMU8@EXAMPLE.COM ,Uasin-Gishu,Beauty & Personal Care,Beard Grooming Kit,1,2.1k,2024-11-04,M-Pesa,Delivered,62, 
+ORD-1149,John Otieno,+254744785464,john.otieno82@example.com,Nairobi,Home & Kitchen,Storage Container Set,3,"KES 4,800",2024-04-12,Bank Transfer,Delivered,23 yrs,
+ORD-0792,Dennis Nyambura,254731381824,dennis.nyambura16@example.com,Nairobi,Electronic,Bluetooth Speaker,3,12600.0,2026-05-25,M-Pesa,Delivered,40,Customer prefers SMS
+ORD-0446,Peter Naliaka,+254198789478,peter.naliaka58@shopmail.ke,Nairobi,grocery,Cooking Oil 2L,5,KES 3250,10/03/2026,Cash,Delivered,48,Repeat buyer
+ORD-0857,Ms. David Wanjiku,+254792225129,david.wanjiku81@gmail.com,Meru,Beauty & Personal Care,Beard Grooming Kit,3,"KES 6,300",26/07/2026,M-Pesa,Delivered,56,Leave at reception
+ORD-0166,Mary Onyango,254799470026,  MARY.ONYANGO69@EXAMPLE.COM ,Uasin Gishu,Beauty & Personal Care,Beard Grooming Kit,5,10.5k,2025-09-16,Bank Transfer,Delivered,55 yrs,Leave at reception
+ORD-0388,George Wairimu,775362138,george.wairimu0@example.com,NYERI ,Stationery,Hardcover Ledger,1,950.0,08/09/2024,M-Pesa,Delivered,,Deliver before noon
+ORD-0677,Daniel Ochieng,0788281357,  DANIEL.OCHIENG95@SHOPMAIL.KE ,?,Clothing,Canvas Sneakers,3,"9,600.00",2025-09-14,M-Pesa,Delivered,26 yrs,
+ORD-0211,  SARAH   kamau ,0800123456,  SARAH.KAMAU17@EXAMPLE.COM ,Kisumu,groceries ,Kenyan Tea Pack,1,KES 450,19 Aug 2025,M-Pesa,In Transit,45,Leave at reception
+ORD-1013,Beatrice Kiprop,254748700062,beatrice.kiprop43@gmail.com,nairobi,Electronics,Wireless Earbuds,1,Ksh3500,2025-10-13,Mpesa,Delivered,twenty-two,Deliver before noon
+ORD-0175,Alice Chebet,745017705,alice.chebet78@gmail.com,Machakos,Home and Kitchen,Flask 1.5L,5,"6,750.00",26/09/2025,Cash,In Transit,44,Repeat buyer
+ORD-0329,Kelvin Kariuki,0734 485 707,kelvin.kariuki38@gmail.com,Kisumu,Electronics,Bluetooth Speaker,4,16800.0,2026-06-11,Mpesa,Delivered,43,Deliver before noon
+ORD-0518,John Wambui,0701340330,john.wambui33@example.com,kiambu,Electronics,LED Desk Lamp,four,Ksh7600,2026-04-14,M-Pesa,in transit,29,
+ORD-0070,Beatrice Mwangi,745044210,beatrice.mwangi70@shopmail.ke,meru,Groceries,Kenyan Tea Pack,4,"KES 1,800",29/05/2025,NA,DELIVERED ,25,Leave at reception
+ORD-1161,Alice Wambui,+254793376338,,Kiambu,Electronics,USB-C Power Bank,1,2800.0,2025-07-01,m-pesa,Delivered,,
+ORD-0579,Beatrice Naliaka,+254708469360,beatrice.naliaka94@example.com,Mombassa,ELEC,Wireless Earbuds,5,17500.0,2024-06-24,Mpesa,Delivered,47,
+ORD-0818,Dennis Kiprop,0155-941-662,"dennis.kiprop42@example,com",Machakos,home & kitchen,Flask 1.5L,4,5400/=,"June 22, 2024",M-Pesa,Returned,30,Customer prefers SMS
+ORD-0890,  ESTHER   nyambura ,+254795288514,esther.nyambura17@example.com,Nairobi,Beauty & Personal Care,Herbal Shampoo,4,2800/=,18/04/2025,CASH,Delivered,55,
+ORD-0746,Sarah Kamau,+254178400104,null,kiambu,Personal Care,Shea Body Lotion,5,KES 4250,24/07/2025,M-Pesa,Delivered,,Deliver before noon
+ORD-0049,Esther Nyambura,07123456789,esther.nyambura49@gmail.com,Eldoret,Groceries,Cooking Oil 2L,1,Ksh650,22/01/2025,Mpesa,Delivered,64 yrs,
+ORD-0605,  DAVID   muthoni ,702773122,david.muthoni23@gmail.com,Kiambu Cnty,Beauty & Personal Care,Sunscreen Gel,5,7500.0,2024-02-14,M-Pesa,Delivered,23,Fragile item
+ORD-1156,Joyce Wairimu,+254738407398,joyce.wairimu89@gmail.com,Kiambu,Groceries,Kenyan Tea Pack,5,2250.0,23/04/2026,Cash,Delivered,51,Deliver before noon
+ORD-0452,Dennis Naliaka,+254753384711,dennis.naliaka64@example.com,nakuru,Home and Kitchen,Non-Stick Pan,three,5400.0,"May 07, 2024",Mpesa,Delivered,24,null
+ORD-0748,  KEVIN   kiprop ,0147606422,  KEVIN.KIPROP69@EXAMPLE.COM ,Machakos,Electronics,USB-C Power Bank,1,Ksh2800,"January 26, 2026",Card,Delivered,21 yrs,
+ORD-1099,David Kiprop,0786619664,david.kiprop32@shopmail.ke,NAIROBI ,Beauty & Personal Care,Sunscreen Gel,2,"KES 3,000",23/12/2025,M-Pesa,Delivered,thirty-eight,
+ORD-0477,Dennis Omondi,+254708218154,dennis.omondi89@example.com,Mombasa County,Clothing,School Sweater,4,4800/=,2024-06-06,n/a,returned,21,Customer prefers SMS
+ORD-0602,Joseph Njoroge,254753053639,joseph.njoroge20@shopmail.ke,Nakuru,Home and Kitchen,Flask 1.5L,5,,2024-11-27,M-Pesa,Returned,48,Leave at reception
+ORD-0884,Victor Kiplagat,+254746319672,victor.kiplagat11@shopmail.ke,Meru,Stationery,Hardcover Ledger,3,2850.0,01 Sep 2024,Cash,Delivered,52,Call on arrival
+ORD-0691,Beatrice Wairimu,254798801270,,Nyeri,Personal Care,Sunscreen Gel,2,3.0k,2025-10-09,M-Pesa,Delivered,34,
+ORD-0376,Esther Muthoni,756338351,esther.muthoni85@shopmail.ke,,Clothing,Canvas Sneakers,4,12.8k,2026-06-08,Bank Transfer,Delivered,24,Fragile item
+ORD-0339,  MARY   wambui ,+254761473187,mary.wambui48@gmail.com,kiambu,Home & Kitchen,Electric Kettle,3,7200.0,12-10-2024,M-Pesa,Delivered,,Repeat buyer
+ORD-0105,Mary Njoroge,0778 009 554,mary.njoroge8@shopmail.ke,Nairobi,Home & Kitchen,Flask 1.5L,1,,2025-01-27,Cash,Delivered,,Deliver before noon
+ORD-0150,Ms. Joseph Omondi,+254710825414,joseph.omondi53@example.com,Uasin Gishu,Home & Kitchen,Storage Container Set,3,"KES 4,800","July 30, 2024",CARD,Delivered,33 yrs,Repeat buyer
+ORD-0716,Kevin Wambui,779165027,kevin.wambui37@shopmail.ke,Nbi,STATIONERY,Scientific Calculator,3,5250.0,30/02/2025,mpesa,In Transit,46,Repeat buyer
+ORD-0296,Mary Kiprop,+254790774236,  MARY.KIPROP5@SHOPMAIL.KE ,Nakuru,Electronics,LED Desk Lamp,1,"KES 1,900",2029-01-20,Mpesa,PENDING,50,
+ORD-1116,  DANIEL   omondi ,+254112540921,,Kisumu,Stationery,Hardcover Ledger,1,950.00,2025-10-06,Cash,In Transit,41,Call on arrival
+ORD-0187,Grace Wanjiku,0171-017-780,grace.wanjiku90@gmail.com,Kiambu Cnty,Electronics,USB-C Power Bank,1,0,17 Dec 2025,Cash,Pending,21 yrs,Fragile item
+ORD-0925,Victor Wairimu,0753-403-909,victor.wairimu52shopmail.ke,Nairobi,stationery,Gel Pen Box,2,960.00,12/04/2025,M-Pesa,Delivered,51,Customer prefers SMS
+ORD-0588,Lucy Naliaka,+254165317064,lucy.naliaka6@gmail.com,Nakuru,Clothing,Canvas Sneakers,1,3200.0,2024-02-05,EFT,Delivered,48,
+ORD-0557,George Achieng,+254193027163,george.achieng72@shopmail.ke,Uasin Gishu,Stationery,Gel Pen Box,3,1440.0,"October 10, 2025",Mpesa,In Transit,65,Customer prefers SMS
+ORD-0131,Alice Barasa,172772625,alice.barasa34@example.com,Uasin Gishu,clothes,School Sweater,1,1.2k,2026-01-17,Bank Transfer,RETURNED,38,Deliver before noon
+ORD-0348,Victor Mutua,0191-512-364,  VICTOR.MUTUA57@EXAMPLE.COM ,Kiambu,stationery,A4 Exercise Book Pack,4,2400.0,"April 01, 2024",M-Pesa,In Transit,64,
+ORD-0297,Kevin Mwangi,+254754529383,kevin.mwangi6@shopmail.ke,Nairobi,Clothing,School Sweater,one,"1,200.00",2025-03-30,Cash,DELIVERED ,19,Deliver before noon
+ORD-0903,Dennis Chebet,0747 114 883,dennis.chebet30@gmail.com,Nairobi,Groceries,Basmati Rice 5kg,5,5500.0,2026-07-28,Bank Transfer,Transit,62,
+ORD-0015,Peter Mutua,0707364380,peter.mutua15@gmail.com,Nbi,Electronics,Bluetooth Speaker,five,21.0k,09 Sep 2024,M-Pesa,in transit,62,
+ORD-1114,George Onyango,0790 514 014,"george.onyango47@gmail,com",Mombasa,Clothing,School Sweater,5.0,"KES 6,000","February 22, 2024",N/A,In Transit,53,Fragile item
+ORD-0483,Mrs. David Wanjiku,0740-108-402,  DAVID.WANJIKU95@SHOPMAIL.KE ,Nairobi,Electronics,USB-C Power Bank,two,"KES 5,600",22 Jan 2026,M PESA,pendng,28,
+ORD-0759,Beatrice Otieno,+254796263515,beatrice.otieno80@example.com,Kisumu,Groceries,Cooking Oil 2L,3,1950.0,2026-08-15,M PESA,Delivered,47,Call on arrival
+ORD-0029,Beatrice Kariuki,+254797267378,beatrice.kariuki29@gmail.com,Nairobi County,Beauty & Personal Care,Herbal Shampoo,3,Ksh2100,23 Nov 2024,M-Pesa,Delivered,twenty-three,
+ORD-1172,Joyce Mutua,254733637791,joyce.mutua8@gmail.com,Nakuru,beauty & personal care,Beard Grooming Kit,2,4.2k,2024-09-28,M-Pesa,N/A,31,Repeat buyer
+ORD-0485,George Onyango,161173896,george.onyango0@example.com,Kilifi,beauty & personal care,Shea Body Lotion,5,"4,250.00",02-06-2025,M-Pesa,delivered,,Fragile item
+ORD-0225,Kevin Mutua,+254714318228,kevin.mutua31@example.com,Kiambu County,Beauty & Personal Care,Beard Grooming Kit,3,6300.0,12/01/2024,M-Pesa,Pending,48,
+ORD-0732,  FAITH   mwangi ,786456147,,Nakuru,groceries ,Maize Flour 2kg,1,KES 220,2024-09-18,Bank Transfer,Delivered,44,
+ORD-0722,Grace Nyambura,0782 590 113,grace.nyambura43@example.com,Mombasa,Clothing,Canvas Sneakers,5,"KES 16,000",24/05/2025,Credit Card,Delivered,55,Customer prefers SMS
+ORD-0886,  FAITH   ochieng ,254740886382,faith.ochieng13@gmail.com,nakuru,GROCERIES,Cooking Oil 2L,five,3250.0,04/10/2024,M-Pesa,Returned,48,
+ORD-0314,Sarah Achieng,254746649100,sarah.achieng23@shopmail.ke,,Clothing,Denim Jacket,1,-1200,13 Jun 2024,M-Pesa,Delivered,35,
+ORD-0901,  JOYCE   wambui ,772950174,joyce.wambui28@shopmail.ke,Nairobi,Clothing,Canvas Sneakers,4,12.8k,2025-11-06,Cash,Delivered,67,
+ORD-0268,Mrs. Kevin Kiprop,254744356488,  KEVIN.KIPROP74@GMAIL.COM ,Meru,Groceries,Kenyan Tea Pack,2,900/=,04/04/2025,cash,In Transit,63 yrs,
+ORD-0017,Joyce Otieno,0796754188,joyce.otieno17@gmail.com,Kiambu,beauty & personal care,Shea Body Lotion,3,2550.0,11 May 2024,Credit Card,Delivered,66,Leave at reception
+ORD-0524,Kelvin Achieng,0736 248 308,  KELVIN.ACHIENG39@GMAIL.COM ,Kisumu,Electronics,Bluetooth Speaker,4,16800.0,17 Mar 2025,BANK TRANSFER,Delivered,50,Leave at reception
+ORD-0267,John Kamau,+254724473032,  JOHN.KAMAU73@GMAIL.COM ,Uasin-Gishu,Electronics,LED Desk Lamp,2,"3,800.00",10/11/2024,M-Pesa,Returned,fifty-eight,
+ORD-0847,John Mutua,0118507829,john.mutua71@gmail.com,Nairobi,Clothng,School Sweater,3,3600.0,01 Nov 2025,m-pesa,In Transit,49,
+ORD-0921,Mary Chebet,254707724241,mary.chebet48@gmail.com,Nairobi,STATIONERY,Scientific Calculator,1,1750.0,2024-12-12,Cash,Not provided,50,Repeat buyer
+ORD-0396,Ms. Joyce Mutua,0720 823 876,joyce.mutua8@shopmail.ke,Nairobi County,Beauty & Personal Care,Beard Grooming Kit,2,4200.0,11 Dec 2024,BANK TRANSFER,In Transit,,Deliver before noon
+ORD-1051,Lucy Barasa,0701037351,lucy.barasa81@gmail.com,Kisumu,Stationery,Scientific Calculator,2,"3,500.00","May 08, 2024",cash,Delivered,66,
+ORD-0590,Joyce Barasa,0745-741-996,joyce.barasa8@gmail.com,Nairobi,Home & Kitchen,Non-Stick Pan,4,"7,200.00",09-03-2026,M-Pesa,Delivered,50,Customer prefers SMS
+ORD-1190,Beatrice Ochieng,+254784461577,beatrice.ochieng26@example.com,Uasin-Gishu,Groceries,Cooking Oil 2L,3,1950.0,06/30/2026,M-Pesa,Delivered,,
+ORD-0663,Joyce Mwangi,762812117,joyce.mwangi81@shopmail.ke,Nairobi County,Home & Kitchen,Electric Kettle,5,12000.0,18-10-2025,M-Pesa,Pending,59,Leave at reception
+ORD-1007,Mrs. Kelvin Naliaka,0194449276,kelvin.naliaka37@shopmail.ke,Kiambu Cnty,Clothing,Canvas Sneakers,1,"KES 3,200",2024-05-18,Bank Transfer,In-Transit,46,Deliver before noon
+ORD-0969,Mercy Omondi,0740-444-577,mercy.omondi96@shopmail.ke,Machakos,Groceries,Basmati Rice 5kg,5,5500/=,15/01/2025,Cash,n/a,fifty-seven,Repeat buyer
+ORD-0176,  MARY   kamau ,0772187644,mary.kamau79@example.com,Mombasa,Beauty & Personal Care,Sunscreen Gel,2,3000.0,2024-08-02,M-Pesa,In Transit,,Fragile item
+ORD-0800,George Omondi,0791568955,george.omondi24@shopmail.ke,Nakuru,Home & Kitchen,Non-Stick Pan,1,1800.0,2024-02-29,M-Pesa,Cancelled,53 yrs,
+ORD-0935,Kelvin Wairimu,0793 501 477,kelvin.wairimu62@example.com,Kisumu,Home & Kitchen,Electric Kettle,3,7200/=,2026-07-17,Bank Transfer,Delivered,50,
+ORD-0428,Joyce Wanjiku,0761 262 883,joyce.wanjiku40@example.com,Kiambu County,Groceries,Cooking Oil 2L,2,1300.0,2026-08-19,M-Pesa,delivered,32,Leave at reception
+ORD-0881,Esther Ochieng,752704240,,Nairobi County,Clothing,Denim Jacket,3,13500.0,2025-07-17,Bank Transfer,Returned,57,Deliver before noon
+ORD-0616,  PETER   ochieng ,0744 126 995,peter.ochieng34@gmail.com,Nairobi,clothing,Cotton Polo Shirt,5,7000.0,2026-03-13,Cash ,Delivered,29,Fragile item
+ORD-0768,Dennis Wanjiku,0153-669-157,dennis.wanjiku89@gmail.com,Nairobi,Beauty & Personal Care,Shea Body Lotion,3.0,KES 2550,2024-10-20,M-Pesa,Returned,37,Customer prefers SMS
+ORD-0813,David Wambui,254798184395,david.wambui37@gmail.com,Nairobi County,Beauty & Personal Care,Sunscreen Gel,2.0,3000.0,2025-03-23,M-Pesa,In Transit,64,None
+ORD-0692,Kelvin Kiplagat,0797-529-900,kelvin.kiplagat13@shopmail.ke,Nyeri,stationery,A4 Exercise Book Pack,5,3000/=,29-05-2024,M-Pesa,Delivered,59,
+ORD-0049,Esther Nyambura,07123456789,esther.nyambura49@gmail.com,Eldoret,Groceries,Cooking Oil 2L,1,Ksh650,22/01/2025,Mpesa,Delivered,64 yrs,
+ORD-0989,Kevin Achieng,0754-475-076,  KEVIN.ACHIENG19@GMAIL.COM ,Killifi,STATIONERY,A4 Exercise Book Pack,2,1.2k,"September 14, 2024",Card,Delivered,30,Call on arrival
+ORD-0546,  CATHERINE   barasa ,+254722119334,catherine.barasa61@shopmail.ke,Machakos,Clothing,School Sweater,5,6000.0,2025-12-01,M-Pesa,Delivered,32,Deliver before noon
+ORD-1106,Kevin Barasa,254119996986,kevin.barasa39@example.com,Meru,Home & Kitchen,Electric Kettle,2,4800.0,"June 26, 2024",M-Pesa,Delivered,27,Customer prefers SMS
+ORD-0867,John Chebet,0775-784-502,john.chebet91@example.com,Nairobi,Stationery,Scientific Calculator,4,7.0k,09-12-2025,M-Pesa,Delivered,34 yrs,Leave at reception
+ORD-0553,Dr. Samuel Otieno,254199534284,  SAMUEL.OTIENO68@SHOPMAIL.KE ,Mombasa,Groceries,Cooking Oil 2L,1,KES 650,2025-02-22,M-Pesa,Delivered,33,Call on arrival
+ORD-0600,Kelvin Kiplagat,+254792370581,kelvin.kiplagat18@shopmail.ke,Nakuru County,Electronic,LED Desk Lamp,1,1900/=,2028-05-14,BANK TRANSFER,Delivered,23,Leave at reception
+ORD-0762,Dennis Wairimu,0798-569-746,dennis.wairimu83@gmail.com,Nairobi,Clothing,Cotton Polo Shirt,3,,2026-01-07,mpesa,Delivered,19 yrs,Fragile item
+ORD-1183,Catherine Kiplagat,782521840,catherine.kiplagat19@gmail.com,mombasa,Stationery,Scientific Calculator,2,3.5k,09 Dec 2024,CARD,Delivered,30,Deliver before noon
+ORD-0228,  MS.   peter barasa ,0749751361,peter.barasa34@example.com,Nairobi County,Beauty & Personal Care,Beard Grooming Kit,1,2100.0,2026-04-05,Credit Card,Delivered,55,n/a
+ORD-0576,Daniel Mutua,742343955,daniel.mutua91@gmail.com,Kisumu,Groceries,Basmati Rice 5kg,2,2.2k,"November 02, 2024",Bank Transfer,Delivered,60,unknown
+ ord-0892 ,  GEORGE WAMBUI ,0119 675 291,,Mombasa County,Groceries,Cooking Oil 2L,2,Ksh1300,"July 21, 2026",cash,Delivered,63 yrs,
+ORD-1101,Beatrice Nyambura,254736523954,beatrice.nyambura34@example.com,Kilifi,Beauty & Personal Care,Herbal Shampoo,5,3500/=,21-01-2025,M-Pesa,Delivered,,Fragile item
+ORD-0545,Joseph Ochieng,0712,joseph.ochieng60@example.com,MERU ,Beauty & Personal Care,Beard Grooming Kit,two,-1200,18-05-2026,BANK TRANSFER,Delivered,64,
+ORD-0327,Beatrice Mutua,0767 981 445,"beatrice.mutua36@gmail,com",Nairobi,Clothing,School Sweater,2,2400.0,2024-01-26,M-Pesa,In Transit,?,Deliver before noon
+ORD-1090,Dennis Wairimu,+254799145668,dennis.wairimu23@gmail.com,Nairobi,Home and Kitchen,Non-Stick Pan,5,9.0k,07/27/2025,Cash,Complete,56,Fragile item
+ORD-0027,  LUCY   wanjiku ,254171991845,lucy.wanjiku27@gmail.com,Uasin Gishu,stationery,Hardcover Ledger,1,KES 950,2024-09-21,Cash ,Delivered,44 yrs,Customer prefers SMS
+ORD-0107,  SARAH   omondi ,0714302539,sarah.omondi10@gmail.com,nairobi,Groceries,Kenyan Tea Pack,3,1350.0,2024-11-10,Bank Transfer,Delivered,34,Repeat buyer
+ORD-0988,Catherine Mutua,0721 826 149,  CATHERINE.MUTUA18@EXAMPLE.COM ,Kisumu,grocery,Basmati Rice 5kg,5,5500.0,10-08-2025,M-Pesa,Cancelled,54 yrs,Leave at reception
+ORD-1186,Victor Wairimu,0771-133-109,?,Uasin Gishu,Clothng,Denim Jacket,3,13.5k,2024-09-11,Mpesa,delivered,57,
+ORD-0709,John Kamau,0796 942 227,john.kamau30@gmail.com,Mombasa,Beauty & Personal Care,Shea Body Lotion,3.0,Ksh2550,26/04/2024,M-Pesa,Pending,sixty-two,
+ORD-0276,Joseph Wambui,254742771007,joseph.wambui82@gmail.com,Mombassa,Home/Kitchen,Flask 1.5L,2,2.7k,04/08/2026,Bank Transfer,Delivered,24,Deliver before noon
+ORD-1012,Dennis Barasa,+254760491175,dennis.barasa42@example.com,kiambu,Clothing,School Sweater,three,3600/=,17 Feb 2025,Cash,Cancelled,39,Fragile item
+ORD-0966,Mercy Barasa,+254721406335,mercy.barasa93@shopmail.ke,Nakuru,Home & Kitchen,Flask 1.5L,3.0,4050.0,08/26/2026,M-Pesa,Delivered,150,
+ORD-0986,  DR.   mary mwangi ,+254129598257,mary.mwangi16@shopmail.ke,Nairobi,Stationery,Gel Pen Box,five,2400.0,"August 04, 2024",mpesa,canceled,56,Repeat buyer
+ORD-0856,Grace Chebet,254793049669,grace.chebet80@shopmail.ke,Kiambu County,Stationary,A4 Exercise Book Pack,1,600.0,2026-09-14,m-pesa,Delivered,19,Leave at reception
+ORD-0587,David Naliaka,0753374161,david.naliaka5@shopmail.ke,NAIROBI ,Groceries,Basmati Rice 5kg,3.0,3300.0,2026-07-21,Mpesa,In Transit,43,
+ORD-0262,Ann Kamau,0712,  ANN.KAMAU68@SHOPMAIL.KE ,Nbi,Home & Kitchen,Storage Container Set,3,4.8k,27/06/2025,EFT,Transit,59,
+ORD-0358,Peter Kamau,0740-325-969,peter.kamau67@example.com,Nairobi,STATIONERY,Gel Pen Box,2,960.0,23/05/2026,BANK TRANSFER,Delivered,52,Call on arrival
+ORD-0424,  LUCY   njoroge ,+254765614638,lucy.njoroge36@shopmail.ke,Nairobi,Clothing,Canvas Sneakers,5,16000.0,03/24/2026,Cash ,Delivered,51,
+ORD-0983,  PETER   otieno ,0726-315-512,peter.otieno13@shopmail.ke,Nairobi,Groceries,Maize Flour 2kg,four,880/=,27 Feb 2024,M-Pesa,Delivered,thirty-two,N/A
+ORD-0924,Mercy Omondi,763802941,mercy.omondi51@example.com,Nairobi,Clothing,School Sweater,1,,2026-03-01,Mpesa,Cancelled, ,Not provided
+ ord-0615 ,  DANIEL ONYANGO ,254167728969,,Machakos,Groceries,Kenyan Tea Pack,5,"KES 2,250",03/09/2026,M-Pesa,In-Transit,44 yrs,
+ORD-0277,Catherine Barasa,+254748032840,catherine.barasa83@example.com,Kilifi,Home & Kitchen,Storage Container Set,4,6400/=,2026-07-02,Card,delivered,52,Leave at reception
+ORD-0970,George Kiprop,783379919,"george.kiprop0@example,com",Nairobi,Stationery,Hardcover Ledger,3,Ksh2850,2025-10-15,Bank Transfer,Delivered,28,Repeat buyer
+ORD-0739,  KELVIN   chebet ,254721836755,kelvin.chebet60@shopmail.ke,nairobi,Groceries,Kenyan Tea Pack,5,KES 2250,11/02/2025,Mpesa,cancelled,-,Customer prefers SMS
+ORD-0170,Kevin Mutua,254706313928,  KEVIN.MUTUA73@EXAMPLE.COM ,Mombasa,Electronics,LED Desk Lamp,2,3800.0,2026-01-13,Mpesa,Delivered,53,unknown
+ORD-0366,Faith Kamau,0756389191,faith.kamau75@shopmail.ke,Mombasa,groceries ,Maize Flour 2kg,5,Ksh1100,2026-08-13,M-Pesa,Delivered,,Repeat buyer
+ORD-0028,David Achieng,0705 446 577,david.achieng28@gmail.com,KISUMU ,Groceries,Kenyan Tea Pack,1,450.0,21 Aug 2026,M-Pesa,Delivered,54,Call on arrival
+ORD-0450,  SARAH   mutua ,0701239362,sarah.mutua62@shopmail.ke,Mombassa,Electronics,Bluetooth Speaker,4,16800.0,31 Aug 2026,M-Pesa,delivered,66,Fragile item
+ORD-0441,  CATHERINE   barasa ,+254730689878,catherine.barasa53@shopmail.ke,Mombasa,Clothing,School Sweater,2,"2,400.00",2024-11-07,mpesa,In Transit,25,
+ORD-0624,Faith Onyango,0771470726,  FAITH.ONYANGO42@EXAMPLE.COM ,,STATIONERY,Hardcover Ledger,1,950.0,2025-09-14,Cash,Delivered,fifty,Leave at reception
+ORD-0766,David Kamau,254762061590,  DAVID.KAMAU87@GMAIL.COM ,-,Beauty,Herbal Shampoo,2,Ksh1400,05/12/2025,M-Pesa,pending,29,Call on arrival
+ORD-0271,Kevin Nyambura,+254719294987,kevin.nyambura77@shopmail.ke,Nbi,Electronic,LED Desk Lamp,5,9500.0,03-03-2026,Mpesa,In Transit,60,Call on arrival
+ORD-1034,Mercy Nyambura,+254184935658,mercy.nyambura64@shopmail.ke,Mombasa,Stationery,Gel Pen Box,2,Ksh960,2028-05-14,m-pesa,in transit,29,
+ORD-0862,Esther Muthoni,0716002141,esther.muthoni86example.com,Kiambu,groceries ,Cooking Oil 2L,5,3250.0,23 Nov 2025,m-pesa,None,39,Call on arrival
+ORD-0644,John Achieng,0779444335,john.achieng62@gmail.com,nairobi,Groceries,Basmati Rice 5kg,3,3300.0,2024-12-14,M-Pesa,Delivered,39,Customer prefers SMS
+ORD-1108,Ms. Dennis Kiprop,254758679256,dennis.kiprop41@example.com,Nairobi,clothes,Denim Jacket,2,,2024-05-13,M PESA,In Transit,36,Fragile item
+ORD-0023,Brian Kamau,0795 810 810,,Nairobi,STATIONERY,Hardcover Ledger,5,4750.0,22 Jul 2026,Card,In Transit,47,Fragile item
+ORD-0738,  FAITH   wanjiku ,254758983803,  FAITH.WANJIKU59@SHOPMAIL.KE ,Uasin Gishu,Stationery,A4 Exercise Book Pack,four,"2,400.00",20-01-2026,M-Pesa,Cancelled,33,Customer prefers SMS
+ORD-0687,David Wairimu,+254744672003,david.wairimu8@shopmail.ke,Mombasa,groceries ,Kenyan Tea Pack,4,1800.0,22 Sep 2026,M-Pesa,DELIVERED ,61 yrs,Customer prefers SMS
+ORD-0147,Dennis Wanjiku,0795800811,,Mombasa,Beauty & Personal Care,Herbal Shampoo,2,1400/=,03/18/2024,Bank Transfer,In Transit,25,Call on arrival
+ORD-1005,David Otieno,0762428025,,Kisumu,grocery,Maize Flour 2kg,5,"1,100.00",2026-08-31,Cash,returned,65,Deliver before noon
+ORD-1080,Sarah Naliaka,+254707033622,,null,Home & Kitchen,Flask 1.5L,4,Ksh5400,01-08-2026,M-Pesa,In Transit,37,
+ORD-0101,George Mwangi,+254777525899,,Nakuru County,Stationery,A4 Exercise Book Pack,4,2400.0,04/09/2026,M-Pesa,Cancelled,64,
+ORD-0514,Sarah Kiplagat,020-2345678,null,,Stationery,Hardcover Ledger,4,3800.0,2024-02-11,M-Pesa,Pending,25,Repeat buyer
+ORD-0179,Victor Wambui,721178469,  VICTOR.WAMBUI82@EXAMPLE.COM ,Nairobi,Electronics,Wireless Earbuds,4,14000.0,"March 27, 2024",M PESA,Returned,35,Leave at reception
+ORD-0922,Mary Ochieng,+254792109472,mary.ochieng49@gmail.com,Kisumu,groceries ,Cooking Oil 2L,3,1950.0,2025-04-13,mpesa,Delivered,46,
+ORD-0688,  GEORGE   njoroge ,0759-684-992,  GEORGE.NJOROGE9@EXAMPLE.COM ,MSA,Groceries,Basmati Rice 5kg,4,4.4k,2024-05-26,M-Pesa,Delivered,31,None
+ORD-0119,Grace Wanjiku,+254727571824,grace.wanjiku22@gmail.com,Nairobi County,Clothing,Canvas Sneakers,1,3.2k,04 Jul 2024,m-pesa,Delivered,54 yrs,Leave at reception
+ ord-0148 ,  LUCY ACHIENG ,0135618286,,Nakuru Cnty,Stationery,Hardcover Ledger,5,4750.0,2025-05-27,M-Pesa,Delivered,56 yrs,
+ORD-0539,  VICTOR   barasa ,0787 538 857,victor.barasa54@gmail.com,Nyeri,Home & Kitchen,Flask 1.5L,1.0,1350/=,2025-07-02,Bank Transfer,Delivered,59,Fragile item
+ORD-0447,Dr. Kevin Kariuki,0784-766-775,kevin.kariuki59@shopmail.ke,Kiambu County,Stationery,Scientific Calculator,4,Ksh7000,2029-01-20,mpesa,--,58,NA
+ORD-0930,  BRIAN   nyambura ,0753492823,  BRIAN.NYAMBURA57@SHOPMAIL.KE ,Nyeri,Groceries,Basmati Rice 5kg,1,1100/=,13 Oct 2025,Mpesa,Delivered,53,Customer prefers SMS
+ORD-0535,  KEVIN   mutua ,0793 778 797,,Nyeri,stationery,Scientific Calculator,4,7000.0,27/09/2026,mpesa,Delivered,39,Fragile item
+ORD-0235,Dennis Barasa,+254737291436,,Nairobi County,Groceries,Basmati Rice 5kg,3.0,"KES 3,300",2024-04-14,Cash,In Transit,48,Customer prefers SMS
+ORD-0121,  JOSEPH   nyambura ,748895734,joseph.nyambura24@example.com,Nairobi,Home & Kitchen,Non-Stick Pan,3,5400/=,28/05/2025,M-Pesa,delivered,?,Customer prefers SMS
+ORD-0603,  KELVIN   barasa ,+254748511946,,Kiambu,Clothing,Denim Jacket,3,13500.0,17 Dec 2024,M-Pesa,Pending,35,Fragile item
+ORD-0375,Brian Njoroge,254786915232,brian.njoroge84@shopmail.ke,Nakuru,clothes,Canvas Sneakers,3,9600.0,12/09/2024,Cash,Delivered,53,Customer prefers SMS
+ORD-0726,Kelvin Barasa,254724263824,  KELVIN.BARASA47@EXAMPLE.COM ,,Home and Kitchen,Non-Stick Pan,5.0,9.0k,"March 10, 2026",mpesa,Delivered,45,Fragile item
+ORD-0222,Daniel Mwangi,0782121435,,Nairobi County,Groceries,Cooking Oil 2L,2,Ksh1300,24/07/2025,M-Pesa,Delivered,35,Leave at reception
+ORD-0451,  DENNIS   nyambura ,0110924068,dennis.nyambura63@shopmail.ke,KISUMU ,Clothing,Denim Jacket,5,22500.0,21 Sep 2024,cash,Delivered,33,
+ORD-1065,Joyce Kiprop,0737-379-873,joyce.kiprop95@shopmail.ke,Kisumu,Stationery,A4 Exercise Book Pack,5.0,3000.0,2025-09-12,Cash,Delivered,43,Fragile item
+ORD-0773,  SAMUEL   wairimu ,+254775359024,samuel.wairimu94@shopmail.ke,Nakuru County,Electronics,Wireless Earbuds,four,14.0k,04 May 2025,Cash ,Delivered,sixty-six,Repeat buyer
+ORD-0042,Dr. Kelvin Omondi,+254762754171,kelvin.omondi42@gmail.com,Kilifi,Stationery,Scientific Calculator,2,"KES 3,500",18/05/2026,card,Delivered,,Deliver before noon
+ORD-1198,Samuel Onyango,749557857,samuel.onyango34shopmail.ke,Mombassa,Clothng,Cotton Polo Shirt,4,5600.0,2024-09-19,CARD,Delivered,50,Fragile item
+ORD-0612,Faith Mutua,+254712790482,faith.mutua30@gmail.com,nakuru,Beauty & Personal Care,Sunscreen Gel,2,"KES 3,000",2026-07-06,M-Pesa,In Transit,58,Fragile item
+ORD-0334,  FAITH   onyango ,0769 308 408,faith.onyango43@example.com,Nairobi County,STATIONERY,A4 Exercise Book Pack,four,2400.0,14-06-2025,EFT,delivered,19 yrs,Call on arrival
+ORD-0595,Brian Wanjiku,778939132,  BRIAN.WANJIKU13@SHOPMAIL.KE ,Nairobi,Beauty & Personal Care,Sunscreen Gel,5,7500.0,2025-03-31,M-Pesa,Delivered,22,Fragile item
+ORD-0180,Peter Achieng,+254744851338,peter.achieng83@example.com,mombasa,Electronics,LED Desk Lamp,2,3800.0,2026-06-17,M-Pesa,Delivered,51,Call on arrival
+ORD-0195,Alice Wambui,+254729419909,?,Nakuru,Home & Kitchen,Flask 1.5L,4,5400.0,24/10/2025,Cash,Delivered,20,Repeat buyer
+ORD-0607,John Nyambura,254112401377,,Mombasa,Beauty,Herbal Shampoo,2,"1,400.00",17 Aug 2024,Cash,pendng,22,
+ORD-0013,  PETER   njoroge ,0777973169,,Nairobi,Electronics,LED Desk Lamp,3,5700.0,21 Jan 2025,BANK TRANSFER,In Transit,66,
+ ord-0486 ,George Wanjiku,748030781,george.wanjiku1@gmail.com,meru,Stationery,A4 Exercise Book Pack,1,600.00,17/12/2025,M-Pesa,Delivered,36,Fragile item
+ORD-0786,Peter Muthoni,0742920370,  PETER.MUTHONI10@SHOPMAIL.KE ,Nairobi,Electronics,LED Desk Lamp,1,1900.0,"December 30, 2025",M-Pesa,Pending,44,Call on arrival
+ORD-0543,Grace Wambui,0745429932, ,Mombasa,Electronics,USB-C Power Bank,1.0,2800.0,2025-02-02,Bank Transfer,Delivered,65,
+ORD-0567,  JOHN   njoroge ,+254754777838,john.njoroge82@example.com,Nairobi,Stationery,A4 Exercise Book Pack,5,3000.0,22 Mar 2026,Bank Transfer,Cancelled,43,Leave at reception
+ORD-0971,Kevin Kariuki,0791778197,  KEVIN.KARIUKI1@SHOPMAIL.KE ,Kisumu,Clothing,Canvas Sneakers,3,"9,600.00",14 Oct 2026,Cash,In Transit,38,Fragile item
+ORD-0627,  DANIEL   barasa ,0712-223-263,daniel.barasa45@shopmail.ke,Nakuru Cnty,STATIONERY,Gel Pen Box,5,"2,400.00","August 04, 2024",Bank Transfer,Delivered,n/a,Customer prefers SMS
+ORD-0783,George Onyango,+254788114593,george.onyango7@gmail.com,Nairobi,Groceries,Cooking Oil 2L,4,2600.0,2025-12-12,M-Pesa,Pending,,Leave at reception
+ORD-0760,Esther Barasa,0709 809 836,  ESTHER.BARASA81@EXAMPLE.COM ,Nairobi,Clothing,Canvas Sneakers,1,"3,200.00","May 07, 2026",Bank transfer,Delivered,32,Deliver before noon
+ORD-0035,Alice Naliaka,07123456789,alice.naliaka35@example.com,Nakuru,Electronics,USB-C Power Bank,2,5.6k,03 Jul 2026,Cash,DELIVERED ,37,Call on arrival
+ORD-0302,Brian Wambui,713459536,  BRIAN.WAMBUI11@SHOPMAIL.KE ,Nairobi,Stationery,Hardcover Ledger,1.0,950.0,26 Dec 2024,Card,Delivered,-5,Customer prefers SMS
+ORD-0815,  MERCY   mutua ,0714261619,mercy.mutua39@example.com,N/A,Home & Kitchen,Electric Kettle,1,2400.0,16-04-2026,Cash ,Delivered,37,Fragile item
+ORD-0574,Samuel Chebet,0763241679,  SAMUEL.CHEBET89@SHOPMAIL.KE ,Kiambu,Home & Kitchen,Storage Container Set,5,8000/=,04/30/2024,Cash,Complete,27,Customer prefers SMS
+ORD-0315,Esther Naliaka,0745892506,esther.naliaka24@example.com,Nairobi County,Clothing,Cotton Polo Shirt,4,5600.0,"March 02, 2026",Bank Transfer,Complete,26 yrs,Leave at reception
+ORD-0173,  BEATRICE   otieno ,254793854280,  BEATRICE.OTIENO76@SHOPMAIL.KE ,Nairobi,Home and Kitchen,Non-Stick Pan,1,"1,800.00",25-07-2024,M PESA,Delivered,35,Deliver before noon
+ORD-1128,  DENNIS   otieno ,+254786800189,,Mombassa,Beauty & Personal Care,Herbal Shampoo,3,"2,100.00",31/10/2025,M-Pesa,In Transit,28,Customer prefers SMS
+ORD-0495,Dennis Kariuki,254720902123,,Nbi,Stationery,Gel Pen Box,3,1440.0,2025-04-03,M-Pesa,Cancelled,44,
+ORD-0824,Peter Kiplagat,+254774213671,peter.kiplagat48@shopmail.ke,Kilifi,Personal Care,Sunscreen Gel,3,"KES 4,500",10/30/2025,Cash,In Transit,61,Deliver before noon
+ORD-0961,  BEATRICE   wairimu ,0780-787-586,,mombasa,Stationary,Hardcover Ledger,5,4750.0,08/13/2024,M-Pesa,Delivered,49,Deliver before noon
+ORD-1042,  JOYCE   onyango ,0704-170-922,joyce.onyango72@gmail.com,Nbi,Stationery,Hardcover Ledger,3.0,KES 2850,06/22/2024,M-Pesa,Delivered,50,Fragile item
+ORD-0436,  JOYCE   mwangi ,+254177117774,joyce.mwangi48@example.com,Kisumu,Electronics,USB-C Power Bank,1,2.8k,08 Aug 2024,Cash,Delivered,48,Repeat buyer
+ORD-0125,  JOSEPH   barasa ,+254778826055,joseph.barasa28@gmail.com,nairobi,Groceries,Cooking Oil 2L,5,3250.0,2025-06-22,Bank Transfer,Delivered,25,Deliver before noon
+ ord-0159 ,Kevin Ochieng,0719240120,kevin.ochieng62@gmail.com,Nairobi County,Beauty & Personal Care,Sunscreen Gel,1,1500.0,07 Apr 2024,M-Pesa,Cancelled,54,
+ORD-0210,Kevin Nyambura,+254745559823,  KEVIN.NYAMBURA16@SHOPMAIL.KE ,Nairobi,Groceries,Kenyan Tea Pack,5,"2,250.00",03/23/2026,M PESA,Delivered,44,Repeat buyer
+ORD-0944,Dennis Barasa,+254764643237,  DENNIS.BARASA71@EXAMPLE.COM ,Kisumu,Personal Care,Shea Body Lotion,2,Ksh1700,21 Feb 2024,M-Pesa,Transit,,
+ORD-0787,Brian Wanjiku,748276687,brian.wanjiku11@gmail.com,Kiambu,Stationery,Scientific Calculator,4,7000.0,21-03-2024,M-Pesa,Delivered,41,Customer prefers SMS
+ORD-0403,Kelvin Otieno,0731029809,kelvin.otieno15@shopmail.ke,Mombasa,beauty & personal care,Sunscreen Gel,3,"4,500.00",11 Oct 2025,M-Pesa,Complete,53,Deliver before noon
+ORD-0155,  ALICE   nyambura ,254711386421,alice.nyambura58@example.com,Kiambu,Electronics,USB-C Power Bank,3,8400/=,2024-10-26,m-pesa,Delivered,52,Deliver before noon
+ORD-0685,  DENNIS   barasa ,0713 515 253,dennis.barasa6@example.com,Nairobi,Electronics,USB-C Power Bank,3,8400.0,21 Jul 2026,Bank transfer,Delivered,35,Repeat buyer
+ORD-0456,Lucy Muthoni,0787 782 254,,Kiambu,Beauty & Personal Care,Herbal Shampoo,2,1400.0,2025-08-05,M PESA,In Transit,54,Fragile item
+ORD-1104,Kelvin Kiprop,0773 541 343,kelvin.kiprop37@shopmail.ke,Nbi,Groceries,Basmati Rice 5kg,5.0,"5,500.00",07-10-2026,EFT,DELIVERED ,23,
+ORD-0278,Brian Otieno,254792497051,brian.otieno84@example.com,Nairobi,Groceries,Cooking Oil 2L,2,1300.0,10 Nov 2025,Mpesa,Delivered,19,Repeat buyer
+ ord-0678 ,  KELVIN NJOROGE ,0792 372 570,,NYERI ,Stationery,Hardcover Ledger,5,4750.0,01 May 2026,Card,Delivered,19,
+ORD-1048,Faith Chebet,0726-981-180,faith.chebet78@gmail.com,Nairobi,Stationery,Scientific Calculator,2,3500/=,25/09/2025,M-Pesa,In Transit,31,Repeat buyer
+ORD-0306,Samuel Wanjiku,0761-140-169,samuel.wanjiku15@example.com,KISUMU ,Beauty & Personal Care,Shea Body Lotion,3,2550.0,23/03/2024,mpesa,Delivered,50,
+ORD-0379,  GEORGE   ochieng ,0737-165-914,george.ochieng88@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,3,2.1k,29/06/2026,M-Pesa,Delivered,60,
+ ord-0648 ,Grace Mutua,254762202869,grace.mutua66@gmail.com,Mombasa,Electronics,USB-C Power Bank,2,"5,600.00",19/10/2024,Bank Transfer,Pending,51,Repeat buyer
+ORD-0183,Victor Njoroge,+254703352443,victor.njoroge86@example.com,Nairobi County,Stationery,Gel Pen Box,1,Ksh480,"June 07, 2024",bank transfer,delivered,47,Call on arrival
+ ord-0926 ,  KEVIN OMONDI ,124539551,,Eldoret,Electronics,USB-C Power Bank,2,,2024-11-27,Bank Transfer,Delivered,,
+ORD-0940,John Ochieng,07123456789,john.ochieng67@gmail.com,Kisumu,Electronics,USB-C Power Bank,4,11.2k,2025-03-21,M-Pesa,Returned,58,
+ORD-1196,Beatrice Otieno,254770058953,  BEATRICE.OTIENO32@SHOPMAIL.KE ,Nairobi,Clothing,Denim Jacket,5,22500/=,10 Apr 2026,mpesa,Delivered,66,Deliver before noon
+ORD-0967,  DENNIS   omondi ,+254752438719,dennis.omondi94@shopmail.ke,Nbi,Electronics,Wireless Earbuds,4,14000.0,2025-01-01,Card,-, ,Fragile item
+ORD-0418,Joyce Chebet,0700-991-699,joyce.chebet30@gmail.com,MERU ,Electronics,LED Desk Lamp,1,1900.0,2025-01-07,M-Pesa,Pending,34,Deliver before noon
+ORD-1085,Mrs. Mercy Onyango,0750-632-702,mercy.onyango18@gmail.com,Kisumu,Stationery,A4 Exercise Book Pack,3,"KES 1,800",09/09/2024,bank transfer,Returned,43,
+ORD-0999,  ALICE   kamau ,786841118,  ALICE.KAMAU29@EXAMPLE.COM ,Nairobi,Groceries,Kenyan Tea Pack,5.0,2250.0,"September 22, 2025",mpesa,Pending,,
+ORD-0427,  BEATRICE   wambui ,0709650545,beatrice.wambui39@shopmail.ke,Nairobi,Electronics,Bluetooth Speaker,4,16800.0,06/10/2025,Cash,Delivered,62,
+ORD-0431,Mercy Kiprop,725509526,mercy.kiprop43@gmail.com,Mombasa,Groceries,Kenyan Tea Pack,3,Ksh1350,2025-05-08,M-Pesa,Delivered,33,Repeat buyer
+ORD-1061,Faith Wambui,0157502857,,Nairobi,groceries ,Cooking Oil 2L,2,"KES 1,300",2025-10-13,M-Pesa,In Transit,52,Leave at reception
+ORD-1110,  BRIAN   naliaka ,+254742197564,brian.naliaka43@gmail.com,Nairobi,Beauty & Personal Care,Herbal Shampoo,4,2800/=,25/04/2024,M-Pesa,Delivered,31,Fragile item
+ORD-0885,Victor Kamau,+254746839049,  VICTOR.KAMAU12@SHOPMAIL.KE ,mombasa,beauty & personal care,Sunscreen Gel,4,"6,000.00",06/23/2025,M-Pesa,Delivered,58,Repeat buyer
+ORD-0654,Peter Naliaka,254759840886,peter.naliaka72@shopmail.ke,Nairobi,Electronics,Bluetooth Speaker,1,4200.0,31/07/2025,M-Pesa,Delivered,60 yrs,
+ORD-0658,  LUCY   kamau ,254799835587,lucy.kamau76@shopmail.ke,Kiambu,Beauty & Personal Care,Sunscreen Gel,2.0,3.0k,2025-09-22,Cash,In Transit,46,
+ORD-0809,George Barasa,0735 903 057,george.barasa33@shopmail.ke,Uasin Gishu,GROCERIES,Cooking Oil 2L,1,650.0,2025-02-27,bank transfer,Delivered,53,Call on arrival
+ORD-0888,Victor Kamau,+254777012254,victor.kamau15@example.com,uasin gishu,Home & Kitchen,Storage Container Set,5,8000.0,2026-05-21,Mpesa,delivered,53 yrs,Repeat buyer
+ORD-1000,Victor Kamau,020-2345678,  VICTOR.KAMAU30@EXAMPLE.COM ,n/a,Clothing,Canvas Sneakers,5.0,16000/=,06-07-2026,M-Pesa,In Transit,NA,Customer prefers SMS
+ORD-0596,Kevin Wambui,0704 200 455,kevin.wambui14@shopmail.ke,Uasin Gishu,Home & Kitchen,Storage Container Set,2,"3,200.00",2026-03-25,Cash,Delivered,61,Customer prefers SMS
+ORD-1016,Alice Mutua,0148-403-498,alice.mutua46@example.com,Kisumu,Beauty & Personal Care,Herbal Shampoo,5,3.5k,2025-03-05,mpesa,Delivered,46,Repeat buyer
+ORD-0214,Alice Nyambura,0727-281-027,alice.nyambura20@shopmail.ke,Nakuru,Home & Kitchen,Flask 1.5L,1.0,KES 1350,28 Sep 2024,Mpesa,Delivered,57,Call on arrival
+ORD-0092,Samuel Achieng,+254708036981,samuel.achieng92@shopmail.ke,Mombasa County,Stationery,Gel Pen Box,1,480.00,24/06/2026,Card,Transit,41,Leave at reception
+ORD-0298,Mr. Alice Kamau,+254703295325,alice.kamau7@example.com,Nakuru Cnty,Beauty & Personal Care,Herbal Shampoo,1,700/=,2025-01-20,M-Pesa,delivered,59,
+ORD-0343,Dennis Wambui,0725 701 859,None,Nakuru,Groceries,Kenyan Tea Pack,2.0,900.0,14/12/2024,M-Pesa,Delivered,34,Call on arrival
+ORD-1036,  ALICE   muthoni ,0707-950-420,  ALICE.MUTHONI66@SHOPMAIL.KE ,Kisumu,Beauty & Personal Care,Herbal Shampoo,2.0,1400.0,"December 02, 2025",Mpesa,Delivered,24,Fragile item
+ORD-0250,  FAITH   njoroge ,+254773689579,faith.njoroge56@example.com,Nairobi,stationery,Scientific Calculator,2,3500.0,2024-12-25,BANK TRANSFER,In Transit,33,Deliver before noon
+ORD-1033,Peter Wairimu,0792-256-377,peter.wairimu63@gmail.com,Kisumu,Clothing,Canvas Sneakers,1,3200.0,12/23/2024,Card,Delivered,29 yrs,
+ORD-0774,John Naliaka,+254760368488,john.naliaka95@example.com,NAIROBI ,Stationery,Gel Pen Box,four,"KES 1,920","February 01, 2026",Card,In Transit,23,
+ORD-0665,  MERCY   kamau ,+254741046273,mercy.kamau83@shopmail.ke,Nairobi,Electronics,Wireless Earbuds,3,"KES 10,500",20 Oct 2026,M-Pesa,delivered,29,
+ORD-0192,Faith Ochieng,+254783878851,faith.ochieng95@shopmail.ke,Meru,Groceries,Maize Flour 2kg,1,Ksh220,26/02/2024,card,,fifty,
+ORD-0006,  LUCY   muthoni ,+254773603492,lucy.muthoni6@shopmail.ke,machakos,Electronics,USB-C Power Bank,5,14.0k,05-03-2024,Mpesa,Complete,40,
+ORD-0465,  BRIAN   otieno ,+254799384912,brian.otieno77@example.com,MSA,Clothing,Canvas Sneakers,4,12800.0,10/01/2024,Cash,Returned,57,
+ORD-0927,Dennis Naliaka,0730685930,  DENNIS.NALIAKA54@EXAMPLE.COM ,n/a,Clothing,Denim Jacket,4,18000/=,2025-02-01,M-Pesa,Pending,37,Customer prefers SMS
+ORD-0075,Samuel Otieno,0719-048-911,samuel.otieno75@shopmail.ke,Nairobi,Electronics,Wireless Earbuds,5,Ksh17500,04 Feb 2024,M-Pesa,Cancelled,19 yrs,Leave at reception
+ORD-0174,Faith Ochieng,+254797032529,faith.ochieng77@shopmail.ke,NYERI ,Stationery,Hardcover Ledger,2,1900.0,2024-03-05,M-Pesa,Pending,45 yrs,Repeat buyer
+ ord-0098 ,Faith Kiprop,749059891,faith.kiprop1@gmail.com,Kisumu,Home & Kitchen,Non-Stick Pan,2,"3,600.00",01/10/2026,M-Pesa,delivered,57,Customer prefers SMS
+ORD-0568,Mary Kiplagat,+254708256100,mary.kiplagat83@gmail.com,Mombassa,Clothing,Canvas Sneakers,3,9600.0,2025-01-05,Mpesa,Cancelled,29,
+ORD-0260,Mrs. Esther Omondi,0734085088,esther.omondi66@example.com,Kisumu,Beauty & Personal Care,Herbal Shampoo,4,2800/=,2024-01-15,Bank Transfer,Delivered,33,Repeat buyer
+ORD-0505,Peter Kiplagat,781134861,  PETER.KIPLAGAT20@GMAIL.COM ,Nairobi,Electronics,Wireless Earbuds,3,Ksh10500,02/01/2025,mpesa,Cancelled,48,
+ORD-1035,Brian Wambui,0714 220 991,  BRIAN.WAMBUI65@GMAIL.COM ,Nairobi,Electronics,Wireless Earbuds,3,10500.0,16-10-2025,mpesa,DELIVERED ,34,Leave at reception
+ORD-0288,Faith Onyango,+254765917922,faith.onyango94@gmail.com,Uasin Gishu,beauty & personal care,Herbal Shampoo,4,2800.0,09 Aug 2024,M-Pesa,In Transit,-5,Customer prefers SMS
+ORD-0842,Peter Mutua,0781 976 693,peter.mutua66gmail.com,Nakuru,Groceries,Basmati Rice 5kg,5,5500.0,2025-05-07,M-Pesa,cancelled,Not provided,
+ORD-0522,  SARAH   nyambura ,254753830523,"sarah.nyambura37@gmail,com",mombasa,Electronics,Wireless Earbuds,3,10500/=,2025-10-01,M-Pesa,Pending,23,Customer prefers SMS
+ORD-1028,  SARAH   wairimu ,+254777181532,,Mombasa County,Clothing,Cotton Polo Shirt,4,5600.0,06/27/2024,mpesa,Delivered,38,Repeat buyer
+ORD-0920,Alice Kiprop,254754789430,alice.kiprop47@gmail.com,Machakos,Beauty & Personal Care,Sunscreen Gel,3.0,Ksh4500,22 Feb 2026,M-Pesa,Pending,40,Leave at reception
+ORD-0251,Peter Nyambura,742946028,peter.nyambura57@example.com,Nairobi,grocery,Kenyan Tea Pack,1,450/=,2024-02-18,M-Pesa,Pending,33,Call on arrival
+ORD-0196,Sarah Muthoni,0712,sarah.muthoni2@shopmail.ke,Mombasa,Personal Care,Shea Body Lotion,1,850.0,"July 01, 2025",m-pesa,Returned,40,Leave at reception
+ORD-0212,Faith Barasa,+254747127174,faith.barasa18@example.com,Nairobi,Electronics,LED Desk Lamp,3,5700.0,"May 16, 2026",M-Pesa,in transit,thirty-eight,Fragile item
+ORD-0134,George Wambui,254180375258,george.wambui37@gmail.com,Nyeri,Groceries,Cooking Oil 2L,3,"KES 1,950",05-07-2025,CASH,Delivered,,Leave at reception
+ORD-1020,  MARY   mwangi ,+254151275054,mary.mwangi50@example.com,Kiambu,Electronics,USB-C Power Bank,2,5.6k,"April 27, 2025",Cash,Delivered,51,
+ORD-0249,David Otieno,0796 412 634,david.otieno55@shopmail.ke,NAIROBI ,Electronics,LED Desk Lamp,2,,2024-04-16,M-Pesa,DELIVERED ,40 yrs,Repeat buyer
+ORD-0328,  BRIAN   otieno ,745086080,  BRIAN.OTIENO37@SHOPMAIL.KE ,Meru,Stationery,Gel Pen Box,3,KES 1440,18 Sep 2026,Bank Transfer,Delivered,44,Fragile item
+ORD-0861,David Mwangi,+254746285033,david.mwangi85@gmail.com,Kisumu,Home/Kitchen,Electric Kettle,0,7200.0,2025-01-03,M PESA,Delivered,57,Customer prefers SMS
+ORD-0934,Mr. Ann Wairimu,254701430828,ann.wairimu61@shopmail.ke,Kisumu,Clothing,School Sweater,1,1.2k,04/05/2026,Cash,DELIVERED ,47,
+ORD-0011,Alice Achieng,0195-436-520,  ALICE.ACHIENG11@GMAIL.COM ,Kisumu,Clothing,School Sweater,1,"KES 1,200",2024-03-30,m-pesa,Delivered,40,Repeat buyer
+ORD-1002,  ESTHER   njoroge ,+254771865463,esther.njoroge32@example.com,NYERI ,beauty & personal care,Herbal Shampoo,5,3500.0,"September 21, 2025",M-Pesa,Delivered,52,Call on arrival
+ORD-0106,Joyce Mutua,0741514310,  JOYCE.MUTUA9@GMAIL.COM ,Mombasa,Groceries,Basmati Rice 5kg,3,Ksh3300,2026-10-04,m-pesa,Pending,67,
+ORD-0713,Samuel Mutua,0123-644-941,samuel.mutua34@gmail.com,Machakos,clothing,Cotton Polo Shirt,1,1400.0,09/01/2026,M-Pesa,In Transit,42 yrs,Repeat buyer
+ORD-0356,Lucy Njoroge,+254745546522,lucy.njoroge65@gmail.com,Nakuru,Stationery,Hardcover Ledger,3,2850.0,26 Apr 2024,Cash,In Transit,61,
+ORD-0550,Beatrice Mwangi,+254781643727,beatrice.mwangi65@example.com,Machakos,Home & Kitchen,Flask 1.5L,1,1350.0,12/19/2024,Cash ,unknown,34,Customer prefers SMS
+ORD-0528,George Wambui,+254744310372,george.wambui43@example.com,Nairobi,Groceries,Cooking Oil 2L,2,1.3k,2024-08-15,Bank Transfer,Delivered,23 yrs,Leave at reception
+ORD-0491,Daniel Wairimu,0739378262,daniel.wairimu6@example.com,machakos,Groceries,Maize Flour 2kg,5,1100.0,2025-04-25,Cash, ,36,Customer prefers SMS
+ORD-0438,Kevin Wambui,0775848070,kevin.wambui50@example.com,Kiambu Cnty,Electronics,Bluetooth Speaker,2,8400/=,20-07-2025,M-Pesa,Delivered,45,
+ORD-1119,Kelvin Onyango,0733595987,  KELVIN.ONYANGO52@GMAIL.COM ,Kilifi,STATIONERY,Scientific Calculator,4,7000.0,29 Jun 2026,M PESA,Delivered,54,Customer prefers SMS
+ORD-1112,Alice Achieng,0783-676-626,alice.achieng45@gmail.com,uasin gishu,electronics,Bluetooth Speaker,3,12600.0,"March 27, 2024",M-Pesa,Pending,N/A,Leave at reception
+ORD-1098,Brian Omondi,+254770469698,,None,Groceries,Kenyan Tea Pack,4,"1,800.00",2026-08-03,EFT,In Transit,24,Repeat buyer
+ORD-0096,  SARAH   wanjiku ,714510168,sarah.wanjiku96@example.com,MSA,Groceries,Cooking Oil 2L,3,Ksh1950,2025-01-07,Mpesa,Delivered,39,
+ORD-0676,Mary Achieng,+254717380225,mary.achieng94@example.com,Meru,Electronics,Wireless Earbuds,3.0,"KES 10,500",2026-01-22,mpesa,Delivered,23 yrs,
+ORD-0719,Mrs. Mercy Kariuki,+254744850563,mercy.kariuki40@example.com,Nairobi,Home & Kitchen,Storage Container Set,2,3200.0,29 Jul 2024,Cash,Delivered,19 yrs,Deliver before noon
+ORD-0344,Dennis Kiplagat,+254764332961,dennis.kiplagat53@example.com,Nairobi County,Clothing,Denim Jacket,5,,2026-10-22,mpesa,cancelled,64,Leave at reception
+ORD-0335,Dennis Muthoni,0757399748,dennis.muthoni44@shopmail.ke,Machakoss,Home & Kitchen,Electric Kettle,5,"KES 12,000",15 Mar 2024,Cash,Delivered,43,Repeat buyer
+ORD-0698,Lucy Onyango,0717-313-623,lucy.onyango19@shopmail.ke,Kiambu,ELEC,Wireless Earbuds,4,"KES 14,000",14 Aug 2024,m-pesa,PENDING,25 yrs,
+ORD-0243,John Naliaka,+254718213015,john.naliaka49@shopmail.ke,Nairobi,Clothng,Cotton Polo Shirt,3,"4,200.00",11-12-2024,M-Pesa,DELIVERED ,57,
+ORD-0413,  ANN   muthoni ,+254763284600,ann.muthoni25@example.com,Nyeri,Clothing,School Sweater,3,Ksh3600,2026-09-11,M-Pesa,In Transit,twenty-one,
+ORD-0947,Mercy Mwangi,+254751649864,,Mombasa County,Stationery,Gel Pen Box,1,480.0,13/05/2026,Cash ,Delivered,thirty-six,Repeat buyer
+ORD-0945,Kelvin Njoroge,+254737343966,kelvin.njoroge72@shopmail.ke,Nakuru,Beauty & Personal Care,Shea Body Lotion,5,4250.0,2026-09-10,Card,Delivered,48,Customer prefers SMS
+ORD-1185,John Wairimu,0732-390-832,  JOHN.WAIRIMU21@GMAIL.COM ,Nairobi,Home & Kitchen,Non-Stick Pan,one,1800.0,2025-02-05,M-Pesa,Pending, ,Customer prefers SMS
+ORD-0389,Daniel Mwangi,254152889169,  DANIEL.MWANGI1@EXAMPLE.COM ,MSA,Clothng,Denim Jacket,4,"18,000.00",07 May 2024,Bank Transfer,Delivered,21,
+ORD-0397,Joseph Wairimu,0706109462,  JOSEPH.WAIRIMU9@EXAMPLE.COM ,Nairobi,Clothing,Canvas Sneakers,3,Ksh9600,2025-09-03,--,Complete,66,
+ORD-0619,Daniel Kamau,174049028,daniel.kamau37@example.com,-,Home & Kitchen,Storage Container Set,5,8000.0,2025-04-20,card,unknown,52,
+ORD-0923,Ms. Brian Otieno,+254769968962,brian.otieno50@gmail.com,Mombasa,Groceries,Cooking Oil 2L,two,"KES 1,300",2026-04-12,M PESA,Complete,38,Fragile item
+ORD-0845,Victor Onyango,+254746427492,victor.onyango69@shopmail.ke,Nakuru Cnty,Electronics,Wireless Earbuds,5,17500.0,2024-10-11,mpesa,Delivered,37,
+ORD-0261,  JOHN   njoroge ,0149655256,john.njoroge67@shopmail.ke,MERU ,Home and Kitchen,Non-Stick Pan,1,1800.0,07-10-2024,mpesa,Pending,30 yrs,Repeat buyer
+ORD-1124,Joseph Naliaka,020 445566,joseph.naliaka57@gmail.com,Nairobi,Groceries,Kenyan Tea Pack,3,"1,350.00","February 01, 2026",Card,Delivered,35,Leave at reception
+ORD-0021,Samuel Otieno,+254733919951,samuel.otieno21@example.com,Nairobi,Clothing,Cotton Polo Shirt,3,Ksh4200,26-01-2024,M-Pesa,Delivered,59,
+ORD-0078,Mercy Chebet,+254741764319,  MERCY.CHEBET78@EXAMPLE.COM ,Kiambu County,Beauty & Personal Care,Herbal Shampoo,2,1400.0,2025-11-14,Cash ,Delivered,49,Repeat buyer
+ORD-1141,  ALICE   kamau ,+254753392437,alice.kamau74@gmail.com,Nairobi,clothes,Canvas Sneakers,1,3200/=,13-07-2026,Mpesa,Delivered,51,
+ORD-0016,Catherine Achieng,0778-012-397,catherine.achieng16@gmail.com,Kisumu,Clothing,Cotton Polo Shirt,5,7.0k,19-01-2024,mpesa,Delivered,19,Fragile item
+ORD-0765,Mercy Chebet,+254728121202,mercy.chebet86@gmail.com,Kiambu,Home & Kitchen,Storage Container Set,5,8000.0,2024-08-28,Bank Transfer,Delivered,38,Leave at reception
+ORD-1147,Mr. Sarah Kamau,+254768942083,"sarah.kamau80@example,com",Nakuru,Personal Care,Sunscreen Gel,2,3000.0,04/20/2024,mpesa,Delivered,52,Leave at reception
+ORD-0318,Lucy Barasa,0143-496-105,  LUCY.BARASA27@SHOPMAIL.KE ,Uasin Gishu,Home & Kitchen,Storage Container Set,4,6400.0,01/27/2026,cash,Delivered,twenty-five,
+ORD-0476,  DR.   faith nyambura ,0753 939 400,faith.nyambura88@shopmail.ke,Uasin-Gishu,Home & Kitchen,Flask 1.5L,4,5400.0,27-07-2024,Cash,pendng,25,Leave at reception
+ORD-1122,David Mwangi,+254712368061,david.mwangi55@example.com,Uasin-Gishu,grocery,Maize Flour 2kg,2,440/=,2025-05-03,Cash,In Transit,41,Leave at reception
+ORD-0740,Grace Mutua,0123 692 686,  GRACE.MUTUA61@EXAMPLE.COM ,Nairobi,Electronics,Wireless Earbuds,1.0,"3,500.00",2024-01-15,m-pesa,Delivered,64,Fragile item
+ORD-1166,David Otieno,+254139334950,Not provided,Machakos,Stationery,A4 Exercise Book Pack,3,1800.0,13 Sep 2025,Bank Transfer,Delivered,65,Deliver before noon
+ ord-0598 ,Catherine Onyango,+254762462087,catherine.onyango16@shopmail.ke,Killifi,Stationary,Scientific Calculator,3,"5,250.00",27/02/2024,Mpesa,Delivered,52,Repeat buyer
+ORD-0352,Sarah Kiplagat,0756-972-065,  SARAH.KIPLAGAT61@SHOPMAIL.KE ,NAIROBI ,Electronic,Bluetooth Speaker,five,21000.0,06/20/2024,mpesa,In Transit,60,Leave at reception
+ORD-0854,  DANIEL   muthoni ,+254782969340,daniel.muthoni78@gmail.com,Nairobi,Beauty & Personal Care,Sunscreen Gel,3,4500/=,2024-06-14,M PESA,in transit,45,Call on arrival
+ORD-0796,Ann Onyango,+254769032747,ann.onyango20@gmail.com,Nairobi,STATIONERY,Hardcover Ledger,1,950.0,2025-02-11,Bank Transfer,Delivered,20,Customer prefers SMS
+ORD-1043,Ms. Grace Nyambura,0713 229 137,grace.nyambura73@example.com,Killifi,STATIONERY,Hardcover Ledger,5,4750.0,05 May 2024,M-Pesa,Not provided,48,Repeat buyer
+ORD-1171,Samuel Barasa,0786063244,  SAMUEL.BARASA7@SHOPMAIL.KE ,Uasin Gishu,Home & Kitchen,Electric Kettle,4,"KES 9,600",2025-06-04,Mpesa,Delivered,,Fragile item
+ORD-0848,Lucy Wairimu,+254772792565,  LUCY.WAIRIMU72@SHOPMAIL.KE ,Nairobi,stationery,Scientific Calculator,3,5250.0,2025-03-23,Card,Returned,58,Fragile item
+ORD-0014,  DAVID   nyambura ,+254765929911,david.nyambura14@example.com,Mombasa,Stationery,Hardcover Ledger,1.0,KES 950,2026-07-11,cash,In Transit,,
+ORD-0401,  DR.   joyce njoroge ,+254781243160,joyce.njoroge13@example.com,meru,Electronic,USB-C Power Bank,4,11200.0,"March 20, 2024",M-Pesa,delivered,25,
+ORD-0750,Daniel Achieng,0726 254 315,daniel.achieng71@shopmail.ke,Uasin Gishu,Electronics,Bluetooth Speaker,2,Ksh8400,19 Nov 2025,Bank Transfer,Transit,49,Call on arrival
+ORD-0377,  MR.   george wambui ,0132-924-452,,Kisumu County,Electronics,USB-C Power Bank,5.0,,09 Jun 2025,Bank Transfer,In Transit,53,
+ORD-0167,Joyce Kiprop,+254764429384,joyce.kiprop70@gmail.com,Nairobi County,stationery,Hardcover Ledger,5,4750.0,18/03/2025,M-Pesa,Delivered,21,Deliver before noon
+ORD-0797,Ann Wambui,0742342587,ann.wambui21@shopmail.ke,Kiambu,Beauty & Personal Care,Herbal Shampoo,2,1400.0,2025-11-14,CASH,Pending,40,Fragile item
+ORD-0037,  GRACE   otieno ,764941191,grace.otieno37@example.com,Nairobi County,Home & Kitchen,Non-Stick Pan,4,7200/=,25/09/2025,Cash,Delivered,26,Deliver before noon
+ORD-0090,  FAITH   kamau ,787003678,faith.kamau90@example.com,Nairobi,Electronics,Bluetooth Speaker,2,8400/=,01/05/2026,m-pesa,In Transit,21,Call on arrival
+ORD-1152,Kevin Nyambura,0707 971 377,kevin.nyambura85@gmail.com,Kiambu,Clothing,Denim Jacket,3,13500.0,2025-03-25,Bank Transfer,Delivered,39,
+ORD-0821,Joseph Otieno,0759-274-296,joseph.otieno45@example.com,Nairobi,Electronics,USB-C Power Bank,4,11200.0,19 Apr 2024,Mpesa,In Transit,,Leave at reception
+ORD-1144,Ann Chebet,+254736139151,ann.chebet77@example.com,Mombasa,beauty & personal care,Shea Body Lotion,3,2550.0,2025-07-16,M-Pesa,Delivered,47,Repeat buyer
+ORD-1175,Faith Chebet,+254741404331,  FAITH.CHEBET11@EXAMPLE.COM ,Nairobi,Stationery,Gel Pen Box,3,1440.0,2026-02-16,M-Pesa,Pending,66,Customer prefers SMS
+ORD-0582,Ann Mwangi,0789-025-368,ann.mwangi0gmail.com,Nyeri,Electronics,Wireless Earbuds,1,3.5k,07/05/2024,M-Pesa,Delivered,67,Repeat buyer
+ORD-0468,  MARY   wanjiku ,701181576,mary.wanjiku80@shopmail.ke,Nairobi,ELEC,Bluetooth Speaker,one,4200.0,"July 20, 2024",M-Pesa,Delivered,unknown,Call on arrival
+ORD-1071,  MERCY   kariuki ,254718319946,mercy.kariuki4example.com,Kisumu,Home & Kitchen,Non-Stick Pan,1,,"September 12, 2026",Cash ,Delivered,40 yrs,Deliver before noon
+ORD-0226,Dr. David Muthoni,020-2345678,  DAVID.MUTHONI32@EXAMPLE.COM ,KISUMU ,Beauty & Personal Care,Beard Grooming Kit,5,10500.0,21 Nov 2025,M-Pesa,Delivered,53 yrs,
+ORD-0756,  SAMUEL   achieng ,0770530878,samuel.achieng77@gmail.com,Kisumu,Beauty & Personal Care,Herbal Shampoo,1,700.0,05/02/2025,M-Pesa,unknown,39,
+ORD-0802,Dennis Mutua,+254769946090,dennis.mutua26@gmail.com,Nairobi,Home & Kitchen,Electric Kettle,one,2400.0,16 Mar 2025,m-pesa,Delivered,40,
+ORD-0470,  MARY   mutua ,0731 557 158,mary.mutua82@gmail.com,Mombasa,Stationery,Hardcover Ledger,2,1900.0,2026-10-10,M-Pesa,Delivered,64,Customer prefers SMS
+ORD-0463,Joseph Kariuki,0137083797,joseph.kariuki75@example.com,Nakuru,home & kitchen,Electric Kettle,4,9600.0,2024-03-05,M-Pesa,In Transit,44,Fragile item
+ORD-0869,Dennis Wairimu,0739799412,  DENNIS.WAIRIMU93@GMAIL.COM ,Mombassa,stationery,A4 Exercise Book Pack,4,2400.0,2025-07-26,M-Pesa,In Transit,67 yrs,Fragile item
+ORD-0031,Sarah Omondi,0745-065-004,sarah.omondi31@gmail.com,-,Stationery,Gel Pen Box,2,KES 960,04-04-2025,M-Pesa,Cancelled,55,Fragile item
+ORD-0657,Kelvin Naliaka,0756 409 199,kelvin.naliaka75@gmail.com,Nairobi,beauty & personal care,Shea Body Lotion,2,Ksh1700,2026-09-08,M-Pesa,Delivered,22,Leave at reception
+ORD-0618,  MS.   lucy njoroge ,+254114427473,lucy.njoroge36@gmail.com,kilifi,Stationery,Scientific Calculator,1,"1,750.00","September 04, 2025",mpesa,Delivered,58,
+ORD-0957,Esther Nyambura,0702081119,esther.nyambura84@gmail.com,Kisumu,stationery,A4 Exercise Book Pack,4,2400.0,23/01/2024,Mpesa,Delivered,57,NA
+ORD-1056,Ms. Brian Achieng,+254792261065,brian.achieng86@example.com,Kiambu,Home & Kitchen,Flask 1.5L,1,"KES 1,350",27 May 2026,Card,Delivered,57,Fragile item
+ORD-0300,Peter Kiplagat,0142518645,peter.kiplagat9@shopmail.ke,MERU ,STATIONERY,Scientific Calculator,4,7000/=,2024-11-20,M PESA,Delivered,45,Leave at reception
+ORD-0453,  LUCY   omondi ,0707 922 322,lucy.omondi65@gmail.com,Meru,Clothing,Canvas Sneakers,2,6400.0,"February 17, 2024",M-Pesa,delivered,55,Repeat buyer
+ORD-0586,John Nyambura,254710337847,john.nyambura4gmail.com,Nakuru,Clothing,Canvas Sneakers,2,"KES 6,400","February 23, 2025",Bank Transfer,Delivered,43,Fragile item
+ORD-0564,Dennis Ochieng,0770 439 987,  DENNIS.OCHIENG79@EXAMPLE.COM ,Kilifi,Clothing,Canvas Sneakers,1,3.2k,16-10-2024,M-Pesa,Delivered,23,Repeat buyer
+ORD-1040,Mercy Barasa,254728437337,mercy.barasa70@shopmail.ke,Nairobi,Electronics,Bluetooth Speaker,two,,20-12-2024,M-Pesa,Delivered,66,Customer prefers SMS
+ORD-0338,Mrs. Victor Ochieng,724185953,victor.ochieng47@example.com,Kiambu,Electronics,LED Desk Lamp,3,5700.0,2024-07-30,Cash,Delivered,31 yrs,Customer prefers SMS
+ORD-0458,Ann Muthoni,738804210,,Mombasa,Beauty & Personal Care,Sunscreen Gel,5,"7,500.00","December 27, 2024",M-Pesa,Delivered,59,Call on arrival
+ORD-0370,  DANIEL   chebet ,+254757541240,  DANIEL.CHEBET79@SHOPMAIL.KE ,Uasin Gishu,stationery,Scientific Calculator,1,1750.0,28/02/2025,CASH,?,38,Customer prefers SMS
+ORD-0312,Dennis Onyango,0752 623 233,  DENNIS.ONYANGO21@GMAIL.COM ,MERU ,groceries ,Kenyan Tea Pack,1,450.0,2025-07-21,M-Pesa,In Transit,34,
+ORD-1200,  LUCY   njoroge ,+254767056075,  LUCY.NJOROGE36@SHOPMAIL.KE ,Nakuru,Beauty & Personal Care,Shea Body Lotion,four,3400.0,2024-02-10,mpesa,Pending,46,Customer prefers SMS
+ORD-0975,Ann Muthoni,711742056,  ANN.MUTHONI5@SHOPMAIL.KE ,Nyeri,Beauty & Personal Care,Herbal Shampoo,3,Ksh2100,2026-08-13,M-Pesa,Complete,67 yrs,Leave at reception
+ORD-0735,  BRIAN   kiprop ,0705-022-686,brian.kiprop56@shopmail.ke,Nairobi,Stationery,Hardcover Ledger,2,Ksh1900,02-05-2024,Cash,Delivered,,Call on arrival
+ORD-0593,Esther Ochieng,+254721259105,esther.ochieng11@shopmail.ke,nakuru,Electronics,Wireless Earbuds,4,"KES 14,000",2025-06-12,M-Pesa,Delivered,47,Deliver before noon
+ORD-0033,Daniel Otieno,781092690,daniel.otieno33@example.com,Nairobi County,Electronics,Commercial Printer Bundle,3,92755.0,09/04/2026,M-Pesa,In Transit,thirty,Call on arrival
+ORD-0954,Kevin Barasa,254735371040,kevin.barasa81@shopmail.ke,Nairobi,Home & Kitchen,Non-Stick Pan,5,9.0k,30/02/2025,CASH,Pending,21,Fragile item
+ORD-0653,Kevin Barasa,+254702881081,kevin.barasa71@gmail.com,KISUMU ,Clothing,School Sweater,4,4800.0,05/17/2026,Credit Card,delivered,33,Fragile item
+ORD-1136,  KEVIN   kiplagat ,0798-500-483,n/a,Kisumu County,Clothing,Cotton Polo Shirt,4,Ksh5600,2024-08-02,Bank Transfer,Delivered,66,Deliver before noon
+ORD-0198,Joseph Kariuki,0725663340,joseph.kariuki4@example.com,Nakuru,Electronics,Bluetooth Speaker,2,8400.0,21/01/2024,M-Pesa,Pending,42,Fragile item
+ORD-0282,Mr. Kevin Mwangi,0780518468,  KEVIN.MWANGI88@EXAMPLE.COM ,Nairobi,STATIONERY,Hardcover Ledger,3,2850/=,09 Jul 2026,cash,Delivered,31,
+ORD-0991,Kevin Onyango,+254770974333,kevin.onyango21@gmail.com,Nairobi,Home & Kitchen,Flask 1.5L,4,5400.0,2024-11-22,M-Pesa,-,33,Leave at reception
+ORD-0206,Lucy Kiplagat,0160 753 436,lucy.kiplagat12@shopmail.ke,Mombassa,Clothing,Canvas Sneakers,2,6.4k,2025-08-26,mpesa,delivered,57,Fragile item
+ORD-1093,Kevin Achieng,+254719255569,  KEVIN.ACHIENG26@GMAIL.COM ,Kiambu County,Groceries,Basmati Rice 5kg,1,1100.0,2024-05-01,Cash,Returned,24,Call on arrival
+ORD-1008,Ms. Daniel Kariuki,0737534510,daniel.kariuki38@example.com,Uasin Gishu,Groceries,Maize Flour 2kg,5,1100/=,2024-02-10,m-pesa,Delivered,19 yrs,Fragile item
+ORD-0532,  GEORGE   ochieng ,07123456789,george.ochieng47@shopmail.ke,Kiambu County,grocery,Kenyan Tea Pack,3,1350.0,11/21/2025,Cash,Pending,58,Repeat buyer
+ORD-0191,Catherine Kiprop,0107 352 330,catherine.kiprop94@example.com,Nairobi,Electronics,Wireless Earbuds,5,Ksh17500,2026-09-03,M-Pesa,Delivered,65,Call on arrival
+ORD-0838,Faith Wairimu,+254778388205,faith.wairimu62@gmail.com,,Beauty & Personal Care,Shea Body Lotion,4,3400.0,31 Oct 2024,M-Pesa,In Transit,,
+ORD-0265,Sarah Nyambura,0770-159-343,sarah.nyambura71@example.com,Nakuru Cnty,Groceries,Maize Flour 2kg,4,880.0,07/16/2024,M-Pesa,Delivered,23,Repeat buyer
+ORD-0034,Mr. Dennis Kiplagat,0117 868 840,  DENNIS.KIPLAGAT34@EXAMPLE.COM ,Nairobi,Beauty & Personal Care,Sunscreen Gel,3,"4,500.00","February 10, 2026",CASH,In Transit,forty,Call on arrival
+ORD-0123,Daniel Ochieng,762212170,  DANIEL.OCHIENG26@GMAIL.COM ,Mombasa,Electronics,Bluetooth Speaker,1,4200.0,2025-12-06,M-Pesa,Delivered,30 yrs,Fragile item
+ORD-1145,Mercy Wairimu,+254724062964,mercy.wairimu78@example.com,Kiambu,Groceries,Cooking Oil 2L,2,1300.0,"March 02, 2026",Mpesa,Complete,56,Fragile item
+ORD-0525,Mary Ochieng,+254775317651,mary.ochieng40@example.com,Kilifi,Clothing,Denim Jacket,5,"KES 22,500",26-08-2026,M-Pesa,Complete,56,Customer prefers SMS
+ ord-0783 ,  GEORGE ONYANGO ,0788 114 593,,Nairobi,Groceries,Cooking Oil 2L,4,2600.0,2025-12-12,M-Pesa,Pending,,
+ORD-0527,Samuel Nyambura,177590713,samuel.nyambura42@shopmail.ke,Nairobi,Home & Kitchen,Electric Kettle,1,2400.0,2025-03-10,M-Pesa,Cancelled,35,Repeat buyer
+ORD-0825,  DANIEL   chebet ,+254736621567,daniel.chebet49@example.com,kisumu,Electronics,USB-C Power Bank,3,8400/=,18 Oct 2024,Mpesa,Delivered,40,Repeat buyer
+ORD-0871,Joyce Kiprop,0795 418 192,,NAIROBI ,Groceries,Kenyan Tea Pack,5,2250.0,2024-09-16,Mpesa,DELIVERED ,62,Customer prefers SMS
+ORD-1017,John Mutua,0107837463,,Nairobi County,Stationery,Hardcover Ledger,4,"KES 3,800",08/24/2025,Cash,DELIVERED ,51,Customer prefers SMS
+ORD-0959,Catherine Mutua,254112943761,catherine.mutua86@gmail.com,Mombasa,Stationery,A4 Exercise Book Pack,5,Ksh3000,03/26/2024,bank transfer,In Transit,35,
+ORD-0018,Grace Chebet,739529940,,Nakuru,Stationery,A4 Exercise Book Pack,four,"2,400.00",2024-05-28,M-Pesa,Returned,27,Customer prefers SMS
+ORD-0633,Mrs. Catherine Wairimu,+254714789397,catherine.wairimu51@example.com,Meru,Groceries,Maize Flour 2kg,3,660.0,05/25/2024,Cash,delivered,20,Repeat buyer
+ORD-0203,Catherine Muthoni,254702629054,Not provided,Nakuru,Beauty & Personal Care,Sunscreen Gel,1,1.5k,"March 21, 2025",M-Pesa,delivered,31 yrs,
+ORD-0810,  MRS.   samuel kariuki ,+254749296710,  SAMUEL.KARIUKI34@SHOPMAIL.KE ,nyeri,Groceries,Maize Flour 2kg,4.0,880.00,2026-09-22,Cash,Delivered,52,Customer prefers SMS
+ORD-0415,  SARAH   barasa ,254722076011,,meru,Groceries,Kenyan Tea Pack,three,1350.0,2025-02-07,Card,Delivered,24,Deliver before noon
+ORD-0292,  DANIEL   mwangi ,0769 195 193,daniel.mwangi1@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,1,700.0,"January 28, 2024",M-Pesa,Delivered,24 yrs,Customer prefers SMS
+ORD-0199,  DR.   samuel mutua ,+254726889119,samuel.mutua5@example.com,Machakos,Clothng,Cotton Polo Shirt,4,5600/=,07/23/2024,M-Pesa,Delivered,61 yrs,
+ORD-0751,Faith Nyambura,+254133808664,faith.nyambura72@gmail.com,Kisumu County,Stationery,A4 Exercise Book Pack,4,2.4k,09/13/2024,Bank Transfer,DELIVERED ,20,Fragile item
+ORD-0606,Catherine Chebet,254791856680,catherine.chebet24@example.com,,Stationery,A4 Exercise Book Pack,3,1800.0,16/07/2025,M-Pesa,Delivered,21,Fragile item
+ORD-0541,Kevin Nyambura,+254183945125,  KEVIN.NYAMBURA56@SHOPMAIL.KE ,Nairobi,Home & Kitchen,Flask 1.5L,five,6750/=,2026-07-19,M-Pesa,Delivered,32,
+ORD-0118,  ESTHER   mutua ,0177 178 173,esther.mutua21@shopmail.ke,Nairobi County,Clothng,Canvas Sneakers,2,"KES 6,400",11/17/2024,M-Pesa,Delivered,59,Fragile item
+ORD-1177,Kelvin Barasa,254797905705,kelvin.barasa13@gmail.com,Nairobi,Home & Kitchen,Electric Kettle,5,12000.0,"July 25, 2024",M-Pesa,returned,37,Call on arrival
+ORD-0455,  MS.   dennis otieno ,0784-285-616,  DENNIS.OTIENO67@EXAMPLE.COM ,Nairobi,Beauty,Beard Grooming Kit,3,6300/=,21 Apr 2024,M-Pesa,Delivered,49,Leave at reception
+ORD-0597,Mr. John Njoroge,020-2345678,john.njoroge15@shopmail.ke,NYERI ,Home/Kitchen,Electric Kettle,3,7200/=,02-02-2024,m-pesa,Delivered,60,Deliver before noon
+ORD-0508,Ms. Catherine Kariuki,+254738997372,catherine.kariuki23@example.com,Nairobi,Electronics,Wireless Earbuds,3.0,"10,500.00",22 Jan 2024,M-Pesa,Delivered,37,Call on arrival
+ORD-0591,  KEVIN   nyambura ,0779643405,kevin.nyambura9@example.com,kilifi,Groceries,Basmati Rice 5kg,3,3300.0,03-10-2026,Credit Card,Pending,46,Deliver before noon
+ORD-0449,Daniel Wambui,+254746723557,daniel.wambui61@shopmail.ke,Nairobi County,Electronics,Commercial Printer Bundle,3,77072.0,"November 07, 2025",M-Pesa,Delivered,63,Repeat buyer
+ORD-0892,  MRS.   george wambui ,254119675291,  GEORGE.WAMBUI19@EXAMPLE.COM ,Mombasa County,Groceries,Cooking Oil 2L,2,Ksh1300,"July 21, 2026",cash,Delivered,63 yrs,Leave at reception
+ORD-0573,  JOYCE   wanjiku ,702493878,  JOYCE.WANJIKU88@GMAIL.COM ,,beauty & personal care,Shea Body Lotion,4,3400.0,2025-11-08,Cash,Delivered,48,
+ORD-0304,Alice Wanjiku,+254791813681,  ALICE.WANJIKU13@GMAIL.COM ,Nairobi,Beauty & Personal Care,Shea Body Lotion,5,4250.0,2026-06-25,M-Pesa,Delivered,35,Repeat buyer
+ORD-0997,Faith Njoroge,0793 315 285,faith.njoroge27@gmail.com,Nairobi,Electronics,Wireless Earbuds,two,,"February 26, 2025",card,In Transit,25,Call on arrival
+ ord-0651 ,Joyce Onyango,+254791295150,,Nyeri,Home & Kitchen,Flask 1.5L,4,5400.0,2025-07-25,Bank Transfer,Pending,46,Customer prefers SMS
+ORD-0937,Ann Njoroge,254715780225,"ann.njoroge64@gmail,com",Mombasa,Clothing,Canvas Sneakers,1,3200/=,08-07-2026,Mpesa,delivered,30,Leave at reception
+ORD-0649,  GRACE   ochieng ,254757525955,grace.ochieng67@example.com,Nairobi,Clothing,School Sweater,3,3600/=,"October 30, 2025",Cash,In Transit,32,Deliver before noon
+ORD-0008,  BEATRICE   kariuki ,+254713236663,beatrice.kariuki8@example.com,Nairobi,Clothing,School Sweater,2,Ksh2400,28/07/2026,Cash ,Delivered,56,Repeat buyer
+ORD-0910,Ms. Faith Mwangi,+254794070327,  FAITH.MWANGI37@SHOPMAIL.KE ,Kiambu,Beauty & Personal Care,Herbal Shampoo,5,"3,500.00",03 May 2025,M-Pesa,delivered,,Call on arrival
+ORD-0631,David Kariuki,0101 698 915,david.kariuki49@shopmail.ke,Nairobi,Clothing,Canvas Sneakers,5,16.0k,2024-07-31,M-Pesa,Returned,60,Leave at reception
+ORD-1174,Catherine Otieno,+254781888261,catherine.otieno10@example.com,Kiambu,Groceries,Cooking Oil 2L,2.0,1300/=,26 Jul 2024,M-Pesa,Delivered,28,
+ORD-1143,Victor Mwangi,0792418507,victor.mwangi76@shopmail.ke,Nairobi,clothing,School Sweater,4,4800.0,09/26/2025,cash,Complete,57,Leave at reception
+ORD-0916,Dennis Achieng,+254772838951,dennis.achieng43@shopmail.ke,Mombasa,Groceries,Maize Flour 2kg,5,1100.0,2024-10-17,Cash,delivered,62,Fragile item
+ORD-0592,  KEVIN   wairimu ,+254768743663,kevin.wairimu10@shopmail.ke,nairobi,Electronics,Wireless Earbuds,3,10500.0,2025-02-28,M-Pesa,Delivered,33,
+ORD-0325,Mary Kiprop,+254755010630,mary.kiprop34@gmail.com,Kiambu,clothes,Cotton Polo Shirt,2,Ksh2800,19 Jan 2024,M-Pesa,Complete,59,Leave at reception
+ORD-0660,Kelvin Chebet,0717367998,kelvin.chebet78@shopmail.ke,MERU ,Groceries,Kenyan Tea Pack,4.0,1800.0,2024-01-28,M-Pesa,Delivered,19,Call on arrival
+ ord-0279 ,Sarah Omondi,+254743318329,sarah.omondi85@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,1,700.0,"May 14, 2026",Cash,Delivered,57,Repeat buyer
+ORD-0219,Victor Kariuki,0796425360,victor.kariuki25@gmail.com,Mombasa,Home & Kitchen,Non-Stick Pan,4,7.2k,2024-09-13,M-Pesa,Delivered,62,Leave at reception
+ORD-1115,  FAITH   wairimu ,+254725364138,faith.wairimu48@example.com,Nairobi,Stationery,Hardcover Ledger,1,950.0,2025-12-31,Bank Transfer,in transit,61,Leave at reception
+ORD-0979,  ANN   achieng ,0705-873-352,,Nairobi,Beauty & Personal Care,Shea Body Lotion,5,4250.0,2026-10-03,mpesa,Delivered,38,Repeat buyer
+ORD-1178,Dennis Mwangi,0762 226 653,dennis.mwangi14@gmail.com,Nakuru County,Electronics,Wireless Earbuds,2,7000.0,2025-09-11,Bank Transfer,Delivered,38,Fragile item
+ORD-0853,George Wanjiku,0702671696,george.wanjiku77@example.com,Kiambu,electronics,Wireless Earbuds,5,"KES 17,500",29 Oct 2026,Cash,Delivered,44,Repeat buyer
+ORD-0811,Grace Kariuki,+254783372193,,Uasin Gishu,Electronics,LED Desk Lamp,3,"5,700.00",09/16/2026,Credit Card,delivered,58,Call on arrival
+ORD-0948,  GEORGE   chebet ,254704568318,george.chebet75@shopmail.ke,Mombasa,Home & Kitchen,Storage Container Set,3,4.8k,25-04-2025,M-Pesa,Complete,56,Deliver before noon
+ORD-0149,  CATHERINE   mwangi ,0713 473 034,  CATHERINE.MWANGI52@SHOPMAIL.KE ,Nakuru County,Home & Kitchen,Storage Container Set,3,-1200,2026-04-18,CASH,Delivered,61,
+ORD-1191,Ann Mwangi,766581535,ann.mwangi27@example.com,Uasin Gishu,clothing,Cotton Polo Shirt,4,5600.0,2024-11-10,Mpesa,Delivered,,
+ORD-0181,  ESTHER   achieng ,0757-920-700,esther.achieng84@gmail.com,Machakos,Electronic,USB-C Power Bank,two,Ksh5600,29 Jan 2024,M-Pesa,In Transit,-,
+ORD-1021,David Wambui,+254782536105,david.wambui51@shopmail.ke,MSA,ELEC,Wireless Earbuds,5,17500/=,20-03-2026,M-Pesa,Delivered,51,Repeat buyer
+ORD-0782,Grace Ochieng,703240743,grace.ochieng6@gmail.com, ,Electronics,LED Desk Lamp,2,"KES 3,800","January 25, 2025",M-Pesa,Complete,,Repeat buyer
+ORD-0184,  DANIEL   kariuki ,+254702415010,daniel.kariuki87@gmail.com,Kilifi,Groceries,Cooking Oil 2L,2,1300.0,"February 13, 2026",M-Pesa,Delivered,35,Fragile item
+ORD-0355,Ann Nyambura,0736-739-882,None,Kilifi,Electronics,Bluetooth Speaker,3,-1200,12 Nov 2024,None,Complete,58,Leave at reception
+ORD-1010,Peter Onyango,+254786714513,peter.onyango40@gmail.com,Meru,Stationery,A4 Exercise Book Pack,5,3.0k,04-10-2025,Cash,Complete,56,Call on arrival
+ORD-0056,  BEATRICE   achieng ,+254731463975,beatrice.achieng56@shopmail.ke,Nbi,Stationery,Hardcover Ledger,4,"3,800.00",20 Apr 2024,M-Pesa,Delivered,Not provided,
+ORD-0148,Lucy Achieng,254135618286,lucy.achieng51@gmail.com,Nakuru Cnty,Stationery,Hardcover Ledger,5,4750.0,2025-05-27,M-Pesa,Delivered,56 yrs,Deliver before noon
+ORD-0065,Kevin Wambui,0757-752-779,,Kisumu County,Stationary,A4 Exercise Book Pack,1,600.00,03/04/2026,M-Pesa,--,65,Call on arrival
+ORD-0071,Esther Barasa,+254179196939,esther.barasa71@example.com,Nairobi,Stationery,Gel Pen Box,2,960.0,2025-07-27,M-Pesa,In Transit,55 yrs,Customer prefers SMS
+ORD-0394,Dennis Kiplagat,0746773901,dennis.kiplagat6@gmail.com,NA,beauty & personal care,Beard Grooming Kit,5,10500.0,29 Feb 2024,M PESA,Delivered,46 yrs,Leave at reception
+ORD-1193,Mary Naliaka,+254743618539,mary.naliaka29@shopmail.ke,Kilifi,Stationery,A4 Exercise Book Pack,5,"KES 3,000",2026-04-03,Card,PENDING,27,
+ORD-0440,Daniel Kiplagat,0766-578-539,  DANIEL.KIPLAGAT52@SHOPMAIL.KE ,Nairobi,Clothing,Cotton Polo Shirt,3,4200.0,2026-05-05,CARD,delivered,66,Call on arrival
+ORD-0369,Ms. Mercy Nyambura,+254113773116,mercy.nyambura78@shopmail.ke,nairobi,Beauty & Personal Care,Herbal Shampoo,5,3500/=,"September 15, 2026",M-Pesa,Delivered,67,
+ORD-0850,Daniel Chebet,+254748492307,daniel.chebet74@example.com,Nakuru Cnty,Home & Kitchen,Storage Container Set,4,6400/=,2026-07-06,M-Pesa,Delivered,53,
+ORD-0931,Peter Mutua,762233423,peter.mutua58@shopmail.ke,Nairobi County,Electronics,Bluetooth Speaker,3,Ksh12600,23 Sep 2025,mpesa,Delivered,62,Deliver before noon
+ORD-0801,Lucy Onyango,765950212,  LUCY.ONYANGO25@GMAIL.COM ,Kiambu,Stationery,Scientific Calculator,3,Ksh5250,2024-10-05,M PESA,Complete,26,Call on arrival
+ORD-0255,Daniel Njoroge,107309020,daniel.njoroge61@shopmail.ke,nairobi,Electronics,Bluetooth Speaker,5,21000.0,2026-08-27,M-Pesa,Delivered,40 yrs,
+ORD-0822,Mary Barasa,0115-140-760,mary.barasa46@shopmail.ke,Kisumu,clothing,School Sweater,3,3.6k,22/04/2026,Bank Transfer,pendng,46,Customer prefers SMS
+ORD-1132,Peter Kamau,0760 834 345,peter.kamau65@shopmail.ke,Nairobi,stationery,Scientific Calculator,2,,2026-08-06,m-pesa,pendng,54,Call on arrival
+ORD-0345,John Omondi,0794-163-582,john.omondi54@gmail.com,kilifi,clothing,Canvas Sneakers,5,16000.0,2025-10-20,Bank Transfer,DELIVERED ,-,Repeat buyer
+ORD-1154,John Kiplagat,+254101515327,john.kiplagat87@gmail.com,Nakuru County,STATIONERY,A4 Exercise Book Pack,5,3000.0,2024-11-12,Bank transfer,Delivered,,Call on arrival
+ORD-0161,Mercy Wambui,+254776415632,mercy.wambui64@shopmail.ke,Mombasa,Groceries,Kenyan Tea Pack,3,1350.0,2025-04-29,M-Pesa,In Transit,21,Customer prefers SMS
+ORD-0645,Brian Mwangi,+254726552718,brian.mwangi63@shopmail.ke,Mombassa,Home & Kitchen,Non-Stick Pan,1.0,1800.0,2025-08-10,M-Pesa,Delivered,48,Leave at reception
+ ord-0280 ,  DAVID   kariuki ,0711 217 955,david.kariuki86@shopmail.ke,Nakuru Cnty,GROCERIES,Cooking Oil 2L,3,1950.0,30-04-2026,M PESA,In Transit,43 yrs,Customer prefers SMS
+ORD-0839,David Kariuki,254132374091,Not provided,NAIROBI ,Beauty & Personal Care,Herbal Shampoo,2,1400.0,2025-05-10,M PESA,Delivered,55,Fragile item
+ORD-0368,  MR.   brian wambui ,0704907044,  BRIAN.WAMBUI77@EXAMPLE.COM ,Nairobi,Beauty & Personal Care,Sunscreen Gel,3,4500.0,17/11/2024,Credit Card,Cancelled,29,Customer prefers SMS
+ORD-0061,Brian Njoroge,+254154969903,brian.njoroge61@gmail.com,Nairobi,Home & Kitchen,Storage Container Set,1,1600.0,14/09/2025,M-Pesa,,50 yrs,Leave at reception
+ORD-0808,  DENNIS   chebet ,+254164897833,  DENNIS.CHEBET32@SHOPMAIL.KE ,Nakuru,Home & Kitchen,Storage Container Set,1,1600/=,2025-01-15,M-Pesa,Complete,57,Customer prefers SMS
+ORD-0108,  VICTOR   kiplagat ,+254720089175,  VICTOR.KIPLAGAT11@GMAIL.COM ,Kisumu,beauty & personal care,Herbal Shampoo,4,2800.0,07 Apr 2025,M PESA,Returned,33,
+ORD-0995,Kevin Achieng,+254779408650,kevin.achieng25@example.com,Nakuru Cnty,Home & Kitchen,Flask 1.5L,2,Ksh2700,17-08-2025,M-Pesa,Pending,26,
+ORD-0227,Sarah Mwangi,0719821891,sarah.mwangi33@example.com,Mombasa,Electronics,Wireless Earbuds,3.0,10.5k,2026-04-06,Card,Transit,64,Call on arrival
+ORD-0656,John Muthoni,0121 950 146,  JOHN.MUTHONI74@SHOPMAIL.KE ,Kilifi,Clothing,Canvas Sneakers,2,6400.0,05/24/2024,Bank Transfer,In Transit,-,Fragile item
+ORD-0641,Joyce Kamau,+254790794872,  JOYCE.KAMAU59@SHOPMAIL.KE ,Kisumu,home & kitchen,Storage Container Set,4,6400.0,2025-05-08,M-Pesa,DELIVERED ,,
+ORD-0913,Alice Mwangi,254736754999,alice.mwangi40@gmail.com,Uasin Gishu,Beauty & Personal Care,Herbal Shampoo,4,2800.0,2025-08-24,M-Pesa,In Transit,59,Leave at reception
+ORD-0556,  MR.   george wanjiku ,0787921122,  GEORGE.WANJIKU71@EXAMPLE.COM ,KISUMU ,Beauty & Personal Care,Shea Body Lotion,three,KES 2550,"November 14, 2025",m-pesa,Delivered,30,Leave at reception
+ORD-1079,  CATHERINE   barasa ,0793-624-328,,Nairobi County,groceries ,Kenyan Tea Pack,5,Ksh2250,"January 29, 2025",M-Pesa,Delivered,32,Customer prefers SMS
+ORD-0778,Victor Barasa,+254198860273,  VICTOR.BARASA2@GMAIL.COM ,,Groceries,Maize Flour 2kg,2,KES 440,2025-01-23,M-Pesa,Delivered,40,Repeat buyer
+ORD-0050,Victor Naliaka,+254708773830,victor.naliaka50@example.com,Nakuru,GROCERIES,Basmati Rice 5kg,3,Ksh3300,2024-01-09,M-Pesa,Pending,44,Call on arrival
+ORD-0168,Mr. Beatrice Njoroge,0701-736-554,beatrice.njoroge71@gmail.com,Nairobi,Personal Care,Beard Grooming Kit,1,2100.0,2026-03-23,card,In Transit,27,Call on arrival
+ORD-0569,Kevin Otieno,0745714042,kevin.otieno84@example.com,Nairobi,Electronics,USB-C Power Bank,2,5600.0,2026-02-03,Bank Transfer,In Transit,41,
+ ord-0875 ,  JOSEPH WAIRIMU ,254746694118,,Uasin Gishu,Groceries,Cooking Oil 2L,four,Ksh2600,2025-03-27,m-pesa,Returned,60,
+ ord-0854 ,  DANIEL MUTHONI ,0782-969-340,,Nairobi,Beauty & Personal Care,Sunscreen Gel,3,4500/=,2024-06-14,M PESA,in transit,45,
+ORD-0580,Dennis Barasa,+254791617023,  DENNIS.BARASA95@EXAMPLE.COM ,Mombasa,Beauty & Personal Care,Beard Grooming Kit,4,Ksh8400,10-06-2025,bank transfer,Delivered,28,Leave at reception
+ORD-0140,Victor Kiprop,740923487,,Uasin Gishu,Clothing,Denim Jacket,1,4500.0,26/02/2026,M-Pesa,Delivered,twenty-three,
+ORD-0434,Ann Ochieng,771941081,  ANN.OCHIENG46@SHOPMAIL.KE ,NAIROBI ,electronics,LED Desk Lamp,3,5700.0,02/23/2024,M-Pesa,Delivered,25,Fragile item
+ORD-0686,Catherine Mwangi,+254708847283,catherine.mwangi7@shopmail.ke,Nakuru County,beauty & personal care,Herbal Shampoo,4,2800.0,24/03/2025,mpesa,Delivered,65,Leave at reception
+ORD-0918,Mr. Joyce Kariuki,+254797819373,,kiambu,Electronics,Bluetooth Speaker,3,12600.0,2026-03-27,Cash,Delivered,42,Customer prefers SMS
+ORD-0286,Mary Achieng,0726-848-778,  MARY.ACHIENG92@GMAIL.COM ,Kilifi,Home & Kitchen,Storage Container Set,5,8000.0,31/05/2026,EFT,Pending,39,Fragile item
+ORD-0820,Kevin Kiplagat,+254702573428,kevin.kiplagat44@example.com,MSA,stationery,Gel Pen Box,5.0,Ksh2400,2025-12-23,Cash,Delivered,26,Deliver before noon
+ORD-0560,Esther Omondi,0163 285 930,esther.omondi75@example.com,Kiambu,Groceries,Basmati Rice 5kg,1,1100.0,12/02/2025,Cash,Complete,42,Fragile item
+ORD-0905,Catherine Omondi,746763933,  CATHERINE.OMONDI32@EXAMPLE.COM ,Nakuru,Beauty & Personal Care,Herbal Shampoo,5,Ksh3500,"May 06, 2025",m-pesa,Delivered,27,Repeat buyer
+ORD-0144,Dennis Njoroge,779091536,dennis.njoroge47@gmail.com,Meru,GROCERIES,Cooking Oil 2L,2,"1,300.00",2025-07-02,Bank transfer,Delivered,64,
+ORD-0066,Victor Wairimu,+254716413921,victor.wairimu66@example.com,Machakoss,Stationery,Hardcover Ledger,2,1900/=,"August 10, 2024",M-Pesa,Pending,50,
+ORD-0667,John Muthoni,732329939,john.muthoni85@example.com,None,Clothing,Canvas Sneakers,3,"9,600.00",2025-12-14,Cash,In Transit,23,
+ORD-0263,Mercy Mutua,+254785717691,mercy.mutua69@shopmail.ke,Nairobi,Clothing,Canvas Sneakers,four,12800.0,31/08/2024,Cash,In Transit,54,Call on arrival
+ORD-0793,Beatrice Naliaka,+254725898225,  BEATRICE.NALIAKA17@SHOPMAIL.KE ,Kisumu,Clothing,School Sweater,3,3600.0,2025-09-19,M-Pesa,Delivered,29,Fragile item
+ORD-0784,Joseph Kariuki,0136 822 030,joseph.kariuki8@example.com,Nakuru,Stationery,Gel Pen Box,2.0,960.0,2024-09-11,M-Pesa,Cancelled,52,Call on arrival
+ORD-0599,Esther Kariuki,+254742486257,esther.kariuki17@gmail.com,nairobi,Clothing,Denim Jacket,5.0,22.5k,2024-08-21,M-Pesa,Returned,41 yrs,Fragile item
+ORD-0156,Mrs. Lucy Mutua,254740663336,lucy.mutua59@example.com,Nairobi,Clothing,Cotton Polo Shirt,2.0,2800/=,19/04/2025,M-Pesa,In Transit,19,Deliver before noon
+ORD-0313,David Njoroge,+254113484977,  DAVID.NJOROGE22@EXAMPLE.COM ,nakuru,groceries ,Cooking Oil 2L,1,650.0,27-03-2026,M-Pesa,Pending,59,Repeat buyer
+ORD-0894,  SAMUEL   kamau ,0725-228-708,samuel.kamau21@example.com,Mombasa,Groceries,Cooking Oil 2L,five,"KES 3,250",2024-10-26,M-Pesa,In Transit,43,Deliver before noon
+ORD-0385,Brian Naliaka,+254765329194,brian.naliaka94@shopmail.ke,nakuru,Clothing,Cotton Polo Shirt,3,4200.0,17 Nov 2025,Cash,Delivered,,Call on arrival
+ORD-0177,Mary Achieng,254719175623,mary.achieng80@example.com,NAIROBI ,Electronics,LED Desk Lamp,four,"7,600.00",18-02-2024,M-Pesa,Pending,67 yrs,Repeat buyer
+ORD-1058,  ANN   muthoni ,0797 857 828,ann.muthoni88@shopmail.ke,Nairobi,Beauty & Personal Care,Sunscreen Gel,five,7500.0,2025-10-05,M-Pesa,In Transit,57,
+ORD-0444,  JOHN   wanjiku ,254729373984,john.wanjiku56@shopmail.ke,Mombasa,Stationery,Scientific Calculator,4,"KES 7,000",2025-01-01,Cash ,In Transit,26,
+ ord-0878 ,Joyce Muthoni,721969446,joyce.muthoni5shopmail.ke,KISUMU ,Electronics,USB-C Power Bank,1,Ksh2800,12 Jun 2024,M-Pesa,In Transit,27,Customer prefers SMS
+ORD-0360,Kelvin Ochieng,162614390,kelvin.ochieng69@example.com,Nakuru,Beauty & Personal Care,Shea Body Lotion,1,Ksh850,2024-04-28,mpesa,Delivered,57,
+ORD-0115,Catherine Muthoni,0776 605 904,  CATHERINE.MUTHONI18@GMAIL.COM ,Kisumu,Beauty & Personal Care,Shea Body Lotion,5,4250.0,30/02/2025,Cash,In Transit,63,Deliver before noon
+ORD-0642,  DENNIS   muthoni ,0726 283 104,  DENNIS.MUTHONI60@GMAIL.COM ,Nairobi,Groceries,Kenyan Tea Pack,2,900.00,"November 26, 2025",M-Pesa,In Transit,29,Customer prefers SMS
+ORD-0523,Peter Chebet,+254777283373,peter.chebet38@gmail.com,Nakuru,Electronics,LED Desk Lamp,1,1.9k,2025-07-30,cash,delivered,24,
+ORD-0897,Samuel Ochieng,754759525,samuel.ochieng24@example.com,Nakuru,Stationery,Gel Pen Box,3,1440.0,2025-11-09,M PESA,Returned,62,Fragile item
+ORD-1035,Brian Wambui,0714 220 991,  BRIAN.WAMBUI65@GMAIL.COM ,Nairobi,Electronics,Wireless Earbuds,3,10500.0,16-10-2025,mpesa,DELIVERED ,34,Leave at reception
+ORD-0030,  LUCY   kiprop ,+254717159937,,Mombasa,Home & Kitchen,Storage Container Set,1,"KES 1,600",01/13/2026,Card,Delivered,32 yrs,
+ORD-0088,John Mutua,254767193324,john.mutua88@shopmail.ke,Nairobi,Clothing,Denim Jacket,4,18000.0,02-01-2025,Bank Transfer,In Transit,63,
+ORD-0460,Grace Njoroge,0767233075,grace.njoroge72@gmail.com,Kilifi,beauty & personal care,Shea Body Lotion,4,3400.0,21-02-2026,-,DELIVERED ,nineteen,
+ORD-0269,Lucy Kariuki,020-2345678,  LUCY.KARIUKI75@SHOPMAIL.KE ,Nbi,Stationery,Hardcover Ledger,3,2850.0,"September 24, 2025",mpesa,In Transit,30,Fragile item
+ORD-0077,Kelvin Ochieng,766076782,kelvin.ochieng77@gmail.com,Mombasa,GROCERIES,Kenyan Tea Pack,4,1800/=,07/01/2024,Card,Delivered,sixty-two,Call on arrival
+ORD-0197,  JOSEPH   ochieng ,0755 241 679,,Kiambu,Stationery,A4 Exercise Book Pack,2,1200.0,01/10/2024,mpesa,DELIVERED ,58,Customer prefers SMS
+ORD-0743,  MRS.   kevin kiprop ,+254722040888,kevin.kiprop64@example.com,Kiambu,Electronics,Bluetooth Speaker,3,12600.0,28 Apr 2026,M-Pesa,Delivered,53,Repeat buyer
+ORD-1157,Mr. Faith Kariuki,738847192,faith.kariuki90@gmail.com,NAIROBI ,Beauty & Personal Care,Beard Grooming Kit,4.0,"8,400.00",02/03/2024,M-Pesa,In Transit,58,Deliver before noon
+ORD-1046,Kelvin Nyambura,727962570,  KELVIN.NYAMBURA76@SHOPMAIL.KE ,Nakuru,Stationery,A4 Exercise Book Pack,3,1800/=,2026-04-03,M-Pesa,Delivered,40,Fragile item
+ORD-0980,  GRACE   kariuki ,+254796395032,grace.kariuki10@gmail.com,Uasin Gishu,Stationery,Hardcover Ledger,4,"3,800.00",2024-11-23,Card,Delivered,,
+ORD-0711,  KELVIN   wanjiku ,0775-797-123,  KELVIN.WANJIKU32@SHOPMAIL.KE ,Kiambu County,Electronics,Bluetooth Speaker,4,"16,800.00","September 20, 2026",M PESA,Delivered,46,n/a
+ORD-0929,  MRS.   peter ochieng ,0751690096,  PETER.OCHIENG56@GMAIL.COM ,Nairobi,Home & Kitchen,Non-Stick Pan,5,"KES 9,000",18-02-2024,M-Pesa,Returned,48,
+ORD-1169,Samuel Nyambura,+254740986291,  SAMUEL.NYAMBURA5@EXAMPLE.COM ,Mombasa,Beauty & Personal Care,Herbal Shampoo,5,Ksh3500,11-11-2024,cash,Pending,61 yrs,Repeat buyer
+ORD-0231,Joseph Barasa,0713958504,  JOSEPH.BARASA37@SHOPMAIL.KE ,nairobi,Stationery,Hardcover Ledger,4,"3,800.00",15-04-2024,Bank Transfer,Delivered,forty-one,Leave at reception
+ORD-0274,Faith Wairimu,254165231522,faith.wairimu80@gmail.com,Kisumu,Home & Kitchen,Storage Container Set,3,4.8k,2025-10-07,M-Pesa,Pending,48,
+ORD-0577,Beatrice Achieng,+254719492701,beatrice.achieng92@gmail.com,Kiambu Cnty,Stationery,Gel Pen Box,4,"1,920.00",05-06-2025,cash,Delivered,22,Customer prefers SMS
+ORD-0814,Brian Onyango,0755643468,brian.onyango38@shopmail.ke,Uasin Gishu,Clothng,Canvas Sneakers,-3,3200/=,30 Sep 2024,M-Pesa,in transit,61,Deliver before noon
+ ord-0342 ,  PETER WAMBUI ,0705883232,,Nairobi,groceries ,Maize Flour 2kg,1,220.0,27 Jun 2026,BANK TRANSFER,DELIVERED ,sixty-three,
+ORD-0189,Samuel Chebet,254700448575,samuel.chebet92@shopmail.ke,Kiambu,Groceries,Kenyan Tea Pack,two,900.00,2026-03-28,Cash,Delivered,,
+ORD-0114,Sarah Achieng,+254171815455,sarah.achieng17@shopmail.ke,Mombassa,Groceries,Basmati Rice 5kg,1,Ksh1100,19 May 2025,M-Pesa,delivered,66,Call on arrival
+ORD-0771,Daniel Naliaka,+254700013991,daniel.naliaka92@shopmail.ke,Uasin Gishu,Clothing,Canvas Sneakers,3,9.6k,2026-01-20,m-pesa,Delivered,59 yrs,Leave at reception
+ORD-0637,  ANN   naliaka ,784313977,,mombasa,stationery,Gel Pen Box,5,2400.0,12/02/2026,Credit Card,delivered,44,Deliver before noon
+ORD-1129,  GRACE   kamau ,720989102,grace.kamau62@shopmail.ke,Nairobi County,Clothing,Denim Jacket,2.0,9000.0,23 Apr 2025,Card,Delivered,?,Customer prefers SMS
+ORD-0908,Joyce Omondi,0781 069 734,joyce.omondi35@example.com,,Clothing,Canvas Sneakers,3,Ksh9600,2026-03-01,M-Pesa,pending,64,Fragile item
+ORD-0681,John Achieng,254731853705,  JOHN.ACHIENG2@GMAIL.COM ,nakuru,Beauty & Personal Care,Beard Grooming Kit,1,2100.0,2026-10-06,M-Pesa,Delivered,31,
+ORD-0530,Sarah Ochieng,+254791908643,,Meru,Beauty & Personal Care,Beard Grooming Kit,5,10.5k,2025-03-18,,Delivered,40,Customer prefers SMS
+ORD-1148,Beatrice Kiprop,0734509267,beatrice.kiprop81@example.com,uasin gishu,Home & Kitchen,Non-Stick Pan,5,9.0k,2025-05-06,Cash,Delivered,20,null
+ORD-1004,Ann Nyambura,0154 318 749,ann.nyambura34@gmail.com,Nakuru,ELEC,LED Desk Lamp,4,"KES 7,600",08 Oct 2026,M-Pesa,delivered,33,Fragile item
+ORD-0906,Kevin Wanjiku,707606273,  KEVIN.WANJIKU33@SHOPMAIL.KE ,Mombasa,Stationery,Scientific Calculator,3,5250.0,2024-08-25,M PESA,Delivered,,
+ORD-0791,  CATHERINE   kariuki ,254186234131,,Mombasa,Clothing,Cotton Polo Shirt,5,Ksh7000,2026-10-14,Cash,In Transit,57,Deliver before noon
+ORD-1032,  PETER   kariuki ,+254704513641,peter.kariuki62@example.com,Uasin Gishu,Groceries,Cooking Oil 2L,1,650.0,2026-02-02,null,Delivered,63,Leave at reception
+ORD-0865,Lucy Wanjiku,0757159407,  LUCY.WANJIKU89@GMAIL.COM ,Nairobi,Electronics,Bluetooth Speaker,5,"21,000.00",2024-03-25,--,Delivered,63,Fragile item
+ORD-0752,  KELVIN   njoroge ,0705929636,kelvin.njoroge73@example.com,Mombasa,Home & Kitchen,Flask 1.5L,1,Ksh1350,"January 17, 2026",M-Pesa,In Transit,28,
+ORD-0695,Joseph Onyango,+254787252708,joseph.onyango16@example.com,Nbi,Clothing,Canvas Sneakers,3,Ksh9600,07-08-2026,m-pesa,In Transit,34,Deliver before noon
+ORD-0875,Joseph Wairimu,+254746694118,joseph.wairimu2@shopmail.ke,Uasin Gishu,Groceries,Cooking Oil 2L,four,Ksh2600,2025-03-27,m-pesa,Returned,60,Call on arrival
+ORD-0283,  SAMUEL   mwangi ,254793158386,  SAMUEL.MWANGI89@EXAMPLE.COM ,Mombasa,STATIONERY,Hardcover Ledger,4,"KES 3,800",27/06/2026,M PESA,Delivered,33,Not provided
+ORD-0659,Faith Barasa,0736874298,faith.barasa77@example.com,Nairobi,Stationery,Hardcover Ledger,one,Ksh950,15/09/2024,m-pesa,Delivered,52,Repeat buyer
+ORD-0207,  DENNIS   naliaka ,+254768582105,dennis.naliaka13@example.com,Kiambu,Clothing,Cotton Polo Shirt,4,5600.0,11/26/2025,M PESA,delivered,27,Repeat buyer
+ORD-0295,Peter Mutua,0757352213,peter.mutua4@gmail.com,Nakuru,Home & Kitchen,Non-Stick Pan,3,"KES 5,400",2025-10-05,M-Pesa,Delivered,32,Leave at reception
+ORD-0620,Faith Nyambura,+254746933799,,Meru,Electronics,LED Desk Lamp,1.0,1900.0,2025-08-21,m-pesa,Pending,46,Repeat buyer
+ORD-0141,Catherine Onyango,795669710,catherine.onyango44@shopmail.ke,kisumu,Home and Kitchen,Storage Container Set,2,3200.0,"May 27, 2025",M-Pesa,Returned,44,Deliver before noon
+ORD-0064,David Njoroge,745123698,  DAVID.NJOROGE64@EXAMPLE.COM ,nakuru,Electronics,USB-C Power Bank,5,14000.0,23 Jun 2026,M-Pesa,delivered,28,
+ORD-0041,Mrs. Dennis Wairimu,254771266153,,kilifi,Clothing,School Sweater,3,3600/=,11/20/2024,CASH,PENDING,55,Deliver before noon
+ORD-1173,Joseph Kariuki,0737026688,joseph.kariuki9@example.com,Meru,Clothng,School Sweater,0,1200.0,22 Sep 2026,BANK TRANSFER,Delivered,33,Customer prefers SMS
+ORD-0200,  DAVID   achieng ,+254704876876,david.achieng6@example.com,Nairobi,Beauty & Personal Care,Beard Grooming Kit,3,99999999,"April 05, 2024",M-Pesa,Cancelled,,Repeat buyer
+ORD-0079,Kevin Ochieng,+254706985094,kevin.ochieng79@gmail.com,Kiambu,grocery,Basmati Rice 5kg,three,3300.0,05 Jul 2025,Cash,Complete,36,Repeat buyer
+ORD-0769,Joyce Omondi,254168586353,  JOYCE.OMONDI90@EXAMPLE.COM ,Mombasa County,home & kitchen,Non-Stick Pan,3,Ksh5400,2024-05-28,M-Pesa,Delivered,20,Leave at reception
+ORD-0554,  LUCY   kariuki ,254742650437,lucy.kariuki69@gmail.com,Nairobi,Clothing,School Sweater,two,,30/12/2025,,Delivered,36,
+ORD-0237,Grace Naliaka,254730590857,grace.naliaka43@gmail.com,Nyeri,Home & Kitchen,Non-Stick Pan,1,1800.0,25 Sep 2025,Cash,Delivered,30,Leave at reception
+ORD-0022,  DANIEL   muthoni ,0783-839-578,"daniel.muthoni22@gmail,com",Nairobi County,Clothing,Cotton Polo Shirt,5,7.0k,2024-09-04,M-Pesa,Delivered,65,Deliver before noon
+ORD-0895,Ann Chebet,0708134299,  ANN.CHEBET22@EXAMPLE.COM ,Kiambu,Home & Kitchen,Flask 1.5L,1,1350.0,06/17/2025,M-Pesa,Delivered,twenty,Deliver before noon
+ORD-0157,George Mutua,+254710657384,george.mutua60@example.com,Eldoret,STATIONERY,Hardcover Ledger,2,"KES 1,900","January 27, 2024",Cash,Pending,63,Leave at reception
+ORD-0330,Kelvin Wairimu,+254757909316,kelvin.wairimu39@example.com,Nyeri,Stationery,A4 Exercise Book Pack,5,"KES 3,000","July 30, 2026",Mpesa,Returned,63 yrs,Customer prefers SMS
+ORD-0209,Lucy Naliaka,0758 323 156,lucy.naliaka15@gmail.com,NAIROBI ,Groceries,Cooking Oil 2L,5,"KES 3,250",2024-05-27,None,Delivered,35,Customer prefers SMS
+ORD-0275,  MARY   onyango ,+254729387804,mary.onyango81@gmail.com,nairobi,Groceries,Basmati Rice 5kg,5,5.5k,2024-05-28,mpesa,Delivered,32,Leave at reception
+ORD-1078,Joyce Naliaka,+254792208848,  JOYCE.NALIAKA11@GMAIL.COM ,Meru,Clothing,Denim Jacket,1,4500.0,14 Jul 2026,M-Pesa,In Transit,54,Repeat buyer
+ORD-0819,Mrs. Mary Omondi,0769088593,mary.omondi43@shopmail.ke,Machakos,Electronics,Commercial Printer Bundle,3,"KES 82,912",2026-10-07,Cash,Delivered,63,Deliver before noon
+ORD-0310,Alice Chebet,+254737829143,  ALICE.CHEBET19@GMAIL.COM ,Eldoret,Groceries,Basmati Rice 5kg,3,3300/=,06 Nov 2025,CASH,Delivered,50,
+ORD-0581,  BEATRICE   onyango ,0800123456,N/A,Nairobi,Groceries,Cooking Oil 2L,4,2600.0,12-01-2024,Bank Transfer,Pending,51,Leave at reception
+ORD-0689,George Barasa,+254790973441,george.barasa10@example.com,kisumu,Clothing,Canvas Sneakers,1.0,3200.0,2026-09-29,M-Pesa,Delivered, ,
+ORD-1068,Mercy Kiprop,254168351251,,Eldoret,Electronics,Wireless Earbuds,1,3500.0,20/12/2025,M-Pesa,Delivered,52,Deliver before noon
+ORD-0253,  DAVID   chebet ,+254713916640,  DAVID.CHEBET59@EXAMPLE.COM ,Nairobi,Electronics,USB-C Power Bank,5,14.0k,23 Oct 2025,Cash,Delivered,-5,Call on arrival
+ORD-0798,Kevin Mutua,0776 507 287,kevin.mutua22@shopmail.ke,Kisumu,Electronics,Bluetooth Speaker,4,"KES 16,800",2024-09-03,mpesa,Delivered,,Leave at reception
+ORD-0097,Alice Wairimu,0160710146,alice.wairimu0@example.com,Machakos,stationery,Hardcover Ledger,1,950.0,"April 28, 2026",Mpesa,Returned,40,Call on arrival
+ORD-0877,  MS.   dennis achieng ,0773447784,dennis.achieng4@gmail.com,Kiambu,Stationery,Hardcover Ledger,2.0,1.9k,"January 11, 2026",mpesa,Returned,65,Fragile item
+ORD-0080,Dr. Catherine Wambui,0734851755,NA,Mombasa,Groceries,Kenyan Tea Pack,3,,2024-12-22,M-Pesa,Delivered,thirty-one,--
+ORD-0060,  ALICE   kamau ,254776420525,alice.kamau60@gmail.com,Nairobi,Groceries,Basmati Rice 5kg,3,3300.0,"October 03, 2025",mpesa,In Transit,sixty-seven,Repeat buyer
+ORD-0946,Grace Mwangi,717196336,grace.mwangi73@gmail.com,Nairobi,Stationery,Scientific Calculator,1,1750/=,2025-11-10,Cash,Returned,64,Call on arrival
+ORD-0113,  BEATRICE   mwangi ,0769 833 715,beatrice.mwangi16@example.com,mombasa,Groceries,Kenyan Tea Pack,1,450.0,28-11-2025,M-Pesa,Delivered,56,Fragile item
+ORD-0949,George Wambui,+254715815275,george.wambui76@example.com,Nakuru,Clothing,Denim Jacket,1.0,4.5k,10-11-2024,Mpesa,Delivered,26,
+ORD-1089,Mercy Muthoni,0713297608,mercy.muthoni22@example.com,Mombasa,Groceries,Basmati Rice 5kg,5,"5,500.00",26 Feb 2024,M-Pesa,In Transit,48,Fragile item
+ORD-1120,Kevin Kamau,0740 827 004,kevin.kamau53@gmail.com,Nakuru Cnty,Beauty & Personal Care,Sunscreen Gel,4.0,6000.0,2024-02-06,Bank Transfer,Delivered,51 yrs,
+ORD-0951,Catherine Wairimu,+254714763264,catherine.wairimu78@gmail.com,Nairobi,Stationary,Hardcover Ledger,2,1900.0,25/10/2026,M-Pesa,delivered,19,Leave at reception
+ORD-0216,  MARY   muthoni ,+254783567739,  MARY.MUTHONI22@SHOPMAIL.KE ,,Clothing,Denim Jacket,4.0,"KES 18,000","May 06, 2024",M-Pesa,Delivered,47,Fragile item
+ ord-0998 ,  SARAH   omondi ,0717 846 785,sarah.omondi28@example.com,Nairobi,Beauty & Personal Care,Herbal Shampoo,four,2800.0,2024-03-08,M-Pesa,In Transit,48,
+ORD-0009,Brian Barasa,0774 720 049,brian.barasa9@shopmail.ke,Nairobi,Beauty & Personal Care,Herbal Shampoo,5,99999999,23-08-2025,M-Pesa,In Transit,19 yrs,
+ORD-0585,Mrs. Kelvin Kiplagat,726986257,kelvin.kiplagat3@shopmail.ke,Nakuru,Electronics,Bluetooth Speaker,1,4200.0,15/10/2026,m-pesa,Delivered,40,Repeat buyer
+ORD-1184,Kevin Wairimu,712280861,  KEVIN.WAIRIMU20@SHOPMAIL.KE ,NAIROBI ,Clothing,Cotton Polo Shirt,three,"KES 4,200",29 Sep 2025,M-Pesa,Delivered,31,
+ORD-0547,Mary Mwangi,+254783828580,mary.mwangi62@example.com,Nairobi County,Stationery,Scientific Calculator,5,Ksh8750,2025-08-12,M-Pesa,Delivered,,Repeat buyer
+ORD-0089,Kelvin Kiprop,254727781428,kelvin.kiprop89@example.com,Machakos,Stationary,A4 Exercise Book Pack,2,"KES 1,200",11 Jun 2024,M-Pesa,delivered,43,Call on arrival
+ORD-0439,Grace Naliaka,0711-596-850,grace.naliaka51@gmail.com,Nairobi,Stationery,A4 Exercise Book Pack,5,3000.0,02/24/2026,M-Pesa,Delivered,58,Not provided
+ORD-1187,David Ochieng,+254796425520,david.ochieng23@shopmail.ke,Mombasa,Electronics,Bluetooth Speaker,3,"KES 12,600",17 Jan 2026,M-Pesa,In Transit,30,Fragile item
+ORD-0655,Alice Achieng,+254746322562,alice.achieng73@gmail.com,Machakos,groceries ,Maize Flour 2kg,2,KES 440,02 Jul 2025,M-Pesa,Returned,47,
+ORD-0497,John Kariuki,0800123456,john.kariuki12@shopmail.ke,Kiambu,Beauty & Personal Care,Herbal Shampoo,1,700.0,2026-01-19,M-Pesa,Pending,64,Leave at reception
+ORD-1041,Lucy Omondi,0705-529-281,lucy.omondi71@gmail.com,Nairobi,Electronics,LED Desk Lamp,5,9.5k,2025-09-10,EFT,Delivered, ,Leave at reception
+ORD-0538,Mary Nyambura,737939615,mary.nyambura53@example.com,Nairobi,Home & Kitchen,Electric Kettle,5,"KES 12,000",15-05-2024,M-Pesa,Cancelled,31,Customer prefers SMS
+ORD-0068,Daniel Kamau,+254193879863,daniel.kamau68@example.com,Nakuru,Home & Kitchen,Flask 1.5L,2.0,2700.0,2025-03-01,Cash,Cancelled,43,Deliver before noon
+ORD-0938,Peter Kiplagat,0106569310,peter.kiplagat65@example.com,Nairobi,Groceries,Cooking Oil 2L,3,Ksh1950,2025-11-08,mpesa,delivered,,Deliver before noon
+ORD-0010,Beatrice Naliaka,0736-150-660,beatrice.naliaka10@shopmail.ke,NAIROBI ,Groceries,Maize Flour 2kg,1,220.0,09/12/2024,M-Pesa,DELIVERED ,None,Customer prefers SMS
+ORD-0992,  BEATRICE   wairimu ,+254108034298,beatrice.wairimu22@shopmail.ke,Kiambu,Clothing,School Sweater,1.0,"KES 1,200",17-10-2024,M-Pesa,Delivered,60 yrs,Customer prefers SMS
+ORD-0723,Ms. George Wairimu,0722-903-648,,Nairobi,Groceries,Kenyan Tea Pack,2,900/=,2025-11-24,M-Pesa,In Transit,19,Fragile item
+ORD-1103,Peter Ochieng,+254779914206,--,Nairobi,Stationery,A4 Exercise Book Pack,3,1800.0,2024-05-10,M-Pesa,In Transit,67,Deliver before noon
+ORD-0065,Kevin Wambui,0757-752-779,,Kisumu County,Stationary,A4 Exercise Book Pack,1,600.00,03/04/2026,M-Pesa,--,65,Call on arrival
+ORD-0411,Joseph Barasa,0722 414 327,joseph.barasa23@shopmail.ke, ,Groceries,Basmati Rice 5kg,2,2200.0,2024-10-16,M-Pesa,DELIVERED ,49,
+ORD-0100,Victor Ochieng,+254795342635,  VICTOR.OCHIENG3@EXAMPLE.COM ,Mombasa,Electronics,Wireless Earbuds,3,10500.0,2024-04-11,m-pesa,PENDING,sixty-six,Deliver before noon
+ORD-0542,Daniel Otieno,+254756118728,daniel.otieno57@gmail.com,Nakuru,Electronics,USB-C Power Bank,3,8400.0,2024-04-01,m-pesa,Returned,67,Repeat buyer
+ORD-0137,John Otieno,+254775070648,john.otieno40@shopmail.ke,Kisumu,Stationery,Scientific Calculator,3,5250.0,"April 09, 2025",M-Pesa,Delivered,22 yrs,Leave at reception
+ORD-0684,Samuel Chebet,0729861014,samuel.chebet5@example.com,N/A,Groceries,Kenyan Tea Pack,5.0,2250.0,2026-03-15,Mpesa,In Transit,22,Fragile item
+ORD-0039,Faith Barasa,07123456789,unknown,Nyeri,ELEC,Bluetooth Speaker,5,"21,000.00",2025-06-06,m-pesa,Transit,31,Leave at reception
+ORD-1138,George Omondi,778510448,george.omondi71@gmail.com,KISUMU ,Clothing,Denim Jacket,1,4500.0,01-03-2026,Cash ,In Transit,,
+ORD-0482,Esther Wambui,0159 968 194,  ESTHER.WAMBUI94@EXAMPLE.COM ,Nyeri,Clothing,Cotton Polo Shirt,4,5600.0,02/29/2024,Cash,Delivered,37,
+ORD-0851,Dennis Otieno,0728 344 397,dennis.otieno75@example.com,NAIROBI ,Home & Kitchen,Storage Container Set,3,4800.0,29-03-2024,M-Pesa,Delivered,24,Leave at reception
+ORD-0817,  VICTOR   onyango ,0752-811-811,  VICTOR.ONYANGO41@SHOPMAIL.KE ,Mombasa,Groceries,Maize Flour 2kg,1,220.0,02-12-2025,Card,In Transit,63,Deliver before noon
+ORD-0474,Alice Naliaka,254727139284,alice.naliaka86@example.com,Mombasa,Home & Kitchen,Electric Kettle,2,4.8k,2024-01-09,Card,Pending,19,
+ORD-0737,Esther Wanjiku,0761063427,--,Kisumu,home & kitchen,Electric Kettle,1,"2,400.00",07-12-2025,M-Pesa,Delivered,150,Fragile item
+ORD-0622,Samuel Kiprop,104708259,  SAMUEL.KIPROP40@GMAIL.COM ,Nairobi,Beauty & Personal Care,Sunscreen Gel,2,3000.0,24/03/2024,M-Pesa,Delivered,45,Fragile item
+ORD-0381,Mr. Mercy Wairimu,+254725699558,,None,Beauty & Personal Care,Sunscreen Gel,4,6000.0,16-12-2025,M-Pesa,Pending,49,Leave at reception
+ORD-0949,George Wambui,+254715815275,george.wambui76@example.com,Nakuru,Clothing,Denim Jacket,1.0,4.5k,10-11-2024,Mpesa,Delivered,26,
+ORD-0405,Mercy Njoroge,+254747589634,  MERCY.NJOROGE17@SHOPMAIL.KE ,NAIROBI ,Stationery,Scientific Calculator,2,3.5k,29-08-2025,mpesa,In Transit,59,Deliver before noon
+ORD-0705,Dennis Mutua,0174097411,dennis.mutua26@example.com,Mombasa,Electronics,Wireless Earbuds,5,17500.0,14 Jun 2026,cash,Delivered,38,
+ORD-0724,Kelvin Kariuki,+254766456477,kelvin.kariuki45@shopmail.ke,Kisumu,Beauty & Personal Care,Shea Body Lotion,2,1.7k,27-12-2025,Cash,Delivered,53,Deliver before noon
+ORD-0510,David Wairimu,702583220,david.wairimu25@shopmail.ke,Nairobi,Groceries,Basmati Rice 5kg,5,"KES 5,500","October 27, 2025",Cash ,Delivered,37,Fragile item
+ORD-0169,  KELVIN   mutua ,0728 353 219,  KELVIN.MUTUA72@EXAMPLE.COM ,kisumu,Clothng,Denim Jacket,2,"9,000.00",05/03/2024,Cash,In Transit,19,Call on arrival
+ORD-0672,Esther Barasa,749896311,esther.barasa90@shopmail.ke,Nairobi,Electronics,LED Desk Lamp,3,5700.0,2025-01-28,Mpesa,Pending,22,
+ORD-0540,Peter Wanjiku,0755 509 950,peter.wanjiku55@gmail.com,,Beauty & Personal Care,Beard Grooming Kit,3,6300.0,2028-05-14,Mpesa,Delivered,,
+ORD-0520,Peter Mutua,+254716104207,peter.mutua35@gmail.com,Mombasa,Stationery,A4 Exercise Book Pack,2,"1,200.00",06/04/2026,Bank Transfer,Delivered,62,Leave at reception
+ORD-0928,Joseph Otieno,254714997523,joseph.otieno55@gmail.com,Mombasa,Clothing,Denim Jacket,1,,"May 03, 2024",Cash,pendng,37,Fragile item
+ORD-0516,John Njoroge,741475592,john.njoroge31@shopmail.ke,Kilifi,Electronics,USB-C Power Bank,2,5600.0,2025-04-21,M-Pesa,Delivered,40 yrs,-
+ORD-0682,Catherine Muthoni,+254761280992,catherine.muthoni3@example.com,nairobi,Beauty & Personal Care,Herbal Shampoo,5,3500/=,2026-06-01,cash,Complete,43,Deliver before noon
+ORD-1059,Dr. Kevin Njoroge,0189-347-104,kevin.njoroge89@shopmail.ke,kisumu,Stationery,Gel Pen Box,3,1440.0,2024-11-22,Cash,Delivered,19,
+ORD-1076,George Kiplagat,+254749793995,george.kiplagat9example.com,Uasin Gishu,Groceries,Kenyan Tea Pack,two,Ksh900,2026-10-07,Mpesa,Delivered,25,Repeat buyer
+ORD-0614,Mercy Kamau,+254721457027,mercy.kamau32@gmail.com,machakos,Home/Kitchen,Storage Container Set,3,4800.0,23 Jul 2026,M-Pesa,Delivered,26,
+ORD-0570,  ANN   ochieng ,117953213,ann.ochieng85@shopmail.ke,KISUMU ,Beauty & Personal Care,Shea Body Lotion,1,850.0,09/19/2026,Mpesa,Delivered,44,Leave at reception
+ORD-0512,Catherine Ochieng,+254700002099,catherine.ochieng27@example.com,,Home & Kitchen,Storage Container Set,4,6400.0,2025-11-24,M-Pesa,Delivered,63,Deliver before noon
+ORD-0112,Kelvin Wanjiku,+254715392566,kelvin.wanjiku15@example.com,Uasin Gishu,Stationery,Scientific Calculator,4,7000.0,"June 13, 2026",Card,Delivered,24,Call on arrival
+ORD-0608,Beatrice Onyango,0761 937 645,beatrice.onyango26@example.com,Meru,Stationery,Gel Pen Box,2,960/=,"January 08, 2025",Cash,Cancelled,38,Customer prefers SMS
+ORD-0416,Joseph Kiprop,0723360056,joseph.kiprop28@example.com,Mombasa County,Beauty & Personal Care,Shea Body Lotion,1,850.0,2025-07-27,CASH,Delivered,26 yrs,Call on arrival
+ORD-0132,Samuel Omondi,+254709205468,samuel.omondi35@example.com,Uasin Gishu,Home/Kitchen,Non-Stick Pan,4,7200/=,2026-10-10,Bank transfer,Delivered,--,Fragile item
+ORD-1022,  DENNIS   mwangi ,0800123456,dennis.mwangi52@shopmail.ke,Nairobi,ELEC,USB-C Power Bank,3,8400.0,2026-10-28,mpesa,Returned,fifty-one,Customer prefers SMS
+ORD-0003,  SAMUEL   chebet ,+254751769739,samuel.chebet3@example.com,Mombasa,Electronics,Wireless Earbuds,4,14000.0,2024-07-18,M-Pesa,Complete,35,Leave at reception
+ORD-1158,Esther Kiplagat,254705051840,esther.kiplagat91@example.com,Nakuru County,Stationery,Hardcover Ledger,3,2850.0,"May 27, 2026",Bank Transfer,Delivered,44 yrs,Customer prefers SMS
+ORD-0218,Dennis Kariuki,254789999704,dennis.kariuki24@example.com,,Home & Kitchen,Flask 1.5L,1,1350.0,"August 20, 2024",M-Pesa,Delivered,twenty-eight,Fragile item
+ORD-0898,  JOHN   kiprop ,783177687,john.kiprop25@gmail.com,Mombasa,Home & Kitchen,Flask 1.5L,3,Ksh4050,2025-04-03,Cash ,Delivered,39,Fragile item
+ORD-0365,Peter Ochieng,+254789377610,peter.ochieng74@example.com,nakuru,Home and Kitchen,Electric Kettle,1.0,Ksh2400,"August 24, 2024",cash,Delivered,46,Call on arrival
+ORD-0178,Esther Barasa,0724-840-375,esther.barasa81@shopmail.ke,nakuru,Home & Kitchen,Storage Container Set,4,6400.0,25 Oct 2026,M-Pesa,Delivered,nineteen,Leave at reception
+ORD-1146,Mercy Kariuki,728485499,mercy.kariuki79@shopmail.ke,Nairobi,Clothing,School Sweater,5,6000.0,"March 08, 2025",Bank Transfer,Delivered,22,Call on arrival
+ORD-0509,Alice Naliaka,+254768125130,alice.naliaka24@gmail.com,Nairobi,Clothing,Denim Jacket,1,4.5k,2028-05-14,CARD,Delivered,33,NA
+ORD-0700,Mr. Joseph Kiplagat,+254774960531,joseph.kiplagat21@example.com,Nairobi,beauty & personal care,Sunscreen Gel,5,7.5k,24/04/2025,Mpesa,DELIVERED ,32,Repeat buyer
+ORD-0020,Brian Kiprop,+254794169824,  BRIAN.KIPROP20@EXAMPLE.COM ,Nairobi,Stationery,Scientific Calculator,five,8750.0,2026-04-25,M PESA,Delivered,42 yrs,
+ ord-0477 ,  DENNIS OMONDI ,254708218154,,Mombasa County,Clothing,School Sweater,4,4800/=,2024-06-06,n/a,returned,21,
+ORD-0661,Mr. Daniel Muthoni,0735305853,daniel.muthoni79@example.com,Mombasa,Home & Kitchen,Non-Stick Pan,5,9000.0,22/10/2025,M-Pesa,DELIVERED ,37,Repeat buyer
+ORD-0317,Joseph Onyango,+254733688765,joseph.onyango26@gmail.com,nairobi,Stationery,Scientific Calculator,2.0,Ksh3500,"June 14, 2026",M-Pesa,Delivered,53,Repeat buyer
+ORD-1006,  JOHN   kamau ,254778101606,  JOHN.KAMAU36@EXAMPLE.COM ,,Stationery,A4 Exercise Book Pack,two,1200.0,01/21/2024,Bank transfer,Delivered,54 yrs,Fragile item
+ORD-0281,Ann Njoroge,+254718614067,"ann.njoroge87@shopmail,ke",Mombasa,GROCERIES,Cooking Oil 2L,3,1950.0,07/06/2026,M-Pesa,Delivered,63,Leave at reception
+ORD-0844,  SAMUEL   nyambura ,0791-993-675,samuel.nyambura68@example.com,Kisumu,home & kitchen,Storage Container Set,5,8000.0,16/09/2025,M-Pesa,Delivered,31 yrs,
+ORD-0073,  JOSEPH   onyango ,+254728713218,  JOSEPH.ONYANGO73@EXAMPLE.COM ,Mombasa County,Electronics,Wireless Earbuds,1,3.5k,13/09/2024,CASH,in transit,47,Repeat buyer
+ORD-0303,Faith Mutua,+254701096575,faith.mutua12@shopmail.ke,Nairobi,Home & Kitchen,Non-Stick Pan,1,"1,800.00",02-10-2024,m-pesa,Delivered,38,Deliver before noon
+ORD-0843,Mrs. Ann Nyambura,0744-220-399,  ANN.NYAMBURA67@SHOPMAIL.KE ,Kiambu County,Electronics,Bluetooth Speaker,5,21000.0,"September 30, 2026",Card,Delivered,27,
+ORD-0866,Grace Chebet,254784529554,grace.chebet90@gmail.com,Nairobi,Beauty & Personal Care,Shea Body Lotion,4,3400.0,07 May 2025,m-pesa,Delivered,61,Deliver before noon
+ORD-0422,Victor Mwangi,+254701920455,  VICTOR.MWANGI34@GMAIL.COM ,nairobi,Electronics,USB-C Power Bank,2,5600.0,2024-12-30,M-Pesa,In Transit,31,Repeat buyer
+ORD-0124,Joyce Njoroge,+254171269842,joyce.njoroge27@example.com,Kilifi,Home & Kitchen,Non-Stick Pan,1,Ksh1800,22 Mar 2025,M-Pesa,Delivered,57,Fragile item
+ORD-0855,  SARAH   kariuki ,0798-211-724,sarah.kariuki79@shopmail.ke,Mombasa,Electronics,Wireless Earbuds,4,"KES 14,000",06/23/2025,M-Pesa,delivered,33,n/a
+ORD-0829,Mary Omondi,+254752545817,  MARY.OMONDI53@EXAMPLE.COM ,Nairobi,Groceries,Maize Flour 2kg,5,Ksh1100,2025-08-30,M-Pesa,Delivered,56,
+ORD-0430,Joseph Kariuki,177465353,joseph.kariuki42@gmail.com,Kiambu,Clothng,School Sweater,2,"KES 2,400",12 Aug 2025,M-Pesa,,,
+ORD-0804,Kelvin Kiprop,753093695,kelvin.kiprop28@example.com,Machakoss,Stationery,A4 Exercise Book Pack,2,1200/=,22/02/2024,M-Pesa,Delivered,52,Repeat buyer
+ORD-0776,  DENNIS   naliaka ,+254751076735,dennis.naliaka0@example.com,Nairobi,Electronics,Bluetooth Speaker,1,4200.0,10/11/2025,Bank Transfer,Pending,62,
+ORD-0423,Victor Wairimu,0764 675 396,victor.wairimu35@example.com,Mombasa,clothing,School Sweater,2.0,2400.0,19 Sep 2024,Card,Delivered,30,
+ORD-1067,Brian Mutua,0114-181-484,brian.mutua0@example.com,Nairobi,Clothing,Denim Jacket,2,"KES 9,000",06/05/2026,mpesa,Cancelled,28,Deliver before noon
+ORD-0395,  PETER   kiprop ,0712,peter.kiprop7@gmail.com,Kilifi,Groceries,Maize Flour 2kg,5,1.1k,03 Jul 2024,mpesa,Delivered,36,Repeat buyer
+ORD-1189,  MERCY   onyango ,+254745743932,,Nakuru,Electronics,Bluetooth Speaker,two,8400.0,2024-05-02,M-Pesa,Cancelled,52 yrs,Fragile item
+ORD-0629,Kelvin Wambui,0776-598-213,  KELVIN.WAMBUI47@GMAIL.COM ,Kiambu,Groceries,Kenyan Tea Pack,1,450.0,13-07-2025,M-Pesa,In Transit,52,Customer prefers SMS
+ORD-0548,Lucy Muthoni,+254705785853,  LUCY.MUTHONI63@SHOPMAIL.KE ,Nairobi,Groceries,Kenyan Tea Pack,4,"1,800.00",02/19/2025,Mpesa,n/a,47,
+ORD-0710,  JOYCE   nyambura ,+254771198303,  JOYCE.NYAMBURA31@SHOPMAIL.KE ,Nairobi,Stationery,Hardcover Ledger,5,4750.0,28 Oct 2026,Cash,In Transit,31,Deliver before noon
+ORD-0896,Catherine Mutua,0737 292 937,  CATHERINE.MUTUA23@EXAMPLE.COM ,Mombasa,Groceries,Kenyan Tea Pack,0,450.0,"September 03, 2025",M-Pesa,Delivered,38,Deliver before noon
+ORD-0990,Faith Wanjiku,0715 258 882,faith.wanjiku20@example.com,Nakuru,Home & Kitchen,Storage Container Set,1,"1,600.00",04 Oct 2024,Cash,Delivered,42,Leave at reception
+ORD-0880,Kelvin Achieng,254778611047,kelvin.achieng7@gmail.com,Kisumu,Beauty & Personal Care,Sunscreen Gel,3,Ksh4500,2024-12-16,M-Pesa,Pending,62 yrs,Repeat buyer
+ORD-0323,  ANN   otieno ,0710-942-047,  ANN.OTIENO32@SHOPMAIL.KE ,Machakos,STATIONERY,Gel Pen Box,5,2400.0,06/22/2025,M-Pesa,in transit,51,Leave at reception
+ORD-0507,Mercy Nyambura,0138966721,mercy.nyambura22@shopmail.ke,Nairobi County,Home & Kitchen,Electric Kettle,1,"KES 2,400",2026-09-26,Bank Transfer,Delivered,52,Leave at reception
+ORD-0636,Victor Mwangi,0762670553,victor.mwangi54@example.com,Uasin Gishu,clothing,School Sweater,5,Ksh6000,20 Nov 2025,CARD,Cancelled,66,
+ORD-0489,  MERCY   njoroge ,254799475476,mercy.njoroge4@gmail.com,Nyeri,Electronics,Bluetooth Speaker,2,,2025-03-26,M-Pesa,Delivered,Not provided,Leave at reception
+ORD-1091,  FAITH   kiplagat ,0786 559 224,faith.kiplagat24@shopmail.ke,Uasin Gishu,stationery,Gel Pen Box,3,1440.0,28-03-2024,M-Pesa,Transit,39,
+ORD-0069,Mary Achieng,733713136,mary.achieng69@example.com,MERU ,Beauty & Personal Care,Shea Body Lotion,1.0,850.00,15-04-2024,CASH,In Transit,35 yrs,Leave at reception
+ORD-0471,Joseph Wanjiku,+254742295407,joseph.wanjiku83@shopmail.ke,Nairobi County,Home & Kitchen,Storage Container Set,3.0,4800/=,2024-01-05,m-pesa,Delivered,25,Fragile item
+ORD-0019,  DAVID   onyango ,0744678061,david.onyango19@gmail.com,Uasin Gishu,Clothing,Cotton Polo Shirt,two,2800.0,"July 04, 2025",Cash,In Transit,fifty-five,
+ORD-0680,  KEVIN   nyambura ,+254779006550,  KEVIN.NYAMBURA1@SHOPMAIL.KE ,Mombasa,clothing,Cotton Polo Shirt,3,"4,200.00",2025-11-02,Cash,delivered,,Fragile item
+ORD-0781,  SARAH   kamau ,+254763816529,sarah.kamau5@example.com,NAIROBI ,Clothing,Canvas Sneakers,4,12800.0,2025-12-01,M-Pesa,In-Transit,-5,Call on arrival
+ORD-0701,Mercy Ochieng,+254714275797,  MERCY.OCHIENG22@EXAMPLE.COM ,Mombasa County,Groceries,Basmati Rice 5kg,5,5500.0,01/31/2025,Credit Card,Delivered,55,
+ORD-0501,Dennis Onyango,0725-589-710,dennis.onyango16gmail.com,Nairobi,Beauty & Personal Care,Sunscreen Gel,5,7500.0,"August 19, 2025",Bank Transfer,DELIVERED ,57,Leave at reception
+ORD-0347,Faith Wairimu,0740647674,  FAITH.WAIRIMU56@EXAMPLE.COM ,Mombasa,Beauty & Personal Care,Herbal Shampoo,5,"KES 3,500",07/16/2024,Cash ,Delivered,fifty-five,Customer prefers SMS
+ ord-0609 ,Kevin Nyambura,0736 980 513,kevin.nyambura27@gmail.com,Nairobi,Beauty & Personal Care,Herbal Shampoo,3,2100/=,2026-06-22,bank transfer,Returned,fifty-four,Repeat buyer
+ORD-0398,Beatrice Onyango,0784 663 753,beatrice.onyango10@gmail.com,Nairobi,Stationery,Gel Pen Box,4,KES 1920,2026-01-11,Cash,Transit,sixty-five,Call on arrival
+ORD-1094,  KELVIN   mwangi ,+254765909263,,Machakoss,Electronics,LED Desk Lamp,5,9500.0,2026-01-30,mpesa,Delivered,45,Leave at reception
+ORD-0333,Daniel Onyango,0708735895,daniel.onyango42@shopmail.ke,Nairobi,Electronics,Commercial Printer Bundle,2,"65,408.00",25 Jul 2025,M-Pesa,pendng,thirty-seven,Repeat buyer
+ORD-0952,Victor Omondi,0128397225,victor.omondi79@example.com,Nyeri,Beauty & Personal Care,Shea Body Lotion,4,3400.0,11-06-2024,M-Pesa,Delivered,30,Leave at reception
+ORD-0404,  ANN   muthoni ,+254792139294,ann.muthoni16@shopmail.ke,Kisumu,clothing,Cotton Polo Shirt,3,"KES 4,200",20/04/2024,Bank Transfer,DELIVERED ,51,Call on arrival
+ORD-1140,Brian Kamau,+254730894268,brian.kamau73@example.com,Nairobi,Clothing,Canvas Sneakers,3,9600/=,02/24/2026,Card,Delivered,,
+ORD-0613,Mercy Wambui,0741 397 122,mercy.wambui31@shopmail.ke,Kiambu,Clothing,Cotton Polo Shirt,1,"1,400.00",2026-04-22,M-Pesa,In Transit,58,Call on arrival
+ORD-0764,Victor Wairimu,0765-557-000,,Nakuru,Beauty & Personal Care,Shea Body Lotion,2.0,"KES 1,700",2026-04-02,M-Pesa,Delivered,58,Fragile item
+ORD-1107,  GRACE   onyango ,0795 847 751,grace.onyango40@example.com,,Beauty & Personal Care,Sunscreen Gel,3,4500.0,"February 27, 2025",M-Pesa,delivered,51,
+ORD-0526,Samuel Muthoni,0768760774,samuel.muthoni41@shopmail.ke,,Beauty & Personal Care,Beard Grooming Kit,2,"KES 4,200",20/02/2025,M-Pesa,Delivered,30,Customer prefers SMS
+ORD-0038,George Mwangi,254763902444,-,Nakuru,Clothing,Denim Jacket,3,13500.0,2025-12-28,Cash,NA,49,Leave at reception
+ORD-0823,  DAVID   kiplagat ,07123456789,david.kiplagat47@example.com,Nbi,Electronics,Bluetooth Speaker,4,"16,800.00",28 Apr 2024,Mpesa,Delivered,38,Repeat buyer
+ORD-0190,Victor Otieno,785985630,victor.otieno93@shopmail.ke,Nairobi,electronics,LED Desk Lamp,5,,"May 06, 2026",Cash,Delivered,33,Deliver before noon
+ORD-0481,Joyce Omondi,+254740171150,  JOYCE.OMONDI93@GMAIL.COM ,Killifi,Clothing,Denim Jacket,2,9000.0,28-01-2025,bank transfer,Delivered,41,Deliver before noon
+ORD-0976,  MARY   achieng ,0706 825 569,mary.achieng6@example.com,Nairobi,Stationery,A4 Exercise Book Pack,1,Ksh600,2024-05-06,M PESA,Pending,nineteen,Leave at reception
+ORD-0835,  GRACE   mwangi ,0702696730,,Kisumu,Groceries,Maize Flour 2kg,2,440.0,"March 13, 2025",Cash,Pending,44,Repeat buyer
+ORD-0594,Samuel Kariuki,0737-742-222,samuel.kariuki12@example.com,Kisumu,Groceries,Basmati Rice 5kg,4,4.4k,07-03-2026,M-Pesa,DELIVERED ,46 yrs,
+ORD-0549,Faith Njoroge,183848843,faith.njoroge64@shopmail.ke,Nakuru Cnty,Stationery,A4 Exercise Book Pack,5,3000.0,"March 15, 2025",M-Pesa,pendng,46,Call on arrival
+ORD-0849,Lucy Mwangi,0750-983-419,lucy.mwangi73@shopmail.ke,NAIROBI ,Home & Kitchen,Storage Container Set,5,8000.0,04-07-2025,Bank transfer,Cancelled,38,
+ORD-0727,  DR.   brian mutua ,0715 195 732,brian.mutua48@gmail.com,NAIROBI ,Electronics,LED Desk Lamp,four,7600.0,06/30/2025,M-Pesa,Complete,28,Repeat buyer
+ORD-0208,Mercy Wambui,+254129481188,mercy.wambui14@example.com,NA,Stationary,Hardcover Ledger,5,4750.0,2025-12-14,M-Pesa,DELIVERED ,fifty-four,
+ORD-0647,George Nyambura,0745-616-558,--,Uasin Gishu,GROCERIES,Cooking Oil 2L,2,1.3k,2026-01-07,Bank Transfer,pendng,65,Fragile item
+ ord-0035 ,  ALICE NALIAKA ,0702-075-976,,Nakuru,Electronics,USB-C Power Bank,2,5.6k,03 Jul 2026,Cash,DELIVERED ,37,
+ORD-0826,Ann Nyambura,0706 371 845,ann.nyambura50@example.com,Kiambu,Stationery,Hardcover Ledger,3,2850/=,2024-09-26,M PESA,delivered,61,Deliver before noon
+ORD-0135,  MERCY   kamau ,0147163795,mercy.kamau38@shopmail.ke,Mombasa,Electronics,LED Desk Lamp,2,3800.0,30-07-2024,bank transfer,in transit,,
+ORD-1054,Grace Ochieng,756115291,,Nairobi,Home and Kitchen,Non-Stick Pan,3,5400.0,2024-09-11,M-Pesa,In Transit,31 yrs,Leave at reception
+ORD-0052,Dennis Wanjiku,0747 485 962,dennis.wanjiku52@shopmail.ke,Nairobi,electronics,LED Desk Lamp,1,1900.0,2026-10-28,Cash,Delivered,21,Deliver before noon
+ORD-0311,Mercy Mutua,0776-258-103,mercy.mutua20@example.com,Machakos,Home & Kitchen,Non-Stick Pan,1,1800.0,30/04/2026,M-Pesa,Pending,53,Call on arrival
+ORD-0907,Catherine Wambui,+254170059506,catherine.wambui34@shopmail.ke,NAIROBI ,Electronics,LED Desk Lamp,4,7600.0,02/12/2024,Cash,Delivered,41,Fragile item
+ORD-0770,Catherine Achieng,254734072752,,Nairobi,Clothing,Cotton Polo Shirt,2,2800.0,2025-02-15,Credit Card,Delivered,45,Leave at reception
+ORD-0442,Victor Wairimu,+254749969609,victor.wairimu54@shopmail.ke,Kiambu,Electronics,LED Desk Lamp,5,"KES 9,500",03/26/2026,bank transfer,Pending,43 yrs,Call on arrival
+ORD-0341,Brian Ochieng,0756-223-523,  BRIAN.OCHIENG50@EXAMPLE.COM ,Nairobi,Electronics,USB-C Power Bank,2.0,5600.0,2024-02-04,M-Pesa,Cancelled,58,Fragile item
+ORD-0414,John Ochieng,+254749805506,john.ochieng26@shopmail.ke,Nairobi,Beauty & Personal Care,Sunscreen Gel,1,"KES 1,500",2024-08-14,Bank Transfer,delivered,58,
+ORD-0454,Joyce Wanjiku,+254185355850,joyce.wanjiku66@gmail.com,Nairobi,Electronics,Bluetooth Speaker,3,12600.0,03/07/2025,M PESA,In Transit,45,Call on arrival
+ORD-1050,David Njoroge,+254151013704,david.njoroge80@example.com,Nairobi,Electronics,Bluetooth Speaker,5.0,21000.0,07/10/2025,CASH,Delivered,67,Deliver before noon
+ORD-1055,  LUCY   wanjiku ,0771073054,  LUCY.WANJIKU85@GMAIL.COM ,Nairobi,Beauty & Personal Care,Shea Body Lotion,5,4250.0,09/14/2025,Card,Delivered,28,Customer prefers SMS
+ORD-0882,Esther Wanjiku,254730825008,esther.wanjiku9@example.com,Kisumu,Beauty & Personal Care,Herbal Shampoo,5,3500.0,"November 07, 2025",M-Pesa,In Transit,twenty-one,Fragile item
+ORD-1126,Peter Achieng,+254785176462,,null,Personal Care,Beard Grooming Kit,5,10500/=,06/20/2024,Cash ,Pending,48,Customer prefers SMS
+ORD-0457,Ann Wairimu,254719628352,ann.wairimu69@example.com,Kisumu County,ELEC,USB-C Power Bank,3,8400.0,2025-02-13,Cash,Transit,30 yrs,Fragile item
+ORD-0504,  KELVIN   naliaka ,+254112197562,kelvin.naliaka19@gmail.com,,Electronics,LED Desk Lamp,1,1.9k,17 Jan 2026,M-Pesa,In Transit,36,
+ORD-0193,Joyce Muthoni,0778-641-066,null,Uasin Gishu,Beauty,Herbal Shampoo,5,3500/=,2024-02-28,card,cancelled,21,Customer prefers SMS
+ORD-0054,Kevin Mutua,738325389,kevin.mutua54@shopmail.ke,Kiambu,Groceries,Kenyan Tea Pack,4,1800.0,2025-11-08,M PESA,Delivered,,Leave at reception
+ORD-1130,Beatrice Naliaka,254786583759,,Mombasa,clothing,School Sweater,5,"6,000.00",24 Aug 2024,cash,Pending,26 yrs,
+ORD-1077,  ALICE   kiplagat ,+254717300583,alice.kiplagat10@shopmail.ke,Nairobi,Home & Kitchen,Non-Stick Pan,4.0,7200.0,2025-04-17,Mpesa,Delivered,32,Customer prefers SMS
+ORD-0749,Esther Omondi,+254702223679,esther.omondi70@example.com,Mombasa,Beauty,Beard Grooming Kit,2,4200.0,04 Jul 2024,M-Pesa,Delivered,50,Call on arrival
+ORD-1170,Peter Wanjiku,0745-209-386,  PETER.WANJIKU6@GMAIL.COM ,Nairobi,Stationery,Scientific Calculator,-3,3500.0,31-10-2025,BANK TRANSFER,Delivered,52,Fragile item
+ORD-0519,Beatrice Wanjiku,+254110952733,beatrice.wanjiku34@shopmail.ke,Mombasa,Groceries,Cooking Oil 2L,four,Ksh2600,13-01-2024,m-pesa,delivered,36,
+ORD-0529,Beatrice Mutua,0725-604-665,,Kisumu,Groceries,Maize Flour 2kg,1,,"December 30, 2024",M-Pesa,Delivered,65,Call on arrival
+ORD-1029,Kevin Wambui,784330656,kevin.wambui59@example.com,kisumu,Beauty & Personal Care,Shea Body Lotion,4,"3,400.00",2025-12-02,card,Cancelled,59,
+ORD-0863,Ms. John Mutua,778912687,john.mutua87@example.com,Nairobi,Groceries,Cooking Oil 2L,5,Ksh3250,08 Apr 2024,Bank Transfer,Complete,41,
+ORD-0630,Faith Muthoni,+254723829785,  FAITH.MUTHONI48@EXAMPLE.COM ,mombasa,Electronics,Bluetooth Speaker,5,21000.0,2025-01-24,M-Pesa,Delivered,39,Fragile item
+ORD-0138,Daniel Barasa,+254741727863,daniel.barasa41@shopmail.ke,machakos,Stationery,A4 Exercise Book Pack,5,3.0k,02-03-2026,M-Pesa,Delivered,41 yrs,Fragile item
+ORD-0965,Faith Wambui,763592215,  FAITH.WAMBUI92@GMAIL.COM ,Nakuru,Groceries,Maize Flour 2kg,1,220.0,07/27/2025,mpesa,Delivered,35,Deliver before noon
+ORD-0846,  SARAH   mwangi ,+254749323856,sarah.mwangi70@gmail.com,Kisumu,Home & Kitchen,Electric Kettle,3.0,"KES 7,200",26/05/2026,Bank Transfer,Delivered,24,Fragile item
+ORD-0977,Grace Otieno,723952912,grace.otieno7@shopmail.ke,Uasin Gishu,Groceries,Kenyan Tea Pack,2,900/=,17/02/2026,Cash ,Delivered,22,
+ORD-0617,Mercy Kiplagat,0739 570 613,mercy.kiplagat35@example.com,nairobi,Home & Kitchen,Storage Container Set,1,1600.0,2026-01-05,M-Pesa,Delivered,fifty-one,
+ORD-0234,  ANN   wambui ,0730 323 219,,Nakuru Cnty,Stationery,A4 Exercise Book Pack,2,Ksh1200,"July 12, 2024",Cash,delivered,30,Repeat buyer
+ORD-0220,  JOSEPH   wanjiku ,+254773632438,joseph.wanjiku26@example.com,Kiambu Cnty,Groceries,Basmati Rice 5kg,3,3300.0,15-11-2025,M-Pesa,Pending,19,
+ORD-0086,Dennis Barasa,+254713492191,dennis.barasa86@shopmail.ke,Nakuru,Stationery,Hardcover Ledger,2,1900.0,2026-10-11,M-Pesa,Delivered,47,Fragile item
+ORD-0623,Sarah Onyango,0754-211-370,sarah.onyango41@example.com,Kilifi,Clothing,Cotton Polo Shirt,1,"1,400.00",2026-06-07,M-Pesa,Delivered,36,Deliver before noon
+ ord-0473 ,Brian Nyambura,0781 146 171,brian.nyambura85@example.com,Nakuru County,Groceries,Kenyan Tea Pack,4,"1,800.00",04-11-2025,Cash,Delivered,,Repeat buyer
+ORD-0555,Sarah Kamau,+254186946500,sarah.kamau70example.com,None,Home & Kitchen,Flask 1.5L,5.0,6750.0,25 Mar 2026,Cash,Delivered,45,Fragile item
+ORD-0062,  ALICE   wanjiku ,+254773307167,alice.wanjiku62@gmail.com,Kiambu,Beauty & Personal Care,Herbal Shampoo,1,700.0,2026-07-09,Cash,Delivered,fifty-seven,
+ORD-0205,  FAITH   kiplagat ,0704-992-345,faith.kiplagat11@example.com,Nbi,grocery,Basmati Rice 5kg,4,4400.0,2025-02-16,M-Pesa,Delivered,27,Deliver before noon
+ORD-1127,Grace Ochieng,254186174647,grace.ochieng60@example.com,,Electronics,Wireless Earbuds,2,7000.0,2026-05-15,Bank Transfer,Pending,35 yrs,Customer prefers SMS
+ORD-0731,  MRS.   joseph wambui ,+254118456011,joseph.wambui52@example.com,Nairobi,Beauty & Personal Care,Beard Grooming Kit,3,"6,300.00",2024-08-10,cash,Complete,47,Customer prefers SMS
+ORD-0259,David Chebet,+254755945616,david.chebet65@example.com,Mombasa,Electronics,Commercial Printer Bundle,2,91814/=,2025-09-10,M-Pesa,delivered,47,Fragile item
+ORD-1142,Peter Mwangi,+254153052395,peter.mwangi75@example.com,Nairobi,Clothing,Canvas Sneakers,5,16000.0,15 Dec 2024,Cash,Delivered,23,Leave at reception
+ORD-0741,John Achieng,0739-877-717,john.achieng62@example.com,Mombasa,GROCERIES,Basmati Rice 5kg,3,"KES 3,300",16-11-2025,bank transfer,Returned,52,Leave at reception
+ORD-0393,John Kariuki,0768 982 582,john.kariuki5@example.com,Nakuru,Beauty & Personal Care,Beard Grooming Kit,2,4200.0,13 Apr 2025,Mpesa,Delivered,47 yrs,Customer prefers SMS
+ORD-0994,Ms. Lucy Kamau,0722 929 961,lucy.kamau24@gmail.com,Kisumu,Home & Kitchen,Storage Container Set,5,"KES 8,000",23-10-2024,Cash ,Delivered,24,Repeat buyer
+ORD-0840,Joseph Kamau,799274536,  JOSEPH.KAMAU64@SHOPMAIL.KE ,meru,Electronics,Bluetooth Speaker,5,21000.0,2025-03-19,CASH,In Transit,24,Call on arrival
+ORD-0982,  LUCY   otieno ,+254107128253,NA,null,Home & Kitchen,Flask 1.5L,5.0,6750.0,"March 20, 2025",Cash ,Delivered,46,
+ORD-1153,George Wambui,0728-462-047,george.wambui86@gmail.com,Nakuru,Beauty & Personal Care,Beard Grooming Kit,4,"KES 8,400",04 May 2026,bank transfer,Delivered,62,Deliver before noon
+ORD-0584,Alice Wambui,768519745,alice.wambui2@shopmail.ke,Nairobi County,Home & Kitchen,Storage Container Set,four,"KES 6,400",02/10/2025,Mpesa,Delivered,49,Repeat buyer
+ORD-0152,Kevin Achieng,+254770771854,kevin.achieng55@shopmail.ke,Nairobi,Stationery,Hardcover Ledger,1,950.0,2026-01-29,mpesa,Delivered,37,Leave at reception
+ORD-0788,  SARAH   barasa ,0772-876-268,  SARAH.BARASA12@EXAMPLE.COM ,mombasa,Beauty & Personal Care,Herbal Shampoo,5,3500.0,08/11/2024,M PESA,delivered,,
+ORD-0950,Sarah Mutua,716848951,sarah.mutua77@gmail.com,,Home & Kitchen,Non-Stick Pan,5,9000.0,10-06-2024,m-pesa,Cancelled,67,
+ORD-0942,Dennis Wanjiku,0189367299,dennis.wanjiku69@gmail.com,kiambu,Home & Kitchen,Electric Kettle,1,"KES 2,400","June 16, 2025",Bank Transfer,in transit,36 yrs,Customer prefers SMS
+ORD-0353,  ESTHER   kiplagat ,+254784506667,esther.kiplagat62@gmail.com,Kilifi,Beauty & Personal Care,Sunscreen Gel,3,4500/=,2026-03-07,M-Pesa,Cancelled,,Customer prefers SMS
+ORD-0562,Alice Otieno,+254769660069,alice.otieno77@shopmail.ke,Mombasa County,Beauty & Personal Care,Sunscreen Gel,1,Ksh1500,"June 28, 2026",Mpesa,Delivered,58,NA
+ORD-1131,Daniel Onyango,0777-328-727,daniel.onyango64@example.com,Machakoss,STATIONERY,Gel Pen Box,1,480.0,18/07/2025,Credit Card,Pending,44 yrs,Customer prefers SMS
+ORD-0779,Daniel Kamau,+254769152443,  DANIEL.KAMAU3@EXAMPLE.COM ,Nairobi,Groceries,Cooking Oil 2L,1,650.0,"May 14, 2024",M-Pesa,Complete,33,Call on arrival
+ORD-0240,Catherine Omondi,+254709236237,  CATHERINE.OMONDI46@SHOPMAIL.KE ,None,Clothing,Denim Jacket,1,Ksh4500,2024-06-17,Cash,Delivered,67 yrs,
+ORD-0864,Alice Barasa,0736-807-410,alice.barasa88@example.com,null,Stationery,Scientific Calculator,2,3500/=,"November 29, 2025",Cash,--,34,
+ORD-0256,Beatrice Wanjiku,+254781007330,beatrice.wanjiku62@shopmail.ke,Kiambu,ELEC,Bluetooth Speaker,3,12600.0,2025-09-18,bank transfer,Delivered,23 yrs,Repeat buyer
+ORD-0891,  FAITH   kiplagat ,+254173195880,faith.kiplagat18@example.com,Nbi,Electronics,LED Desk Lamp,3,5700.0,29-07-2025,M-Pesa,Pending,67,
+ORD-0718,Grace Njoroge,+254736947545,grace.njoroge39@example.com,Nairobi,Stationery,Scientific Calculator,1,"1,750.00",2025-10-08,M-Pesa,Delivered,20 yrs,Customer prefers SMS
+ORD-0887,Mr. Mercy Mwangi,0704609860,mercy.mwangi14@gmail.com,Eldoret,Stationery,A4 Exercise Book Pack,2,1200.0,"January 19, 2026",CASH,Delivered,44,
+ORD-0968,Ms. Catherine Onyango,0712 764 474,  CATHERINE.ONYANGO95@GMAIL.COM ,Nairobi,Electronics,Wireless Earbuds,five,17500.0,06/17/2024,M-Pesa,Delivered,33,Fragile item
+ORD-0721,Dr. Catherine Njoroge,+254706550702,,Uasin Gishu,stationery,Hardcover Ledger,1,950/=,30/02/2025,bank transfer,delivered,23,Fragile item
+ORD-0565,Daniel Wambui,0753991694,daniel.wambui80@example.com,Nyeri,Electronics,LED Desk Lamp,3,5700/=,10/24/2024,Bank transfer,delivered,36,Leave at reception
+ ord-0718 ,  GRACE NJOROGE ,254736947545,,Nairobi,Stationery,Scientific Calculator,1,"1,750.00",2025-10-08,M-Pesa,Delivered,20 yrs,
+ORD-0150,Ms. Joseph Omondi,+254710825414,joseph.omondi53@example.com,Uasin Gishu,Home & Kitchen,Storage Container Set,3,"KES 4,800","July 30, 2024",CARD,Delivered,33 yrs,Repeat buyer
+ORD-1105,Joseph Muthoni,0709675159,joseph.muthoni38@example.com, ,Home/Kitchen,Electric Kettle,5,12000.0,07 Jun 2024,Card,Delivered,,
+ORD-0160,Joyce Nyambura,+254785781412,joyce.nyambura63@gmail.com,Mombasa County,Groceries,Kenyan Tea Pack,five,"KES 2,250","October 06, 2026",M-Pesa,Delivered,28,Call on arrival
+ORD-0236,George Chebet,+254711825225,  GEORGE.CHEBET42@SHOPMAIL.KE ,Nairobi,Electronics,Bluetooth Speaker,2,8400.0,01/24/2025,m-pesa,N/A,50,Leave at reception
+ORD-0204,Mercy Achieng,0787952822,mercy.achieng10@gmail.com,Kiambu,STATIONERY,Hardcover Ledger,1,950/=,19/11/2025,EFT,Returned,27,Deliver before noon
+ORD-0252,John Chebet,702419739,john.chebet58@example.com,Meru,Groceries,Kenyan Tea Pack,1,450.0,2025-10-26,Cash,Pending,46,n/a
+ORD-0964,Faith Mwangi,254785596226,  FAITH.MWANGI91@EXAMPLE.COM ,Kiambu,Clothing,Cotton Polo Shirt,4,5600.0,10 Nov 2025,M-Pesa,Delivered,,
+ORD-0723,Ms. George Wairimu,0722-903-648,,Nairobi,Groceries,Kenyan Tea Pack,2,900/=,2025-11-24,M-Pesa,In Transit,19,Fragile item
+ORD-0670,Beatrice Wambui,0721-422-542,  BEATRICE.WAMBUI88@EXAMPLE.COM ,Kisumu,Electronics,Wireless Earbuds,3,10500.0,2024-05-16,M-Pesa,Delivered,27,
+ORD-0139,  ANN   onyango ,254795223526,,Nakuru County,Stationary,A4 Exercise Book Pack,2,1200.0,2025-12-19,Cash ,Pending,48,Call on arrival
+ ord-0004 ,Lucy Kariuki,+254718670378,  LUCY.KARIUKI4@GMAIL.COM ,Mombasa,Stationery,Gel Pen Box,2,KES 960,2025-12-07,M-Pesa,Delivered,58,Call on arrival
+ORD-0136,Joyce Muthoni,729196983,joyce.muthoni39@example.com,Nairobi,electronics,USB-C Power Bank,one,2.8k,07 May 2024,m-pesa,Returned,23 yrs,Call on arrival
+ORD-0785,  JOSEPH   ochieng ,254770393046,  JOSEPH.OCHIENG9@SHOPMAIL.KE ,Uasin Gishu,Beauty & Personal Care,Sunscreen Gel,5,7.5k,07/03/2026,m-pesa,Delivered,50,Fragile item
+ORD-0045,  ESTHER   chebet ,+254768354935,esther.chebet45@gmail.com,Mombasa,home & kitchen,Non-Stick Pan,5,9000.0,2025-07-05,M-Pesa,None,67,Repeat buyer
+ORD-1195,  DENNIS   kiprop ,0736763407,dennis.kiprop31@shopmail.ke,Nairobi,grocery,Basmati Rice 5kg,1,1100.0,"September 03, 2026",M PESA,Cancelled,62,Fragile item
+ORD-0294,Dr. Brian Barasa,0781-852-074,brian.barasa3@shopmail.ke,Mombasa,Electronics,Wireless Earbuds,one,"KES 3,500",2025-12-11,Bank Transfer,Pending,thirty-nine,Customer prefers SMS
+ORD-0051,Victor Kiprop,0166-224-853,victor.kiprop51@gmail.com,NAIROBI ,Beauty,Sunscreen Gel,3,"4,500.00",02/16/2025,M-Pesa,In Transit,61 yrs,Leave at reception
+ ord-0072 ,Mercy Mutua,254702411835,mercy.mutua72@gmail.com,Nairobi,Stationery,Gel Pen Box,five,Ksh2400,2025-02-25,Cash ,In Transit,21,Leave at reception
+ORD-0111,  DAVID   onyango ,254700318229,david.onyango14@example.com,Kisumu,Home & Kitchen,Storage Container Set,5,Ksh8000,07/10/2026,M-Pesa,Delivered,36,Call on arrival
+ORD-0309,Esther Mutua,+254704714126,esther.mutua18@example.com,Nairobi,Groceries,Basmati Rice 5kg,3,3.3k,2024-02-18,M PESA,Complete,50,Leave at reception
+ORD-0201,Daniel Kiprop,+254754774011, ,nairobi,Beauty & Personal Care,Sunscreen Gel,1,"1,500.00",31 Dec 2024,Bank Transfer,In Transit,44,Deliver before noon
+ORD-0734,Peter Njoroge,+254706493409,peter.njoroge55@shopmail.ke,Machakos,groceries ,Cooking Oil 2L,2,"1,300.00",02/01/2026,M-Pesa,returned,61,Repeat buyer
+ORD-0232,Dr. Brian Naliaka,0737 655 130,,Nairobi,Groceries,Basmati Rice 5kg,3,Ksh3300,27/02/2026,Cash,Delivered,61,Fragile item
+ORD-0889,Ann Wambui,+254775633226,ann.wambui16@example.com,Machakos,clothing,Denim Jacket,5,22500.0,28 Apr 2024,Cash,Delivered,fifty-three,Leave at reception
+ORD-1111,  KELVIN   ochieng ,254748184097,kelvin.ochieng44@example.com,Kiambu,Stationery,Gel Pen Box,5,2400.0,"January 03, 2026",M PESA,Complete,24,Call on arrival
+ORD-0264,Mary Wairimu,254143261431,mary.wairimu70@shopmail.ke,Nairobi,stationery,Hardcover Ledger,4,"KES 3,800",14 Aug 2026,Bank Transfer,Delivered,27,Customer prefers SMS
+ ord-1097 ,  BRIAN   kamau ,254717029750,brian.kamau30@gmail.com,Meru,Beauty & Personal Care,Shea Body Lotion,5,4250.0,2025-04-20,M-Pesa,In Transit,66,Customer prefers SMS
+ORD-0745,Kevin Onyango,0704-511-527,kevin.onyango66@shopmail.ke,Mombasa,Home & Kitchen,Flask 1.5L,2,2700.0,2024-02-02,Credit Card,Delivered,forty-eight,Call on arrival
+ORD-0805,Esther Barasa,0713578541,esther.barasa29@shopmail.ke,Nakuru Cnty,Stationary,Hardcover Ledger,4,3.8k,11/16/2025,M-Pesa,pendng,55,Leave at reception
+ORD-0408,Ann Kiprop,0136-979-529,unknown,,stationery,A4 Exercise Book Pack,4,2400.0,28 Jul 2025,CASH,Pending,44,Deliver before noon
+ORD-0690,Victor Kariuki,+254766429327,victor.kariuki11@shopmail.ke,,Electronic,USB-C Power Bank,5,14000.0,08-06-2025,M-Pesa,Cancelled,56,Customer prefers SMS
+ORD-0941,Mercy Naliaka,0717076052,mercy.naliaka68@example.com,Kisumu,Clothing,School Sweater,4,4800.0,23 Sep 2025,M-Pesa,Cancelled,forty-eight,
+ORD-0047,Catherine Nyambura,784976957,catherine.nyambura47@gmail.com,Uasin Gishu,Clothing,School Sweater,1,1200/=,2024-05-01,Cash,Delivered,--,
+ORD-0496,Dr. Ann Wambui,783882574,,machakos,Beauty,Beard Grooming Kit,5,"10,500.00",24 Aug 2024,M-Pesa,Pending,43,
+ORD-0438,Kevin Wambui,0775848070,kevin.wambui50@example.com,Kiambu Cnty,Electronics,Bluetooth Speaker,2,8400/=,20-07-2025,M-Pesa,Delivered,45,
+ORD-0412,Catherine Muthoni,020 445566,  CATHERINE.MUTHONI24@EXAMPLE.COM ,nyeri,clothing,School Sweater,3,3600.0,12/11/2025,Cash,Cancelled,33,Repeat buyer

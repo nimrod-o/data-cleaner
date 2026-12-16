@@ -1,0 +1,216 @@
+{
+  "dataset_name": "kenyan_sme_orders",
+  "missing_tokens": [
+    "",
+    " ",
+    "N/A",
+    "n/a",
+    "NA",
+    "null",
+    "None",
+    "-",
+    "--",
+    "?",
+    "unknown",
+    "Not provided"
+  ],
+  "columns": {
+    "order_id": {
+      "type": "id",
+      "missing_strategy": "drop_row"
+    },
+    "customer_name": {
+      "type": "text",
+      "case": "title",
+      "strip_prefixes": ["Mr.", "Mrs.", "Ms.", "Dr."],
+      "missing_strategy": "keep"
+    },
+    "phone": {
+      "type": "phone_ke",
+      "missing_strategy": "keep"
+    },
+    "email": {
+      "type": "email",
+      "missing_strategy": "keep"
+    },
+    "county": {
+      "type": "category",
+      "canonical": [
+        "Nairobi",
+        "Mombasa",
+        "Kisumu",
+        "Nakuru",
+        "Kiambu",
+        "Uasin Gishu",
+        "Machakos",
+        "Nyeri",
+        "Meru",
+        "Kilifi"
+      ],
+      "aliases": {
+        "nbi": "Nairobi",
+        "nairobi county": "Nairobi",
+        "nairobi city": "Nairobi",
+        "mombassa": "Mombasa",
+        "mombasa county": "Mombasa",
+        "msa": "Mombasa",
+        "nakuru cnty": "Nakuru",
+        "nakuru county": "Nakuru",
+        "kiambu county": "Kiambu",
+        "kiambu cnty": "Kiambu",
+        "kisumu county": "Kisumu",
+        "eldoret": "Uasin Gishu",
+        "uasin-gishu": "Uasin Gishu"
+      },
+      "cutoff": 0.72,
+      "missing_strategy": "fill_mode"
+    },
+    "product_category": {
+      "type": "category",
+      "canonical": [
+        "Electronics",
+        "Groceries",
+        "Clothing",
+        "Home & Kitchen",
+        "Beauty & Personal Care",
+        "Stationery"
+      ],
+      "aliases": {
+        "elec": "Electronics",
+        "electronic": "Electronics",
+        "grocery": "Groceries",
+        "clothes": "Clothing",
+        "apparel": "Clothing",
+        "home and kitchen": "Home & Kitchen",
+        "home/kitchen": "Home & Kitchen",
+        "beauty": "Beauty & Personal Care",
+        "personal care": "Beauty & Personal Care",
+        "stationary": "Stationery"
+      },
+      "cutoff": 0.72,
+      "missing_strategy": "fill_mode"
+    },
+    "product": {
+      "type": "text",
+      "case": "none",
+      "missing_strategy": "keep"
+    },
+    "quantity": {
+      "type": "integer",
+      "missing_strategy": "fill_median"
+    },
+    "amount_kes": {
+      "type": "currency",
+      "missing_strategy": "fill_median_by:product_category"
+    },
+    "order_date": {
+      "type": "date",
+      "dayfirst": true,
+      "missing_strategy": "keep"
+    },
+    "payment_method": {
+      "type": "category",
+      "canonical": [
+        "M-Pesa",
+        "Cash",
+        "Bank Transfer",
+        "Card"
+      ],
+      "aliases": {
+        "mpesa": "M-Pesa",
+        "m pesa": "M-Pesa",
+        "m-pesa": "M-Pesa",
+        "lipa na mpesa": "M-Pesa",
+        "bank transfer": "Bank Transfer",
+        "bank": "Bank Transfer",
+        "eft": "Bank Transfer",
+        "credit card": "Card",
+        "debit card": "Card"
+      },
+      "cutoff": 0.72,
+      "missing_strategy": "fill_mode"
+    },
+    "delivery_status": {
+      "type": "category",
+      "canonical": [
+        "Delivered",
+        "Pending",
+        "In Transit",
+        "Cancelled",
+        "Returned"
+      ],
+      "aliases": {
+        "in-transit": "In Transit",
+        "transit": "In Transit",
+        "canceled": "Cancelled",
+        "complete": "Delivered"
+      },
+      "cutoff": 0.75,
+      "missing_strategy": "fill_mode"
+    },
+    "customer_age": {
+      "type": "integer",
+      "strip_units": ["yrs", "yr", "years", "year"],
+      "missing_strategy": "fill_median"
+    },
+    "notes": {
+      "type": "text",
+      "case": "none",
+      "missing_strategy": "fill:No notes"
+    }
+  },
+  "validation": {
+    "order_id": {
+      "required": true
+    },
+    "quantity": {
+      "min": 1,
+      "max": 1000
+    },
+    "amount_kes": {
+      "min": 1,
+      "max": 500000
+    },
+    "order_date": {
+      "min_date": "2020-01-01",
+      "max_date": "today",
+      "quarantine_unparseable": true
+    },
+    "customer_age": {
+      "min": 15,
+      "max": 110
+    }
+  },
+  "deduplication": {
+    "subset": ["order_id"]
+  },
+  "outliers": {
+    "columns": ["amount_kes"],
+    "iqr_multiplier": 1.5
+  },
+  "column_order": [
+    "order_id",
+    "customer_name",
+    "phone",
+    "email",
+    "county",
+    "county_imputed",
+    "product_category",
+    "product_category_imputed",
+    "product",
+    "quantity",
+    "quantity_imputed",
+    "amount_kes",
+    "amount_kes_imputed",
+    "amount_kes_outlier",
+    "order_date",
+    "payment_method",
+    "payment_method_imputed",
+    "delivery_status",
+    "delivery_status_imputed",
+    "customer_age",
+    "customer_age_imputed",
+    "notes",
+    "notes_imputed"
+  ]
+}
